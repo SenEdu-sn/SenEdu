@@ -70,12 +70,17 @@ export default async function Ressources() {
             {liste.map((chapitre) => (
               <li
                 key={chapitre.id}
-                className="flex items-baseline gap-4 border-t border-trait py-4"
+                className="border-t border-trait"
               >
-                <span className="w-6 shrink-0 text-sm text-gris">
-                  {chapitre.ordre}
-                </span>
-                <span className="font-serif text-lg">{chapitre.titre}</span>
+                <Link
+                  href={`/ressources/${chapitre.id}`}
+                  className="flex items-baseline gap-4 py-4 hover:text-vert"
+                >
+                  <span className="w-6 shrink-0 text-sm text-gris">
+                    {chapitre.ordre}
+                  </span>
+                  <span className="font-serif text-lg">{chapitre.titre}</span>
+                </Link>
               </li>
             ))}
           </ul>
