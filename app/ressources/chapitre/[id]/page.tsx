@@ -9,15 +9,11 @@ type Chapitre = {
   titre: string;
   ordre: number;
   subjects: { nom: string } | null;
-  levels: { nom: string } | null;
-  series: { nom: string } | null;
+  levels: { nom: string; slug: string } | null;
+  series: { nom: string; slug: string } | null;
 };
 
-type Notion = {
-  id: number;
-  titre: string;
-  ordre: number;
-};
+type Notion = { id: number; titre: string; ordre: number };
 
 type Ressource = {
   id: string;
@@ -27,7 +23,7 @@ type Ressource = {
   duree_minutes: number | null;
 };
 
-export default async function Chapitre({
+export default async function PageChapitre({
   params,
 }: {
   params: Promise<{ id: string }>;
@@ -39,7 +35,9 @@ export default async function Chapitre({
   const [chapitreRes, notionsRes, ressourcesRes] = await Promise.all([
     supabase
       .from("chapters")
-      .select("id, titre, ordre, subjects(nom), levels(nom), series(nom)")
+      .select(
+        "id, titre, ordre, subjects(nom), levels(nom, slug), series(nom, slug)",
+      )
       .eq("id", id)
       .eq("archive", false)
       .maybeSingle(),
@@ -74,8 +72,16 @@ export default async function Chapitre({
   const notions = (notionsRes.data ?? []) as unknown as Notion[];
   const ressources = (ressourcesRes.data ?? []) as unknown as Ressource[];
 
-  const serie = chapitre.series?.nom ? ` ${chapitre.series.nom}` : "";
-  const situation = `${chapitre.subjects?.nom ?? "Matière"}, ${chapitre.levels?.nom ?? ""}${serie}`;
+  // Remonte vers la classe du chapitre : avec série au lycée, sans au collège.
+  const lienClasse = chapitre.levels
+    ? chapitre.series
+      ? `/ressources/${chapitre.levels.slug}/${chapitre.series.slug}`
+      : `/ressources/${chapitre.levels.slug}`
+    : "/ressources";
+
+  const nomClasse = [chapitre.levels?.nom, chapitre.series?.nom]
+    .filter(Boolean)
+    .join(" ");
 
   return (
     <main className="mx-auto max-w-4xl px-8 py-20">
@@ -83,16 +89,23 @@ export default async function Chapitre({
         SenEdu
       </Link>
 
-      <p className="mt-10">
-        <Link href="/ressources" className="text-sm text-gris hover:text-vert">
-          Retour au programme
+      <p className="mt-10 flex flex-wrap gap-x-4 text-sm text-gris">
+        <Link href="/ressources" className="hover:text-vert">
+          Toutes les classes
         </Link>
+        {nomClasse && (
+          <Link href={lienClasse} className="hover:text-vert">
+            {nomClasse}
+          </Link>
+        )}
       </p>
 
       <h1 className="mt-4 font-serif text-4xl leading-tight font-semibold tracking-tight">
         {chapitre.titre}
       </h1>
-      <p className="mt-3 text-encre-douce">{situation}</p>
+      <p className="mt-3 text-encre-douce">
+        {chapitre.subjects?.nom ?? "Matière"}
+      </p>
 
       <section className="mt-14">
         <h2 className="border-t-2 border-vert pt-4 font-serif text-xl font-medium">

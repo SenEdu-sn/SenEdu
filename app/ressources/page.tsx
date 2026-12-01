@@ -1,23 +1,25 @@
 import Link from "next/link";
 import { createClient } from "@/lib/supabase/server";
+
 export const instant = false;
 
-type Chapitre = {
+type Serie = { id: number; nom: string; slug: string; ordre: number };
+
+type Niveau = {
   id: number;
-  titre: string;
+  nom: string;
+  slug: string;
   ordre: number;
-  subjects: { nom: string } | null;
-  levels: { nom: string } | null;
-  series: { nom: string } | null;
+  cycles: { nom: string; ordre: number } | null;
+  series: Serie[];
 };
 
-export default async function Ressources() {
+export default async function ChoixDeClasse() {
   const supabase = await createClient();
 
   const { data, error } = await supabase
-    .from("chapters")
-    .select("id, titre, ordre, subjects(nom), levels(nom), series(nom)")
-    .eq("archive", false)
+    .from("levels")
+    .select("id, nom, slug, ordre, cycles(nom, ordre), series(id, nom, slug, ordre)")
     .order("ordre");
 
   if (error) {
@@ -31,14 +33,13 @@ export default async function Ressources() {
     );
   }
 
-  const chapitres = (data ?? []) as unknown as Chapitre[];
+  const niveaux = (data ?? []) as unknown as Niveau[];
 
-  // Regroupe les chapitres par matière, niveau et série.
-  const groupes = new Map<string, Chapitre[]>();
-  for (const chapitre of chapitres) {
-    const serie = chapitre.series?.nom ? ` ${chapitre.series.nom}` : "";
-    const cle = `${chapitre.subjects?.nom ?? "Matière"} en ${chapitre.levels?.nom ?? ""}${serie}`;
-    groupes.set(cle, [...(groupes.get(cle) ?? []), chapitre]);
+  // Regroupe les niveaux par cycle, en gardant l'ordre du référentiel.
+  const cycles = new Map<string, Niveau[]>();
+  for (const niveau of niveaux) {
+    const cle = niveau.cycles?.nom ?? "Autres";
+    cycles.set(cle, [...(cycles.get(cle) ?? []), niveau]);
   }
 
   return (
@@ -48,42 +49,59 @@ export default async function Ressources() {
       </Link>
 
       <h1 className="mt-10 font-serif text-4xl leading-tight font-semibold tracking-tight">
-        Les ressources
+        Choisissez votre classe
       </h1>
       <p className="mt-4 max-w-[60ch] leading-relaxed text-encre-douce">
-        Le programme, rangé comme dans vos cours. Chaque chapitre réunira ses
-        fiches, ses exercices corrigés, son quiz et ses annales.
+        Le programme sénégalais, rangé comme dans vos cours. Chaque chapitre
+        réunira ses fiches, ses exercices corrigés, son quiz et ses annales.
       </p>
 
-      {groupes.size === 0 && (
+      {cycles.size === 0 && (
         <p className="mt-12 text-gris">
-          Aucun chapitre pour l’instant. Chargez le référentiel dans Supabase.
+          Aucun niveau pour l’instant. Chargez le référentiel dans Supabase.
         </p>
       )}
 
-      {[...groupes].map(([titre, liste]) => (
-        <section key={titre} className="mt-14">
+      {[...cycles].map(([cycle, liste]) => (
+        <section key={cycle} className="mt-14">
           <h2 className="border-t-2 border-vert pt-4 font-serif text-xl font-medium">
-            {titre}
+            {cycle}
           </h2>
-          <ul>
-            {liste.map((chapitre) => (
-              <li
-                key={chapitre.id}
-                className="border-t border-trait"
+
+          {liste.map((niveau) => {
+            const series = [...niveau.series].sort((a, b) => a.ordre - b.ordre);
+
+            return (
+              <div
+                key={niveau.id}
+                className="flex flex-wrap items-baseline gap-x-6 gap-y-2 border-t border-trait py-4"
               >
-                <Link
-                  href={`/ressources/${chapitre.id}`}
-                  className="flex items-baseline gap-4 py-4 hover:text-vert"
-                >
-                  <span className="w-6 shrink-0 text-sm text-gris">
-                    {chapitre.ordre}
-                  </span>
-                  <span className="font-serif text-lg">{chapitre.titre}</span>
-                </Link>
-              </li>
-            ))}
-          </ul>
+                {series.length === 0 ? (
+                  <Link
+                    href={`/ressources/${niveau.slug}`}
+                    className="font-serif text-lg hover:text-vert"
+                  >
+                    {niveau.nom}
+                  </Link>
+                ) : (
+                  <>
+                    <span className="font-serif text-lg">{niveau.nom}</span>
+                    <span className="flex flex-wrap gap-x-4 gap-y-2">
+                      {series.map((serie) => (
+                        <Link
+                          key={serie.id}
+                          href={`/ressources/${niveau.slug}/${serie.slug}`}
+                          className="text-sm text-gris hover:text-vert"
+                        >
+                          {serie.nom}
+                        </Link>
+                      ))}
+                    </span>
+                  </>
+                )}
+              </div>
+            );
+          })}
         </section>
       ))}
     </main>
