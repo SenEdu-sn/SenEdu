@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { MenuMobile } from "./MenuMobile";
 
 // Barre du haut du site : le logo à gauche, le menu à droite.
 // Les liens qui commencent par « /# » renvoient vers une partie
@@ -10,8 +11,9 @@ const liens = [
 ];
 
 export function EnTeteSite() {
+  // « sticky top-0 » : l'en-tête reste collé en haut quand on fait défiler la page.
   return (
-    <header className="relative border-b border-trait">
+    <header className="sticky top-0 z-20 border-b border-trait bg-white">
       {/* Lien invisible qui n'apparaît qu'au clavier (touche Tab) :
           il permet de sauter le menu et d'aller directement au contenu. */}
       <a
@@ -42,25 +44,8 @@ export function EnTeteSite() {
           ))}
         </nav>
 
-        {/* Téléphone : un bouton « Menu » qui déplie les mêmes liens.
-            <details> fait ça tout seul, sans JavaScript. */}
-        <details className="group w-full md:hidden [&_summary::-webkit-details-marker]:hidden">
-          <summary className="absolute top-3 right-3 flex min-h-11 cursor-pointer list-none items-center rounded px-4 text-encre group-open:bg-vert-pale">
-            <span className="group-open:hidden">Menu</span>
-            <span className="hidden group-open:inline">Fermer</span>
-          </summary>
-          <nav aria-label="Menu principal" className="flex flex-col pb-3">
-            {liens.map((lien) => (
-              <Link
-                key={lien.href}
-                href={lien.href}
-                className="border-t border-trait py-3 text-lg text-encre"
-              >
-                {lien.texte}
-              </Link>
-            ))}
-          </nav>
-        </details>
+        {/* Téléphone : le menu se replie derrière un bouton. */}
+        <MenuMobile liens={liens} />
       </div>
     </header>
   );

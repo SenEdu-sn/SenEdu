@@ -27,3 +27,10 @@ body {
   color: var(--color-encre);
   font-family: var(--font-sans);
 }
+
+/* L'en-tête reste visible en haut de l'écran : quand on clique sur un lien
+   vers une partie de la page (#offres, #equipe), on s'arrête un peu plus haut
+   pour que le titre ne soit pas caché dessous. */
+html {
+  scroll-padding-top: 5rem;
+}

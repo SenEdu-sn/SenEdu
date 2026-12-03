@@ -1,8 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
 import { createClient } from "@/lib/supabase/server";
-import { EnTeteSite } from "@/components/EnTeteSite";
-import { PiedDePage } from "@/components/PiedDePage";
 
 export const instant = false;
 
@@ -40,9 +38,7 @@ export default async function Accueil() {
 
   return (
     <>
-      <EnTeteSite />
-
-      <main id="contenu">
+      <main>
         {/* 1. L'accroche */}
         <section className="mx-auto max-w-6xl px-5 pt-12 sm:px-8 md:pt-20">
           <div className="flex flex-wrap items-end gap-x-16 gap-y-8">
@@ -323,7 +319,6 @@ export default async function Accueil() {
         </section>
       </main>
 
-      <PiedDePage />
     </>
   );
 }

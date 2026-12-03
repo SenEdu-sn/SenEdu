@@ -1,4 +1,4 @@
-import Link from "next/link";
+import { FilAriane } from "@/components/FilAriane";
 import { notFound } from "next/navigation";
 import { createClient } from "@/lib/supabase/server";
 import { ListeChapitres, type ChapitreListe } from "../../liste-chapitres";
@@ -21,7 +21,7 @@ export default async function PageSerie({
 
   if (error) {
     return (
-      <main className="mx-auto max-w-3xl px-8 py-24">
+      <main className="mx-auto max-w-3xl px-5 pt-10 pb-24 sm:px-8">
         <h1 className="font-serif text-3xl font-semibold">
           Cette classe est indisponible
         </h1>
@@ -54,19 +54,15 @@ export default async function PageSerie({
   const chapitres = (chapitresData ?? []) as unknown as ChapitreListe[];
 
   return (
-    <main className="mx-auto max-w-4xl px-8 py-20">
-      <Link href="/" className="font-serif text-xl font-semibold text-vert">
-        SenEdu
-      </Link>
-
-      <p className="mt-10 flex flex-wrap gap-x-4 text-sm text-gris">
-        <Link href="/ressources" className="hover:text-vert">
-          Toutes les classes
-        </Link>
-        <Link href={`/ressources/${niveau.slug}`} className="hover:text-vert">
-          {niveau.nom}
-        </Link>
-      </p>
+    <main className="mx-auto max-w-4xl px-5 pt-6 pb-20 sm:px-8">
+      <FilAriane
+        etapes={[
+          { texte: "Accueil", href: "/" },
+          { texte: "Ressources", href: "/ressources" },
+          { texte: niveau.nom, href: `/ressources/${niveau.slug}` },
+          { texte: serie.nom },
+        ]}
+      />
 
       <h1 className="mt-4 font-serif text-4xl leading-tight font-semibold tracking-tight">
         {niveau.nom} {serie.nom}
