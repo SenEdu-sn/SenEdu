@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { FilAriane } from "@/components/FilAriane";
 import { createClient } from "@/lib/supabase/server";
 
 export const instant = false;
@@ -24,7 +25,7 @@ export default async function ChoixDeClasse() {
 
   if (error) {
     return (
-      <main className="mx-auto max-w-3xl px-8 py-24">
+      <main className="mx-auto max-w-3xl px-5 pt-10 pb-24 sm:px-8">
         <h1 className="font-serif text-3xl font-semibold">
           Les ressources sont indisponibles
         </h1>
@@ -43,12 +44,10 @@ export default async function ChoixDeClasse() {
   }
 
   return (
-    <main className="mx-auto max-w-4xl px-8 py-20">
-      <Link href="/" className="font-serif text-xl font-semibold text-vert">
-        SenEdu
-      </Link>
+    <main className="mx-auto max-w-4xl px-5 pt-6 pb-20 sm:px-8">
+      <FilAriane etapes={[{ texte: "Accueil", href: "/" }, { texte: "Ressources" }]} />
 
-      <h1 className="mt-10 font-serif text-4xl leading-tight font-semibold tracking-tight">
+      <h1 className="mt-4 font-serif text-4xl leading-tight font-semibold tracking-tight">
         Choisissez votre classe
       </h1>
       <p className="mt-4 max-w-[60ch] leading-relaxed text-encre-douce">
@@ -79,7 +78,7 @@ export default async function ChoixDeClasse() {
                 {series.length === 0 ? (
                   <Link
                     href={`/ressources/${niveau.slug}`}
-                    className="font-serif text-lg hover:text-vert"
+                    className="inline-flex min-h-11 items-center font-serif text-lg hover:text-vert"
                   >
                     {niveau.nom}
                   </Link>
@@ -91,7 +90,7 @@ export default async function ChoixDeClasse() {
                         <Link
                           key={serie.id}
                           href={`/ressources/${niveau.slug}/${serie.slug}`}
-                          className="text-sm text-gris hover:text-vert"
+                          className="inline-flex min-h-11 min-w-11 items-center justify-center rounded border border-trait px-3 text-sm text-encre-douce hover:border-vert hover:text-vert"
                         >
                           {serie.nom}
                         </Link>
