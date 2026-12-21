@@ -3,15 +3,15 @@ titre: Limites et continuité
 slug: ts2-maths-limites-continuite-cours
 genre: fiche_cours
 acces: gratuit
-statut: brouillon
+statut: publiee
 mode: generee_ia_relue
 niveau: terminale
 serie: s2
 matiere: maths
 chapitre: limites-continuite
 duree_minutes: 25
-validateur:
-valide_le:
+validateur: Omar Nguer
+valide_le: 2026-12-21
 sources: Programme officiel de mathématiques, Terminales S2 et S4 (2006)
 ---
 
