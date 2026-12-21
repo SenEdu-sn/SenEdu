@@ -71,24 +71,24 @@ insert into public.exams (nom, slug, genre) values
 
 -- ---------------------------------------------------------------------
 -- Exemple travaillé : mathématiques en Terminale S2
--- Vérifier l'ordre et les intitulés avec le programme officiel.
+-- Aligné sur le programme officiel (Terminales S2 et S4, 2006, Office du Bac).
 -- ---------------------------------------------------------------------
 
 insert into public.chapters (subject_id, level_id, serie_id, titre, slug, ordre)
 select s.id, l.id, se.id, v.titre, v.slug, v.ordre
 from (values
-  ('Suites numériques',               'suites-numeriques',            1),
-  ('Limites et continuité',           'limites-continuite',           2),
-  ('Dérivation et étude de fonctions','derivation-etude-fonctions',   3),
-  ('Fonctions exponentielles',        'fonctions-exponentielles',     4),
-  ('Fonctions logarithmes',           'fonctions-logarithmes',        5),
-  ('Calcul intégral',                 'calcul-integral',              6),
-  ('Nombres complexes',               'nombres-complexes',            7),
+  ('Limites et continuité',           'limites-continuite',           1),
+  ('Dérivation et primitives',        'derivation-primitives',        2),
+  ('Étude des fonctions usuelles',    'etude-fonctions-usuelles',     3),
+  ('Fonction logarithme népérien',    'fonction-logarithme',          4),
+  ('Fonction exponentielle',          'fonction-exponentielle',       5),
+  ('Suites numériques',               'suites-numeriques',            6),
+  ('Calcul intégral',                 'calcul-integral',              7),
   ('Équations différentielles',       'equations-differentielles',    8),
-  ('Probabilités',                    'probabilites',                 9),
-  ('Statistique à deux variables',    'statistique-deux-variables',  10),
-  ('Géométrie dans l''espace',        'geometrie-espace',            11),
-  ('Similitudes planes',              'similitudes-planes',          12)
+  ('Statistique à deux variables',    'statistique-deux-variables',   9),
+  ('Probabilités',                    'probabilites',                10),
+  ('Nombres complexes',               'nombres-complexes',           11),
+  ('Similitudes planes directes',     'similitudes-planes',          12)
 ) as v(titre, slug, ordre)
 cross join (select id from public.subjects where slug = 'maths') s
 cross join (select id from public.levels   where slug = 'terminale') l
@@ -96,7 +96,7 @@ cross join (select se.id from public.series se
             join public.levels l2 on l2.id = se.level_id
             where l2.slug = 'terminale' and se.slug = 's2') se;
 
--- Notions du chapitre 5, pour montrer le niveau de détail attendu.
+-- Notions du chapitre 4 (logarithme), pour montrer le niveau de détail attendu.
 insert into public.notions (chapter_id, titre, ordre)
 select c.id, v.titre, v.ordre
 from (values
@@ -107,4 +107,4 @@ from (values
   ('Équations et inéquations avec ln',    5),
   ('Étude de fonctions contenant ln',     6)
 ) as v(titre, ordre)
-cross join (select id from public.chapters where slug = 'fonctions-logarithmes') c;
+cross join (select id from public.chapters where slug = 'fonction-logarithme') c;
