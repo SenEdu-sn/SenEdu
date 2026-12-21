@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { FilAriane } from "@/components/FilAriane";
 import { notFound } from "next/navigation";
 import { createClient } from "@/lib/supabase/server";
@@ -18,9 +19,19 @@ type Notion = { id: number; titre: string; ordre: number };
 type Ressource = {
   id: string;
   titre: string;
+  slug: string;
   genre: string;
   acces: string;
   duree_minutes: number | null;
+};
+
+const NOMS_GENRES: Record<string, string> = {
+  fiche_cours: "Fiche de cours",
+  fiche_methode: "Fiche méthode",
+  exercices: "Exercices",
+  annale: "Annale",
+  quiz: "Quiz",
+  article: "Article",
 };
 
 export default async function PageChapitre({
@@ -49,10 +60,11 @@ export default async function PageChapitre({
     supabase
       .from("resources")
       .select(
-        "id, titre, genre, acces, duree_minutes, resource_chapters!inner(chapter_id)",
+        "id, titre, slug, genre, acces, duree_minutes, resource_chapters!inner(chapter_id)",
       )
       .eq("resource_chapters.chapter_id", id)
-      .eq("statut", "publiee"),
+      .eq("statut", "publiee")
+      .order("titre"),
   ]);
 
   if (chapitreRes.error) {
@@ -141,22 +153,24 @@ export default async function PageChapitre({
         ) : (
           <ul>
             {ressources.map((ressource) => (
-              <li
-                key={ressource.id}
-                className="flex flex-wrap items-baseline gap-x-4 gap-y-1 border-t border-trait py-4"
-              >
-                <span className="w-24 shrink-0 text-sm text-gris capitalize">
-                  {ressource.genre}
-                </span>
-                <span className="font-serif text-lg">{ressource.titre}</span>
-                {ressource.duree_minutes && (
-                  <span className="text-sm text-gris">
-                    {ressource.duree_minutes} min
+              <li key={ressource.id} className="border-t border-trait">
+                <Link
+                  href={`/ressources/fiche/${ressource.slug}`}
+                  className="flex flex-wrap items-baseline gap-x-4 gap-y-1 py-4 hover:text-violet"
+                >
+                  <span className="w-32 shrink-0 text-sm text-gris">
+                    {NOMS_GENRES[ressource.genre] ?? ressource.genre}
                   </span>
-                )}
-                {ressource.acces === "premium" && (
-                  <span className="text-sm text-violet">Premium</span>
-                )}
+                  <span className="font-serif text-lg">{ressource.titre}</span>
+                  {ressource.duree_minutes && (
+                    <span className="text-sm text-gris">
+                      {ressource.duree_minutes} min
+                    </span>
+                  )}
+                  {ressource.acces === "premium" && (
+                    <span className="text-sm text-violet">Premium</span>
+                  )}
+                </Link>
               </li>
             ))}
           </ul>
