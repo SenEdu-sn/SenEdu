@@ -36,7 +36,7 @@ from (values
   ('calcul-integral',             'calcul-integral',             'Calcul intégral',                7),
   ('equations-differentielles',   'equations-differentielles',   'Équations différentielles',      8),
   ('statistique-deux-variables',  'statistique-deux-variables',  'Statistique à deux variables',   9),
-  ('probabilites',                'probabilites',                'Probabilités',                  10),
+  ('probabilites',                'denombrement-probabilites',   'Dénombrement et probabilités',  10),
   ('nombres-complexes',           'nombres-complexes',           'Nombres complexes',             11),
   ('similitudes-planes',          'similitudes-planes',          'Similitudes planes directes',   12)
 ) as v(ancien_slug, nouveau_slug, titre, ordre), ts2_maths t
