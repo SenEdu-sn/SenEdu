@@ -32,7 +32,26 @@ sources: Programme officiel de mathématiques, Terminales S2 et S4 (2006)
 - `statut` : `brouillon` (invisible sur le site), `publiee` ou `archivee`.
 - `mode` : `redigee` (écrite par nous) ou `generee_ia_relue` (rédigée avec l'IA puis relue).
 - `niveau`, `serie`, `matiere`, `chapitre` : les slugs du référentiel (`serie` vide au collège).
-- `validateur` et `valide_le` (AAAA-MM-JJ) : obligatoires pour publier.
+- `validateur` : obligatoire pour publier. `valide_le` (AAAA-MM-JJ) est facultatif.
+
+## Les annales
+
+Une annale se range dans `contenu/<matière>/<classe>/annales/` et couvre
+souvent plusieurs chapitres. Son en-tête remplace `chapitre` par
+`chapitres` (slugs séparés par des virgules) et ajoute l'examen :
+
+```
+genre: annale
+chapitres: nombres-complexes, limites-continuite, fonction-logarithme
+examen: bac
+annee: 2026
+series_examen: S2-S2A-S4-S5
+```
+
+`examen` est le slug de la table `exams` (`bfem`, `bac`, `ept`, `esp`…).
+L'annale apparaît dans la page Annales et sur la page de chacun de ses
+chapitres. Ses figures vont dans `public/images/annales/` et se citent
+avec un chemin qui commence par `/images/annales/`.
 
 ## Le contenu
 

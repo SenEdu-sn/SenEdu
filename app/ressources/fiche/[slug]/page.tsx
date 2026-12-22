@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ContenuFiche } from "@/components/ContenuFiche";
 import { FilAriane } from "@/components/FilAriane";
@@ -8,6 +9,7 @@ export const instant = false;
 type ChapitreLie = {
   id: number;
   titre: string;
+  ordre: number;
   subjects: { nom: string } | null;
   levels: { nom: string; slug: string } | null;
   series: { nom: string; slug: string } | null;
@@ -46,7 +48,7 @@ export default async function PageFiche({
   const { data, error } = await supabase
     .from("resources")
     .select(
-      "id, titre, genre, acces, contenu_md, duree_minutes, validateur, maj_le, resource_chapters(chapters(id, titre, subjects(nom), levels(nom, slug), series(nom, slug)))",
+      "id, titre, genre, acces, contenu_md, duree_minutes, validateur, maj_le, resource_chapters(chapters(id, titre, ordre, subjects(nom), levels(nom, slug), series(nom, slug)))",
     )
     .eq("slug", slug)
     .eq("statut", "publiee")
@@ -66,7 +68,13 @@ export default async function PageFiche({
   if (!data) notFound();
 
   const fiche = data as unknown as Fiche;
-  const chapitre = fiche.resource_chapters[0]?.chapters ?? null;
+  // Une fiche de cours a un seul chapitre ; une annale en couvre plusieurs.
+  const chapitres = fiche.resource_chapters
+    .map((lien) => lien.chapters)
+    .filter((c): c is ChapitreLie => c !== null)
+    .sort((a, b) => a.ordre - b.ordre);
+  const chapitre = chapitres[0] ?? null;
+  const estAnnale = fiche.genre === "annale";
 
   const nomClasse = [chapitre?.levels?.nom, chapitre?.series?.nom]
     .filter(Boolean)
@@ -83,15 +91,19 @@ export default async function PageFiche({
         etapes={[
           { texte: "Accueil", href: "/" },
           { texte: "Ressources", href: "/ressources" },
-          ...(nomClasse ? [{ texte: nomClasse, href: lienClasse }] : []),
-          ...(chapitre
-            ? [
-                {
-                  texte: chapitre.titre,
-                  href: `/ressources/chapitre/${chapitre.id}`,
-                },
-              ]
-            : []),
+          ...(estAnnale
+            ? [{ texte: "Annales", href: "/ressources/annales" }]
+            : [
+                ...(nomClasse ? [{ texte: nomClasse, href: lienClasse }] : []),
+                ...(chapitre
+                  ? [
+                      {
+                        texte: chapitre.titre,
+                        href: `/ressources/chapitre/${chapitre.id}`,
+                      },
+                    ]
+                  : []),
+              ]),
           { texte: fiche.titre },
         ]}
       />
@@ -110,6 +122,24 @@ export default async function PageFiche({
           {fiche.duree_minutes && fiche.validateur ? " · " : ""}
           {fiche.validateur ? `Relue par ${fiche.validateur}` : ""}
         </p>
+      )}
+
+      {estAnnale && chapitres.length > 0 && (
+        <nav aria-label="Chapitres couverts" className="mt-6">
+          <p className="text-sm text-gris">Chapitres couverts</p>
+          <ul className="mt-2 flex flex-wrap gap-2">
+            {chapitres.map((c) => (
+              <li key={c.id}>
+                <Link
+                  href={`/ressources/chapitre/${c.id}`}
+                  className="inline-flex min-h-11 items-center rounded border border-trait px-3 text-sm text-encre-douce hover:border-vert hover:text-vert"
+                >
+                  {c.titre}
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </nav>
       )}
 
       {fiche.acces === "gratuit" ? (
