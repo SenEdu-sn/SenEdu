@@ -377,7 +377,7 @@ const equipe = [
     nom: "Babacar Moussa Kane",
     parcours: [
       "Bac S2, mention Très bien",
-      "Prépa PC au Sénégal",
+      "Prépa PCSI/PC CPGE de Thiès",
       "Centrale Méditerranée, spécialité IA",
     ],
     photo: "/equipe/babacar.jpg",
