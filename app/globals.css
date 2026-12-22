@@ -34,3 +34,109 @@ body {
 html {
   scroll-padding-top: 5rem;
 }
+
+/* ------------------------------------------------------------------
+   Contenu des fiches (composant ContenuFiche).
+   Écrit en Markdown, donc mis en forme ici plutôt qu'avec des classes.
+   ------------------------------------------------------------------ */
+.fiche {
+  margin-top: 2.5rem;
+  font-size: 1.0625rem;
+  line-height: 1.7;
+  color: var(--color-encre);
+}
+
+.fiche > * + * {
+  margin-top: 1rem;
+}
+
+.fiche h2 {
+  margin-top: 3rem;
+  padding-top: 1rem;
+  border-top: 2px solid var(--color-vert);
+  font-family: var(--font-serif);
+  font-size: 1.5rem;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.fiche h3 {
+  margin-top: 2rem;
+  font-family: var(--font-serif);
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+.fiche strong {
+  font-weight: 600;
+  color: var(--color-encre);
+}
+
+.fiche ul,
+.fiche ol {
+  padding-left: 1.5rem;
+}
+
+.fiche ul {
+  list-style: disc;
+}
+
+.fiche ol {
+  list-style: decimal;
+}
+
+.fiche li + li {
+  margin-top: 0.35rem;
+}
+
+/* Les traits horizontaux séparent les parties : le titre h2 suffit. */
+.fiche hr {
+  display: none;
+}
+
+/* Les exemples sont écrits en citation (lignes qui commencent par >). */
+.fiche blockquote {
+  border-left: 3px solid var(--color-vert);
+  background: var(--color-vert-pale);
+  padding: 0.9rem 1.1rem;
+  border-radius: 0 0.375rem 0.375rem 0;
+}
+
+.fiche blockquote > * + * {
+  margin-top: 0.6rem;
+}
+
+.fiche-tableau {
+  overflow-x: auto;
+}
+
+.fiche table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+}
+
+.fiche th,
+.fiche td {
+  border-bottom: 1px solid var(--color-trait);
+  padding: 0.6rem 0.75rem;
+  text-align: left;
+  vertical-align: middle;
+}
+
+.fiche th {
+  font-weight: 600;
+  background: var(--color-papier);
+}
+
+/* Formules en bloc : défilement horizontal sur petit écran plutôt
+   qu'un débordement de la page. */
+.fiche .katex-display {
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 0.25rem 0;
+}
+
+.fiche .katex {
+  font-size: 1.08em;
+}
