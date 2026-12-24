@@ -21,7 +21,15 @@ const GENRES = ["fiche_cours", "fiche_methode", "exercices", "annale", "quiz", "
 const ACCES = ["gratuit", "inscrit", "premium"];
 const STATUTS = ["brouillon", "publiee", "archivee"];
 const MODES = ["redigee", "generee_ia_relue"];
-const OBLIGATOIRES = ["titre", "slug", "genre", "acces", "statut", "niveau", "matiere", "chapitre"];
+const OBLIGATOIRES = ["titre", "slug", "genre", "acces", "statut", "niveau", "matiere"];
+
+// « chapitre: a » ou « chapitres: a, b, c » (une annale couvre plusieurs chapitres).
+function slugsChapitres(e) {
+  return (e.chapitres || e.chapitre || "")
+    .split(",")
+    .map((s) => s.trim())
+    .filter(Boolean);
+}
 
 const args = process.argv.slice(2);
 const essai = args.includes("--essai");
@@ -54,6 +62,8 @@ async function listerFiches(dossier) {
 function verifierEnTete(e) {
   const problemes = [];
   for (const cle of OBLIGATOIRES) if (!e[cle]) problemes.push(`« ${cle} » manque`);
+  if (slugsChapitres(e).length === 0) problemes.push("« chapitre » (ou « chapitres ») manque");
+  if (e.examen && !/^\d{4}$/.test(e.annee || "")) problemes.push("une annale avec « examen » doit avoir une « annee » sur 4 chiffres");
   if (e.genre && !GENRES.includes(e.genre)) problemes.push(`genre inconnu : ${e.genre}`);
   if (e.acces && !ACCES.includes(e.acces)) problemes.push(`accès inconnu : ${e.acces}`);
   if (e.statut && !STATUTS.includes(e.statut)) problemes.push(`statut inconnu : ${e.statut}`);
@@ -67,11 +77,11 @@ function verifierEnTete(e) {
   return problemes;
 }
 
-async function trouverChapitre(supabase, e) {
+async function trouverChapitre(supabase, e, slugChapitre) {
   let requete = supabase
     .from("chapters")
     .select("id, titre, subjects!inner(slug), levels!inner(slug), series(slug)")
-    .eq("slug", e.chapitre)
+    .eq("slug", slugChapitre)
     .eq("subjects.slug", e.matiere)
     .eq("levels.slug", e.niveau);
   // Au collège, il n'y a pas de série.
@@ -86,7 +96,11 @@ async function trouverChapitre(supabase, e) {
 
 async function main() {
   const url = process.env.NEXT_PUBLIC_SUPABASE_URL;
-  const cle = process.env.SUPABASE_SERVICE_ROLE_KEY;
+  // L'essai ne fait que lire le référentiel, qui est public : la clé
+  // publique suffit. L'import, lui, exige la clé service_role.
+  const cle =
+    process.env.SUPABASE_SERVICE_ROLE_KEY ||
+    (essai ? process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY : undefined);
   if (!url || !cle) {
     console.error("NEXT_PUBLIC_SUPABASE_URL ou SUPABASE_SERVICE_ROLE_KEY manque dans .env.local.");
     process.exit(1);
@@ -120,17 +134,38 @@ async function main() {
       continue;
     }
 
-    const chapitre = await trouverChapitre(supabase, e);
-    if (!chapitre) {
+    const chapitres = [];
+    const introuvables = [];
+    for (const slugChapitre of slugsChapitres(e)) {
+      const chapitre = await trouverChapitre(supabase, e, slugChapitre);
+      if (chapitre) chapitres.push(chapitre);
+      else introuvables.push(slugChapitre);
+    }
+    if (introuvables.length) {
       console.log(
-        `✗ ${nom} : chapitre introuvable (${e.matiere} / ${e.niveau}${e.serie ? " " + e.serie : ""} / ${e.chapitre})`,
+        `✗ ${nom} : chapitre introuvable (${e.matiere} / ${e.niveau}${e.serie ? " " + e.serie : ""} / ${introuvables.join(", ")})`,
       );
       erreurs++;
       continue;
     }
 
+    let examen = null;
+    if (e.examen) {
+      const { data, error } = await supabase.from("exams").select("id, nom").eq("slug", e.examen).maybeSingle();
+      if (error) throw new Error(error.message);
+      if (!data) {
+        console.log(`✗ ${nom} : examen introuvable (${e.examen})`);
+        erreurs++;
+        continue;
+      }
+      examen = data;
+    }
+
+    const titres = chapitres.map((c) => `« ${c.titre} »`).join(", ");
+    const libelleExamen = examen ? `, ${examen.nom} ${e.annee}` : "";
+
     if (essai) {
-      console.log(`✓ ${nom} → « ${chapitre.titre} » (${e.statut}), rien n'est écrit`);
+      console.log(`✓ ${nom} → ${titres}${libelleExamen} (${e.statut}), rien n'est écrit`);
       continue;
     }
 
@@ -166,19 +201,37 @@ async function main() {
       .single();
     if (erreurRessource) throw new Error(`${nom} : ${erreurRessource.message}`);
 
-    // Rattache la fiche à son chapitre, et à lui seul.
+    // Rattache la fiche à ses chapitres, et à eux seuls.
+    const idsChapitres = chapitres.map((c) => c.id);
     const { error: erreurLien } = await supabase
       .from("resource_chapters")
-      .upsert({ resource_id: ressource.id, chapter_id: chapitre.id }, { onConflict: "resource_id,chapter_id" });
+      .upsert(
+        idsChapitres.map((chapter_id) => ({ resource_id: ressource.id, chapter_id })),
+        { onConflict: "resource_id,chapter_id" },
+      );
     if (erreurLien) throw new Error(`${nom} : ${erreurLien.message}`);
     const { error: erreurNettoyage } = await supabase
       .from("resource_chapters")
       .delete()
       .eq("resource_id", ressource.id)
-      .neq("chapter_id", chapitre.id);
+      .not("chapter_id", "in", `(${idsChapitres.join(",")})`);
     if (erreurNettoyage) throw new Error(`${nom} : ${erreurNettoyage.message}`);
 
-    console.log(`✓ ${nom} → « ${chapitre.titre} » (${existante ? "mise à jour" : "créée"}, ${e.statut})`);
+    // Rattache l'annale à son examen (la table n'a pas de clé unique :
+    // on efface puis on réécrit).
+    const { error: erreurEffacement } = await supabase.from("resource_exams").delete().eq("resource_id", ressource.id);
+    if (erreurEffacement) throw new Error(`${nom} : ${erreurEffacement.message}`);
+    if (examen) {
+      const { error: erreurExamen } = await supabase.from("resource_exams").insert({
+        resource_id: ressource.id,
+        exam_id: examen.id,
+        annee: Number(e.annee),
+        serie: e.series_examen || null,
+      });
+      if (erreurExamen) throw new Error(`${nom} : ${erreurExamen.message}`);
+    }
+
+    console.log(`✓ ${nom} → ${titres}${libelleExamen} (${existante ? "mise à jour" : "créée"}, ${e.statut})`);
   }
 
   if (erreurs) {

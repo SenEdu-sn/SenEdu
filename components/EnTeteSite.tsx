@@ -6,6 +6,7 @@ import { MenuMobile } from "./MenuMobile";
 // de la page d'accueil.
 const liens = [
   { href: "/ressources", texte: "Ressources" },
+  { href: "/ressources/annales", texte: "Annales" },
   { href: "/#offres", texte: "Cours particuliers" },
   { href: "/#equipe", texte: "Qui nous sommes" },
 ];

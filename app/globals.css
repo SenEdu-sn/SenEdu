@@ -106,6 +106,14 @@ html {
   margin-top: 0.6rem;
 }
 
+/* Figures (courbes, schémas) : centrées et jamais plus larges que l'écran. */
+.fiche img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 1.5rem auto;
+}
+
 .fiche-tableau {
   overflow-x: auto;
 }
