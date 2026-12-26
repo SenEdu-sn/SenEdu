@@ -6,7 +6,7 @@ acces: gratuit
 statut: publiee
 mode: generee_ia_relue
 niveau: terminale
-serie: s2
+serie: s1, s2
 matiere: physique-chimie
 chapitre: interferences-lumineuses
 duree_minutes: 40

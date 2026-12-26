@@ -42,10 +42,13 @@ const NOMS_GENRES: Record<string, string> = {
 
 export default async function PageFiche({
   params,
+  searchParams,
 }: {
   params: Promise<{ slug: string }>;
+  searchParams: Promise<{ chapitre?: string }>;
 }) {
   const { slug } = await params;
+  const { chapitre: idChapitre } = await searchParams;
   const supabase = await createClient();
 
   // Seules les ressources publiées sont lisibles (règle RLS de la base).
@@ -72,12 +75,15 @@ export default async function PageFiche({
   if (!data) notFound();
 
   const fiche = data as unknown as Fiche;
-  // Une fiche de cours a un seul chapitre ; une annale en couvre plusieurs.
+  // Une fiche de cours a un chapitre par série (un cours peut être commun à
+  // la S1 et à la S2) ; une annale en couvre plusieurs.
   const chapitres = fiche.resource_chapters
     .map((lien) => lien.chapters)
     .filter((c): c is ChapitreLie => c !== null)
     .sort((a, b) => a.ordre - b.ordre);
-  const chapitre = chapitres[0] ?? null;
+  // On reprend le chapitre d'où vient l'élève, sinon le premier.
+  const chapitre =
+    chapitres.find((c) => String(c.id) === idChapitre) ?? chapitres[0] ?? null;
   const estAnnale = fiche.genre === "annale";
   const examen = trouverExamen(fiche.resource_exams[0]?.exams?.slug ?? "");
 

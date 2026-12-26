@@ -31,6 +31,13 @@ function slugsChapitres(e) {
     .filter(Boolean);
 }
 
+// « serie: s2 » ou « serie: s1, s2 » (un cours commun à deux séries est
+// rattaché au chapitre de chacune). Vide au collège.
+function seriesDe(e) {
+  const series = (e.serie || "").split(",").map((s) => s.trim()).filter(Boolean);
+  return series.length ? series : [null];
+}
+
 const args = process.argv.slice(2);
 const essai = args.includes("--essai");
 const fichiersDemandes = args.filter((a) => !a.startsWith("--"));
@@ -77,7 +84,7 @@ function verifierEnTete(e) {
   return problemes;
 }
 
-async function trouverChapitre(supabase, e, slugChapitre) {
+async function trouverChapitre(supabase, e, slugChapitre, serie) {
   let requete = supabase
     .from("chapters")
     .select("id, titre, subjects!inner(slug), levels!inner(slug), series(slug)")
@@ -85,12 +92,12 @@ async function trouverChapitre(supabase, e, slugChapitre) {
     .eq("subjects.slug", e.matiere)
     .eq("levels.slug", e.niveau);
   // Au collège, il n'y a pas de série.
-  requete = e.serie
+  requete = serie
     ? requete.not("serie_id", "is", null)
     : requete.is("serie_id", null);
   const { data, error } = await requete;
   if (error) throw new Error(error.message);
-  const trouves = (data ?? []).filter((c) => (e.serie ? c.series?.slug === e.serie : true));
+  const trouves = (data ?? []).filter((c) => (serie ? c.series?.slug === serie : true));
   return trouves.length === 1 ? trouves[0] : null;
 }
 
@@ -136,14 +143,16 @@ async function main() {
 
     const chapitres = [];
     const introuvables = [];
-    for (const slugChapitre of slugsChapitres(e)) {
-      const chapitre = await trouverChapitre(supabase, e, slugChapitre);
-      if (chapitre) chapitres.push(chapitre);
-      else introuvables.push(slugChapitre);
+    for (const serie of seriesDe(e)) {
+      for (const slugChapitre of slugsChapitres(e)) {
+        const chapitre = await trouverChapitre(supabase, e, slugChapitre, serie);
+        if (chapitre) chapitres.push(chapitre);
+        else introuvables.push(serie ? `${slugChapitre} (${serie})` : slugChapitre);
+      }
     }
     if (introuvables.length) {
       console.log(
-        `✗ ${nom} : chapitre introuvable (${e.matiere} / ${e.niveau}${e.serie ? " " + e.serie : ""} / ${introuvables.join(", ")})`,
+        `✗ ${nom} : chapitre introuvable (${e.matiere} / ${e.niveau} / ${introuvables.join(", ")})`,
       );
       erreurs++;
       continue;
@@ -161,7 +170,8 @@ async function main() {
       examen = data;
     }
 
-    const titres = chapitres.map((c) => `« ${c.titre} »`).join(", ");
+    // Un cours commun à deux séries a deux chapitres du même nom.
+    const titres = [...new Set(chapitres.map((c) => `« ${c.titre} »`))].join(", ") + (e.serie?.includes(",") ? ` [${e.serie}]` : "");
     const libelleExamen = examen ? `, ${examen.nom} ${e.annee}` : "";
 
     if (essai) {
