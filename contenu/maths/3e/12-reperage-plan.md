@@ -12,7 +12,7 @@ chapitre: reperage-plan
 duree_minutes: 45
 validateur: Omar Nguer
 valide_le: 2026-12-26
-sources: Programme de mathématiques de 3e (ministère de l'Éducation nationale), fascicule ADEM Dakar
+sources: Programmes de mathématiques du premier cycle, Sénégal (2006), fascicule ADEM Dakar
 ---
 
 # Repérage dans le plan
@@ -131,7 +131,15 @@ Soit deux droites d'équations $y = ax + b$ et $y = a'x + b'$.
 > - $8 = -2 \times 3 + b$, donc $b = 14$ : $y = -2x + 14$.
 > - Vérification : cette droite passe par $B(5\,; 4)$, car $-10 + 14 = 4$. C'est normal, puisque $(BC) \perp (AB)$.
 
-**La médiatrice** de $[AB]$ est la droite perpendiculaire à $(AB)$ qui passe par le milieu de $[AB]$.
+**Droites particulières d'un triangle $ABC$ :**
+- la **médiatrice** de $[AB]$ est perpendiculaire à $(AB)$ et passe par le milieu de $[AB]$ ;
+- la **hauteur** issue de $C$ est perpendiculaire à $(AB)$ et passe par $C$ ;
+- la **médiane** issue de $C$ passe par $C$ et par le milieu de $[AB]$.
+
+> **Exemple fil rouge.** Le milieu de $[AB]$ est $J(3\,; 3)$.
+> - Médiatrice de $[AB]$ : son coefficient est $-2$ et $3 = -2 \times 3 + b$, donc $b = 9$ : $y = -2x + 9$.
+> - Hauteur issue de $C$ : c'est la droite $y = -2x + 14$, déjà trouvée.
+> - Médiane issue de $C$ : $C(3\,; 8)$ et $J(3\,; 3)$ ont la même abscisse. La droite est parallèle à l'axe des ordonnées : $x = 3$.
 
 ---
 

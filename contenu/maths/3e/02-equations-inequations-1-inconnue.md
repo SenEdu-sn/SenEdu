@@ -12,7 +12,7 @@ chapitre: equations-inequations-1-inconnue
 duree_minutes: 50
 validateur: Omar Nguer
 valide_le: 2026-12-26
-sources: Programme de mathématiques de 3e (ministère de l'Éducation nationale), fascicule ADEM Dakar
+sources: Programmes de mathématiques du premier cycle, Sénégal (2006), fascicule ADEM Dakar
 ---
 
 # Équations et inéquations à une inconnue

@@ -12,7 +12,7 @@ chapitre: angles-inscrits
 duree_minutes: 30
 validateur: Omar Nguer
 valide_le: 2026-12-26
-sources: Programme de mathématiques de 3e (ministère de l'Éducation nationale), fascicule ADEM Dakar
+sources: Programmes de mathématiques du premier cycle, Sénégal (2006), fascicule ADEM Dakar
 ---
 
 # Angles inscrits
