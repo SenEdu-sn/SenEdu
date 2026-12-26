@@ -32,6 +32,7 @@ sources: Programme officiel de mathématiques, Terminales S2 et S4 (2006)
 - `statut` : `brouillon` (invisible sur le site), `publiee` ou `archivee`.
 - `mode` : `redigee` (écrite par nous) ou `generee_ia_relue` (rédigée avec l'IA puis relue).
 - `niveau`, `serie`, `matiere`, `chapitre` : les slugs du référentiel (`serie` vide au collège).
+- `serie: s1, s2` : le cours est commun aux deux séries. On ne l'écrit qu'une fois (dans le dossier de la S2) et il apparaît dans les deux classes. Le slug du chapitre doit être le même dans les deux séries.
 - `validateur` : obligatoire pour publier. `valide_le` (AAAA-MM-JJ) est facultatif.
 
 ## Les annales

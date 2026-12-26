@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" width="480" height="360" role="img"><title>Produit vectoriel</title><rect width="480" height="360" fill="#ffffff"/>
+<polygon points="150.0,250.0 300.0,275.0 405.0,210.0 255.0,185.0" fill="#e8f0eb" fill-opacity="1" stroke="#8a9a91" stroke-width="1.2" stroke-linejoin="round"/>
+<line x1="150.0" y1="250.0" x2="292.1" y2="273.7" stroke="#17533f" stroke-width="3"/><polygon points="300.0,275.0 291.6,269.6 290.3,277.3" fill="#17533f"/>
+<line x1="150.0" y1="250.0" x2="248.2" y2="189.2" stroke="#6a4c93" stroke-width="3"/><polygon points="255.0,185.0 245.1,186.5 249.2,193.2" fill="#6a4c93"/>
+<line x1="150.0" y1="250.0" x2="150.0" y2="78.0" stroke="#b4532a" stroke-width="3"/><polygon points="150.0,70.0 146.1,79.2 153.9,79.2" fill="#b4532a"/>
+<polyline fill="none" stroke="#8a9a91" stroke-width="1.4" points="150.0,232.0 166.0,234.7 166.0,252.7"/>
+<text x="226" y="292" fill="#17533f" font-size="20" text-anchor="start" font-family="Georgia, serif" font-style="italic">u</text><line x1="226.0" y1="275.6" x2="238.4" y2="275.6" stroke="#17533f" stroke-width="1.2"/><path d="M234.4 272.6 L238.4 275.6 L234.4 278.6" fill="none" stroke="#17533f" stroke-width="1.2"/>
+<text x="196" y="196" fill="#6a4c93" font-size="20" text-anchor="start" font-family="Georgia, serif" font-style="italic">v</text><line x1="196.0" y1="179.6" x2="208.4" y2="179.6" stroke="#6a4c93" stroke-width="1.2"/><path d="M204.4 176.6 L208.4 179.6 L204.4 182.6" fill="none" stroke="#6a4c93" stroke-width="1.2"/>
+<text x="166" y="84" fill="#b4532a" font-size="20" text-anchor="start" font-family="Georgia, serif" font-style="italic">u</text><line x1="166.0" y1="67.6" x2="178.4" y2="67.6" stroke="#b4532a" stroke-width="1.2"/><path d="M174.4 64.6 L178.4 67.6 L174.4 70.6" fill="none" stroke="#b4532a" stroke-width="1.2"/>
+<text x="182" y="84" fill="#b4532a" font-size="17" text-anchor="start" font-family="Georgia, serif" font-style="italic">∧</text>
+<text x="200" y="84" fill="#b4532a" font-size="20" text-anchor="start" font-family="Georgia, serif" font-style="italic">v</text><line x1="200.0" y1="67.6" x2="212.4" y2="67.6" stroke="#b4532a" stroke-width="1.2"/><path d="M208.4 64.6 L212.4 67.6 L208.4 70.6" fill="none" stroke="#b4532a" stroke-width="1.2"/>
+<text x="300" y="240" fill="#13251c" font-size="15" text-anchor="middle" font-family="system-ui, sans-serif">aire = ‖u ∧ v‖</text>
+<text x="136" y="264" fill="#13251c" font-size="19" text-anchor="middle" font-family="Georgia, serif" font-style="italic">O</text>
+</svg>

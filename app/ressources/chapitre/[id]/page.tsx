@@ -139,7 +139,9 @@ export default async function PageChapitre({
             {ressources.map((ressource) => (
               <li key={ressource.id} className="border-t border-trait">
                 <Link
-                  href={`/ressources/fiche/${ressource.slug}`}
+                  // « ?chapitre= » garde la bonne classe quand un cours est
+                  // commun à deux séries.
+                  href={`/ressources/fiche/${ressource.slug}?chapitre=${chapitre.id}`}
                   className="flex flex-wrap items-baseline gap-x-4 gap-y-1 py-4 hover:text-violet"
                 >
                   <span className="w-32 shrink-0 text-sm text-gris">
