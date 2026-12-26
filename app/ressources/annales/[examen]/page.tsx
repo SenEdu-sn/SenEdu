@@ -6,6 +6,8 @@ import { trouverExamen } from "../examens";
 
 export const instant = false;
 
+type Matiere = { nom: string; slug: string; ordre: number };
+
 type Annale = {
   id: string;
   titre: string;
@@ -13,17 +15,20 @@ type Annale = {
   resource_exams: { annee: number | null; serie: string | null }[];
   resource_chapters: {
     chapters: {
-      partie: string | null;
-      subjects: { nom: string } | null;
+      subjects: Matiere | null;
       series: { nom: string } | null;
     } | null;
   }[];
 };
 
+const SANS_MATIERE: Matiere = { nom: "Autres", slug: "autres", ordre: 999 };
+
 export default async function PageExamen({
   params,
+  searchParams,
 }: {
   params: Promise<{ examen: string }>;
+  searchParams: Promise<{ [cle: string]: string | string[] | undefined }>;
 }) {
   const { examen: slug } = await params;
   const examen = trouverExamen(slug);
@@ -35,7 +40,7 @@ export default async function PageExamen({
   const { data, error } = await supabase
     .from("resources")
     .select(
-      "id, titre, slug, resource_exams!inner(annee, serie, exams!inner(slug)), resource_chapters(chapters(partie, subjects(nom), series(nom)))",
+      "id, titre, slug, resource_exams!inner(annee, serie, exams!inner(slug)), resource_chapters(chapters(subjects(nom, slug, ordre), series(nom)))",
     )
     .eq("genre", "annale")
     .eq("statut", "publiee")
@@ -54,11 +59,28 @@ export default async function PageExamen({
 
   const annales = (data ?? []) as unknown as Annale[];
 
-  // Une section par année, la plus récente en premier ; dans l'année,
-  // les annales sont rangées par matière.
-  const matiereDe = (a: Annale) => a.resource_chapters[0]?.chapters?.subjects?.nom ?? "";
+  // Une épreuve porte sur une seule matière : celle de ses chapitres.
+  const matiereDe = (a: Annale) => a.resource_chapters[0]?.chapters?.subjects ?? SANS_MATIERE;
+
+  // Les matières de cet examen, dans l'ordre du référentiel, avec leurs annales.
+  const parMatiere = new Map<string, { matiere: Matiere; annales: Annale[] }>();
+  for (const annale of annales) {
+    const matiere = matiereDe(annale);
+    const groupe = parMatiere.get(matiere.slug) ?? { matiere, annales: [] };
+    groupe.annales.push(annale);
+    parMatiere.set(matiere.slug, groupe);
+  }
+  const matieres = [...parMatiere.values()].sort((a, b) => a.matiere.ordre - b.matiere.ordre);
+
+  // La matière affichée est gardée dans l'adresse (?matiere=maths), comme
+  // dans les pages des classes : on la retrouve en revenant en arrière.
+  const demandee = (await searchParams).matiere;
+  const active =
+    matieres.find((m) => m.matiere.slug === demandee) ?? matieres[0];
+
+  // Dans la matière, une section par année, la plus récente en premier.
   const parAnnee = new Map<number, Annale[]>();
-  for (const annale of [...annales].sort((a, b) => matiereDe(a).localeCompare(matiereDe(b), "fr"))) {
+  for (const annale of active?.annales ?? []) {
     const annee = annale.resource_exams[0]?.annee ?? 0;
     parAnnee.set(annee, [...(parAnnee.get(annee) ?? []), annale]);
   }
@@ -95,32 +117,63 @@ export default async function PageExamen({
         )}
       </p>
 
-      {annees.length === 0 && (
+      {matieres.length === 0 && (
         <p className="mt-12 max-w-[60ch] leading-relaxed text-gris">
           Pas encore d’annale corrigée pour cet examen. Nous les publions au
           fur et à mesure, en commençant par les sujets les plus récents.
         </p>
       )}
 
+      {matieres.length > 1 && (
+        <nav aria-label="Matières" className="mt-8">
+          <ul className="flex flex-wrap gap-2">
+            {matieres.map(({ matiere, annales: liste }) => {
+              const choisie = matiere.slug === active?.matiere.slug;
+              return (
+                <li key={matiere.slug}>
+                  <Link
+                    href={`?matiere=${matiere.slug}`}
+                    scroll={false}
+                    aria-current={choisie ? "true" : undefined}
+                    className={`inline-flex min-h-11 items-center gap-2 rounded border px-4 ${
+                      choisie
+                        ? "border-vert bg-vert text-white"
+                        : "border-trait text-encre hover:border-vert hover:text-vert"
+                    }`}
+                  >
+                    {matiere.nom}
+                    <span className={`text-sm ${choisie ? "text-white" : "text-gris"}`}>
+                      {liste.length}
+                    </span>
+                  </Link>
+                </li>
+              );
+            })}
+          </ul>
+        </nav>
+      )}
+
+      {active && matieres.length === 1 && (
+        <p className="mt-8 font-medium text-encre-douce">{active.matiere.nom}</p>
+      )}
+
       {annees.map((annee) => (
-        <section key={annee} className="mt-14">
+        <section key={annee} className="mt-10">
           <h2 className="border-t-2 border-violet pt-4 font-serif text-xl font-medium">
             {annee || "Année non précisée"}
           </h2>
           <ul>
             {parAnnee.get(annee)!.map((annale) => {
               const lien = annale.resource_exams[0];
-              const chapitre = annale.resource_chapters[0]?.chapters;
-              const series = lien?.serie ? `Séries ${lien.serie}` : chapitre?.series?.nom;
+              const series = lien?.serie
+                ? `Séries ${lien.serie}`
+                : annale.resource_chapters[0]?.chapters?.series?.nom;
               return (
                 <li key={annale.id} className="border-t border-trait">
                   <Link
                     href={`/ressources/fiche/${annale.slug}`}
                     className="flex flex-wrap items-baseline gap-x-4 gap-y-1 py-4 hover:text-violet"
                   >
-                    <span className="w-36 shrink-0 text-sm text-gris">
-                      {chapitre?.subjects?.nom ?? ""}
-                    </span>
                     <span className="font-serif text-lg">{annale.titre}</span>
                     {series && <span className="text-sm text-gris">{series}</span>}
                   </Link>
