@@ -80,7 +80,7 @@ export default async function PageNiveau({
   // Au collège, pas de série : on affiche directement les chapitres.
   const { data: chapitresData } = await supabase
     .from("chapters")
-    .select("id, titre, ordre, subjects(nom)")
+    .select("id, titre, ordre, partie, subjects(nom, slug, ordre), notions(titre, ordre)")
     .eq("level_id", niveau.id)
     .is("serie_id", null)
     .eq("archive", false)

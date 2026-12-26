@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import { ContenuFiche } from "@/components/ContenuFiche";
 import { FilAriane } from "@/components/FilAriane";
 import { createClient } from "@/lib/supabase/server";
+import { rubrique } from "../../rubrique";
 
 export const instant = false;
 
@@ -10,7 +11,8 @@ type ChapitreLie = {
   id: number;
   titre: string;
   ordre: number;
-  subjects: { nom: string } | null;
+  partie: string | null;
+  subjects: { nom: string; slug: string } | null;
   levels: { nom: string; slug: string } | null;
   series: { nom: string; slug: string } | null;
 };
@@ -48,7 +50,7 @@ export default async function PageFiche({
   const { data, error } = await supabase
     .from("resources")
     .select(
-      "id, titre, genre, acces, contenu_md, duree_minutes, validateur, maj_le, resource_chapters(chapters(id, titre, ordre, subjects(nom), levels(nom, slug), series(nom, slug)))",
+      "id, titre, genre, acces, contenu_md, duree_minutes, validateur, maj_le, resource_chapters(chapters(id, titre, ordre, partie, subjects(nom, slug), levels(nom, slug), series(nom, slug)))",
     )
     .eq("slug", slug)
     .eq("statut", "publiee")
@@ -79,10 +81,13 @@ export default async function PageFiche({
   const nomClasse = [chapitre?.levels?.nom, chapitre?.series?.nom]
     .filter(Boolean)
     .join(" ");
+  // « ?matiere= » rouvre la liste sur la bonne matière.
+  const matiere = chapitre ? rubrique(chapitre) : null;
+  const choixMatiere = matiere ? `?matiere=${matiere.slug}` : "";
   const lienClasse = chapitre?.levels
     ? chapitre.series
-      ? `/ressources/${chapitre.levels.slug}/${chapitre.series.slug}`
-      : `/ressources/${chapitre.levels.slug}`
+      ? `/ressources/${chapitre.levels.slug}/${chapitre.series.slug}${choixMatiere}`
+      : `/ressources/${chapitre.levels.slug}${choixMatiere}`
     : "/ressources";
 
   return (
@@ -117,7 +122,7 @@ export default async function PageFiche({
 
       <p className="mt-6 text-sm font-medium tracking-wide text-violet uppercase">
         {NOMS_GENRES[fiche.genre] ?? fiche.genre}
-        {chapitre?.subjects?.nom ? ` · ${chapitre.subjects.nom}` : ""}
+        {matiere ? ` · ${matiere.nom}` : ""}
         {nomClasse ? ` · ${nomClasse}` : ""}
       </p>
       <h1 className="mt-2 font-serif text-4xl leading-tight font-semibold tracking-tight">
