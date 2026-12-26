@@ -3,6 +3,7 @@ import { FilAriane } from "@/components/FilAriane";
 import { notFound } from "next/navigation";
 import { createClient } from "@/lib/supabase/server";
 import { ListeChapitres, type ChapitreListe } from "../liste-chapitres";
+import { LienAnnales } from "../lien-annales";
 
 export const instant = false;
 
@@ -55,6 +56,7 @@ export default async function PageNiveau({
         <h1 className="mt-4 font-serif text-4xl leading-tight font-semibold tracking-tight">
           {niveau.nom}
         </h1>
+        <LienAnnales niveau={niveau.slug} />
         <p className="mt-4 text-encre-douce">
           Choisissez votre série pour voir le programme correspondant.
         </p>
@@ -95,6 +97,7 @@ export default async function PageNiveau({
       <h1 className="mt-4 font-serif text-4xl leading-tight font-semibold tracking-tight">
         {niveau.nom}
       </h1>
+      <LienAnnales niveau={niveau.slug} />
 
       <ListeChapitres chapitres={chapitres} />
     </main>

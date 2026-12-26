@@ -49,9 +49,11 @@ annee: 2026
 series_examen: S2-S2A-S4-S5
 ```
 
-`examen` est le slug de la table `exams` (`bfem`, `bac`, `ept`, `esp`…).
-L'annale apparaît dans la page Annales et sur la page de chacun de ses
-chapitres. Ses figures vont dans `public/images/annales/` et se citent
+`examen` est le slug de la table `exams`. La section Annales du site
+présente `bfem`, `bac`, `ept`, `esp`, `ipsl`, `ensae`, `insa` et `ems`, dans cet ordre
+(liste dans `app/ressources/annales/examens.ts`). L'annale apparaît sur
+la page de son examen (`/ressources/annales/bac`) et sur la page de chacun
+de ses chapitres. Ses figures vont dans `public/images/annales/` et se citent
 avec un chemin qui commence par `/images/annales/`.
 
 ## Le contenu

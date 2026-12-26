@@ -4,6 +4,7 @@ import { ContenuFiche } from "@/components/ContenuFiche";
 import { FilAriane } from "@/components/FilAriane";
 import { createClient } from "@/lib/supabase/server";
 import { rubrique } from "../../rubrique";
+import { trouverExamen } from "../../annales/examens";
 
 export const instant = false;
 
@@ -27,6 +28,7 @@ type Fiche = {
   validateur: string | null;
   maj_le: string;
   resource_chapters: { chapters: ChapitreLie | null }[];
+  resource_exams: { exams: { slug: string } | null }[];
 };
 
 const NOMS_GENRES: Record<string, string> = {
@@ -53,7 +55,7 @@ export default async function PageFiche({
   const { data, error } = await supabase
     .from("resources")
     .select(
-      "id, titre, genre, acces, contenu_md, duree_minutes, validateur, maj_le, resource_chapters(chapters(id, titre, ordre, partie, subjects(nom, slug), levels(nom, slug), series(nom, slug)))",
+      "id, titre, genre, acces, contenu_md, duree_minutes, validateur, maj_le, resource_chapters(chapters(id, titre, ordre, partie, subjects(nom, slug), levels(nom, slug), series(nom, slug))), resource_exams(exams(slug))",
     )
     .eq("slug", slug)
     .eq("statut", "publiee")
@@ -83,6 +85,7 @@ export default async function PageFiche({
   const chapitre =
     chapitres.find((c) => String(c.id) === idChapitre) ?? chapitres[0] ?? null;
   const estAnnale = fiche.genre === "annale";
+  const examen = trouverExamen(fiche.resource_exams[0]?.exams?.slug ?? "");
 
   const nomClasse = [chapitre?.levels?.nom, chapitre?.series?.nom]
     .filter(Boolean)
@@ -103,7 +106,12 @@ export default async function PageFiche({
           { texte: "Accueil", href: "/" },
           { texte: "Ressources", href: "/ressources" },
           ...(estAnnale
-            ? [{ texte: "Annales", href: "/ressources/annales" }]
+            ? [
+                { texte: "Annales", href: "/ressources/annales" },
+                ...(examen
+                  ? [{ texte: examen.nom, href: `/ressources/annales/${examen.slug}` }]
+                  : []),
+              ]
             : [
                 ...(nomClasse ? [{ texte: nomClasse, href: lienClasse }] : []),
                 ...(chapitre
