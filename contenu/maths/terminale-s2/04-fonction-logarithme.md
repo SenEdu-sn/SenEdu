@@ -195,17 +195,42 @@ Il a les mêmes propriétés algébriques que $\ln$, et il vérifie $\log 10 = 1
 
 **Exercice 1.** Simplifier $A = \ln 50 + \ln 2 - 2\ln 5$ et $B = \ln(e^3) - \ln\dfrac{1}{e}$.
 
+**Indices.**
+
+- Rappelle-toi : $\ln a + \ln b = \ln(ab)$, $\ln a - \ln b = \ln\dfrac{a}{b}$ et $n\ln a = \ln(a^n)$.
+- Pour $A$, regroupe tout dans un seul $\ln$, avec $2\ln 5 = \ln 25$. Pour $B$, écris $\dfrac{1}{e} = e^{-1}$.
+
 **Exercice 2.** Résoudre dans $\mathbb{R}$ l'équation $\ln(x + 2) + \ln(x - 2) = \ln 5$.
 
+**Indices.**
+
+- Commence par le domaine : ce qui est dans chaque $\ln$ doit être strictement positif.
+- Regroupe le membre de gauche en un seul logarithme, puis utilise $\ln a = \ln b \iff a = b$. N'oublie pas de vérifier que tes solutions sont dans le domaine.
+
 **Exercice 3.** Résoudre dans $\mathbb{R}$ l'inéquation $\ln(3 - x) \geq 0$.
+
+**Indices.**
+
+- Cherche d'abord pour quels $x$ l'expression $\ln(3 - x)$ existe.
+- Remplace $0$ par $\ln 1$ : la fonction $\ln$ est strictement croissante, donc tu peux comparer ce qu'il y a à l'intérieur.
 
 **Exercice 4.** Soit $f(x) = \dfrac{\ln x}{x}$ sur $]0\,;+\infty[$.
 1. Calculer les limites de $f$ en $0$ et en $+\infty$, et interpréter graphiquement.
 2. Calculer $f'(x)$ et dresser le tableau de variations de $f$.
 
+**Indices.**
+
+- 1) En $0^+$, regarde séparément $\ln x$ et $\dfrac{1}{x}$. En $+\infty$, c'est une limite de croissance comparée du cours.
+- 2) Utilise la formule du quotient. Le dénominateur $x^2$ est positif, donc le signe de $f'(x)$ est celui du numérateur : résous $1 - \ln x > 0$.
+
 **Exercice 5.** Déterminer une primitive de chaque fonction.
 1. $f(x) = \dfrac{3x^2}{x^3 + 1}$ sur $]-1\,;+\infty[$
 2. $g(x) = \dfrac{1}{x\ln x}$ sur $]1\,;+\infty[$
+
+**Indices.**
+
+- Les deux fonctions cachent la même forme : $\dfrac{u'}{u}$, dont une primitive est $\ln|u|$.
+- 1) Essaie $u = x^3 + 1$. 2) Écris $g(x) = \dfrac{1/x}{\ln x}$ : qui est $u$ ?
 
 ### Corrigés
 

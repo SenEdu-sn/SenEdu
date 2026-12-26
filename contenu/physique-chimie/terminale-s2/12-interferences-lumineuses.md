@@ -133,9 +133,24 @@ La lumière visible n'est qu'une petite partie des ondes électromagnétiques, a
 
 **Exercice 1.** Avec $a = 0{,}50$ mm et $D = 1{,}5$ m, on mesure $16{,}5$ mm entre la frange centrale et la dixième frange brillante. Calculer l'interfrange, puis la longueur d'onde et la fréquence de la lumière.
 
+**Indices.**
+
+- Combien d'interfranges y a-t-il entre la frange centrale et la dixième frange brillante ?
+- $i = \dfrac{\lambda D}{a}$ : isole $\lambda$ et mets toutes les longueurs en mètres. Puis $\nu = \dfrac{c}{\lambda}$.
+
 **Exercice 2.** Avec $a = 1{,}0$ mm et $D = 2{,}0$ m, on éclaire les fentes avec deux radiations, $\lambda_1 = 0{,}60$ µm et $\lambda_2 = 0{,}48$ µm. À quelle distance du centre les franges brillantes des deux systèmes coïncident-elles pour la première fois ?
 
+**Indices.**
+
+- Une frange brillante de la première radiation est en $x = k_1\dfrac{\lambda_1D}{a}$. Écris la même chose pour la deuxième et égale les deux positions.
+- Tu obtiens $k_1\lambda_1 = k_2\lambda_2$. Cherche les plus petits entiers non nuls qui conviennent, en simplifiant la fraction $\dfrac{\lambda_2}{\lambda_1}$.
+
 **Exercice 3.** Que devient l'interfrange si on double la distance entre les fentes ? Si on double la distance à l'écran ? Si on remplace une lumière rouge par une lumière bleue ?
+
+**Indices.**
+
+- Pars de la formule $i = \dfrac{\lambda D}{a}$ et change une seule grandeur à la fois.
+- Entre le rouge et le bleu, quelle lumière a la plus grande longueur d'onde ?
 
 ### Corrigés
 

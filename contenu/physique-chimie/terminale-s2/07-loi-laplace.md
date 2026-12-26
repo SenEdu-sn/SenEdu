@@ -123,11 +123,31 @@ On prend $g = 10\ \text{m}\cdot\text{s}^{-2}$ et $\mu_0 = 4\pi \cdot 10^{-7}$ SI
 
 **Exercice 1.** Une tige de $50$ g, de longueur utile $20$ cm, glisse sans frottement sur deux rails horizontaux. $B = 0{,}10$ T (vertical), $I = 10$ A. Calculer la force de Laplace, puis la vitesse de la tige après $50$ cm de parcours, sachant qu'elle part du repos et que $I$ est maintenu constant.
 
+**Indices.**
+
+- Force de Laplace : $F = BI\ell$ quand la tige est perpendiculaire au champ. Mets la longueur en mètres.
+- Pour la vitesse, applique le théorème de l'énergie cinétique : quelles forces travaillent sur un trajet horizontal ?
+
 **Exercice 2.** On incline les rails de l'exercice 1 d'un angle $\alpha$, le champ restant vertical. Pour quelle valeur de $\alpha$ la tige est-elle en équilibre ?
+
+**Indices.**
+
+- Dessine la tige vue de côté avec ses trois forces. Le champ est vertical : la force de Laplace est donc horizontale, pas parallèle aux rails.
+- À l'équilibre, projette les forces le long des rails : la réaction disparaît et il reste une relation entre $F$, $P$ et $\tan\alpha$.
 
 **Exercice 3.** Une balance de Cotton à bras égaux a un conducteur de $2{,}0$ cm parcouru par $5{,}0$ A. L'équilibre est obtenu avec une masse de $0{,}50$ g. Calculer $B$.
 
+**Indices.**
+
+- La balance a des bras égaux : à l'équilibre, la force de Laplace a la même intensité que le poids de la masse.
+- Écris $BI\ell = mg$ et isole $B$, avec la masse en kg et la longueur en m.
+
 **Exercice 4.** Un cadre carré de $5{,}0$ cm de côté comporte $100$ spires parcourues par $0{,}20$ A, dans un champ de $0{,}30$ T. Calculer le moment maximal du couple.
+
+**Indices.**
+
+- Le moment du couple est $\mathcal{M} = NBIS\sin\theta$. Pour quelle valeur de $\sin\theta$ est-il maximal ?
+- Calcule la surface du carré en m² : $5{,}0$ cm $= 0{,}050$ m.
 
 ### Corrigés
 

@@ -158,13 +158,33 @@ Quand les deux réactions inverses ont lieu à la même vitesse, la composition 
 1. Déterminer sa formule brute.
 2. Donner les formules semi-développées, les noms et les classes de ses isomères alcools.
 
+**Indices.**
+
+- 1) La formule générale est $\text{C}_n\text{H}_{2n+2}\text{O}$, donc $M = 14n + 18$. Le pourcentage de carbone est $\dfrac{12n}{14n + 18}$.
+- 2) Dessine d'abord les chaînes possibles (droite, puis ramifiée), puis déplace le groupe $\text{OH}$. La classe dépend du nombre de carbones liés au carbone qui porte $\text{OH}$.
+
 **Exercice 2.** L'un des alcools de l'exercice 1, noté $A$, donne par oxydation ménagée un composé $B$ qui réagit avec la 2,4-DNPH, mais pas avec la liqueur de Fehling. Identifier $A$ et $B$.
+
+**Indices.**
+
+- Un test positif à la 2,4-DNPH indique un aldéhyde ou une cétone. La liqueur de Fehling ne réagit qu'avec les aldéhydes.
+- Quelle classe d'alcool donne une cétone par oxydation ménagée ? Cherche-la dans la liste de l'exercice 1.
 
 **Exercice 3.** On oxyde $4{,}6$ g d'éthanol en acide éthanoïque avec une solution acidifiée de permanganate de potassium à $0{,}50\ \text{mol}\cdot\text{L}^{-1}$.
 1. Écrire l'équation-bilan.
 2. Calculer le volume minimal de solution nécessaire.
 
+**Indices.**
+
+- 1) Écris les deux demi-équations : éthanol / acide éthanoïque et $\text{MnO}_4^-/\text{Mn}^{2+}$. Multiplie-les pour échanger le même nombre d'électrons.
+- 2) Calcule la quantité d'éthanol, utilise les coefficients du bilan pour trouver celle de $\text{MnO}_4^-$, puis $V = \dfrac{n}{C}$.
+
 **Exercice 4.** On mélange $0{,}30$ mol d'acide éthanoïque et $0{,}30$ mol de propan-2-ol. Écrire l'équation, nommer l'ester et calculer la masse obtenue à l'équilibre.
+
+**Indices.**
+
+- Acide + alcool $\rightleftharpoons$ ester + eau. Dans le propan-2-ol, repère la classe de l'alcool : elle fixe la limite de l'estérification.
+- Pour un mélange équimolaire avec un alcool secondaire, le rendement est d'environ $60\,\%$. Calcule la quantité d'ester, puis $m = nM$.
 
 ### Corrigés
 

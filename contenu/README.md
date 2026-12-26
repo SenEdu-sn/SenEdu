@@ -59,6 +59,34 @@ Markdown classique. Les formules s'écrivent en LaTeX : `$...$` dans le texte,
 `$$...$$` pour une formule centrée. Les lignes qui commencent par `>`
 s'affichent dans un encadré (on s'en sert pour les exemples).
 
+## Les exercices, les indices et les corrections
+
+Sur le site, les indices et la correction de chaque exercice sont repliés :
+l'élève cherche d'abord, puis ouvre ce dont il a besoin. Pour cela, un cours
+se termine toujours de la même façon :
+
+```
+## Exercices d'application
+
+**Exercice 1.** L'énoncé.
+
+**Indices.**
+
+- Le premier indice rappelle la méthode.
+- Le deuxième aide à démarrer, sans donner le résultat.
+
+### Corrigés
+
+**Exercice 1.** La correction.
+```
+
+Un indice tient sur une seule ligne, qui commence par `- `. Le numéro de
+l'exercice doit être le même dans l'énoncé et dans le corrigé.
+
+Dans une annale, on écrit les corrigés sous des titres `## Corrigé de…`, avec
+un titre `### Question 1` par question. Les indices se placent juste sous le
+titre de la question.
+
 ## Voir une fiche avant de la publier
 
 ```

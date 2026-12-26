@@ -162,12 +162,28 @@ Le repère est orthonormé.
 2. Calculer les coordonnées du milieu $K$ de $[BC]$.
 3. Calculer les coordonnées de $D$ tel que $ABDC$ soit un parallélogramme. Quelle est sa nature exacte ?
 
+**Indices.**
+
+- 1) $AB = \sqrt{(x_B - x_A)^2 + (y_B - y_A)^2}$. Garde les racines carrées pour comparer. Vérifie aussi si le triangle est rectangle.
+- 2) Les coordonnées du milieu sont les moyennes des coordonnées. 3) $ABDC$ est un parallélogramme si $\overrightarrow{AB} = \overrightarrow{CD}$ : attention à l'ordre des lettres.
+
 **Exercice 2.** Les points $E(-1\,; -3)$, $F(1\,; 1)$ et $G(4\,; 7)$ sont-ils alignés ?
+
+**Indices.**
+
+- Trois points sont alignés si $\overrightarrow{EF}$ et $\overrightarrow{EG}$ sont colinéaires.
+- Calcule les coordonnées des deux vecteurs, puis vérifie si $xy' - x'y = 0$.
 
 **Exercice 3.** Soit $A(1\,; 4)$, $B(3\,; 0)$ et $C(5\,; 6)$.
 1. Déterminer une équation de la droite $(AB)$.
 2. Déterminer une équation de la parallèle à $(AB)$ passant par $C$.
 3. Déterminer une équation de la médiatrice de $[AB]$. Passe-t-elle par $C$ ?
+
+**Indices.**
+
+- 1) L'équation est $y = ax + b$ avec $a = \dfrac{y_B - y_A}{x_B - x_A}$. Utilise ensuite un des points pour trouver $b$. 2) Deux droites parallèles ont le même coefficient directeur.
+- 3) La médiatrice passe par le milieu de $[AB]$ et elle est perpendiculaire à $(AB)$ : le produit des deux coefficients directeurs vaut $-1$.
+- Pour savoir si elle passe par $C$, remplace $x$ par $5$ et regarde si tu trouves $6$.
 
 ### Corrigés
 

@@ -260,21 +260,48 @@ Pour passer d'un angle à un nombre de tours : $n = \dfrac{\theta}{2\pi}$.
 3. Préciser les phases où le mouvement est retardé, puis accéléré.
 4. Quelle distance parcourt-il entre $t = 0$ et $t = 3$ s ?
 
+**Indices.**
+
+- 1) La vitesse est la dérivée de $x$ par rapport au temps, et l'accélération est la dérivée de la vitesse.
+- 2) Au moment du demi-tour, la vitesse s'annule. 3) Compare les signes de $v$ et de $a$ : même signe, le mouvement est accéléré ; signes contraires, il est retardé.
+- 4) Le mobile revient sur ses pas : calcule séparément la distance avant le demi-tour et la distance après, puis additionne.
+
 **Exercice 2.** Un taxi roulant à la vitesse constante de $15\ \text{m}\cdot\text{s}^{-1}$ dépasse une moto à l'arrêt. À cet instant, la moto démarre dans le même sens, avec une accélération constante de $3{,}0\ \text{m}\cdot\text{s}^{-2}$. Où et quand la moto rattrape-t-elle le taxi ? Quelle est alors sa vitesse ?
+
+**Indices.**
+
+- Prends comme origine le lieu et l'instant du dépassement, puis écris une loi horaire pour chaque véhicule : l'un a une vitesse constante, l'autre une accélération constante.
+- La moto rattrape le taxi quand les deux abscisses sont égales. Écarte la solution $t = 0$, puis calcule $v = at$.
 
 **Exercice 3.** Un mobile décrit un segment de $8{,}0$ cm d'un mouvement sinusoïdal. Il effectue $5$ oscillations en $10$ s. À $t = 0$, il passe par le centre du segment dans le sens positif.
 1. Déterminer l'amplitude, la période et la pulsation, puis la loi horaire.
 2. Calculer la vitesse maximale et l'accélération maximale.
 3. À quel instant passe-t-il pour la première fois en $x = +2{,}0$ cm ?
 
+**Indices.**
+
+- 1) L'amplitude est la moitié du segment. La période est la durée d'une seule oscillation, et $\omega = \dfrac{2\pi}{T}$. Pour la phase, utilise $x(0) = 0$ et $v(0) > 0$.
+- 2) $v_{max} = \omega X_m$ et $a_{max} = \omega^2X_m$. 3) Remplace $x$ par $2{,}0$ dans la loi horaire et prends la plus petite solution positive.
+
 **Exercice 4.** Un disque tourne à $45$ tours par minute.
 1. Calculer la vitesse et l'accélération d'un point situé à $15$ cm de l'axe.
 2. On coupe le moteur : le disque s'arrête après $3$ tours, d'un mouvement uniformément retardé. Calculer l'accélération angulaire et la durée du freinage.
+
+**Indices.**
+
+- 1) Convertis d'abord en rad/s : un tour vaut $2\pi$ rad et une minute $60$ s. Ensuite, $v = R\omega$ et $a = R\omega^2$.
+- 2) Convertis $3$ tours en radians. Utilise $\omega_f^2 - \omega_i^2 = 2\ddot{\theta}\,\Delta\theta$, puis $\omega = \ddot{\theta}\,t + \omega_i$ avec une vitesse finale nulle.
 
 **Exercice 5.** Un mobile a pour lois horaires $x = 3t$ et $y = -5t^2 + 4t$ (en m, $t \geq 0$ en s).
 1. Donner l'équation de la trajectoire.
 2. Calculer $v$, $a$, $a_t$ et $a_n$ à $t = 0$, puis le rayon de courbure.
 3. Mêmes questions au point le plus haut de la trajectoire.
+
+**Indices.**
+
+- 1) Exprime $t$ en fonction de $x$, puis remplace dans $y$.
+- 2) Dérive $x$ et $y$ pour avoir $\vec{v}$, puis $\vec{a}$. La composante $a_t$ est la projection de $\vec{a}$ sur la direction de $\vec{v}$, puis $a^2 = a_t^2 + a_n^2$ et $a_n = \dfrac{v^2}{R}$.
+- 3) Au point le plus haut, la composante verticale de la vitesse est nulle. Quelle est alors la direction de $\vec{v}$ ? Et celle de $\vec{a}$ ?
 
 ### Corrigés
 

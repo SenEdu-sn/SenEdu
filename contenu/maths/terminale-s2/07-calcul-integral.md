@@ -189,15 +189,40 @@ $$
 2. $B = \displaystyle \int_0^{\ln 2} e^{2x}\,dx$
 3. $C = \displaystyle \int_0^1 \frac{x}{x^2 + 1}\,dx$
 
+**Indices.**
+
+- Cherche une primitive $F$, puis calcule $F(b) - F(a)$.
+- 1) Une primitive de $-\dfrac{1}{x^2}$ est $\dfrac{1}{x}$. 2) Une primitive de $e^{2x}$ est $\dfrac{1}{2}e^{2x}$, et $e^{2\ln 2} = 4$. 3) Au numérateur, tu as presque la dérivée de $x^2 + 1$ : il manque un facteur $2$.
+
 **Exercice 2.** À l'aide d'une intégration par parties, calculer :
 1. $I = \displaystyle \int_0^{\pi} x\cos x\,dx$
 2. $J = \displaystyle \int_1^e x\ln x\,dx$
 
+**Indices.**
+
+- Formule : $\displaystyle \int_a^b u\,v' = \big[uv\big]_a^b - \int_a^b u'v$. Choisis pour $u$ la fonction qui devient plus simple quand on la dérive.
+- 1) Prends $u = x$ et $v' = \cos x$. 2) Prends $u = \ln x$ et $v' = x$ : on ne connaît pas de primitive immédiate de $\ln x$.
+
 **Exercice 3.** Le plan est muni d'un repère orthonormé d'unité graphique $2$ cm. Calculer, en $\text{cm}^2$, l'aire du domaine compris entre la courbe de $x \mapsto e^x$, la droite $y = x + 1$ et les droites $x = 0$ et $x = 1$.
+
+**Indices.**
+
+- L'aire entre deux courbes est l'intégrale de « celle du dessus moins celle du dessous ». Commence par savoir laquelle est au-dessus.
+- On sait que $e^x \geq x + 1$. Calcule l'intégrale en unités d'aire, puis convertis : une unité d'aire est un carré de $2$ cm de côté.
 
 **Exercice 4.** Sans calculer l'intégrale, montrer que $\dfrac{1}{2} \leq \displaystyle \int_0^1 \frac{1}{1 + x^2}\,dx \leq 1$.
 
+**Indices.**
+
+- Pense à l'inégalité de la moyenne : si $m \leq f(x) \leq M$ sur $[a\,;b]$, alors $m(b - a) \leq \displaystyle \int_a^b f \leq M(b - a)$.
+- Pars de $0 \leq x \leq 1$ et construis étape par étape un encadrement de $x^2$, puis de $1 + x^2$, puis de son inverse.
+
 **Exercice 5.** Calculer le volume du solide obtenu en faisant tourner autour de l'axe des abscisses la courbe de $f(x) = \dfrac{1}{x}$ sur $[1\,;2]$.
+
+**Indices.**
+
+- Le volume de révolution autour de l'axe des abscisses est $V = \pi\displaystyle \int_a^b f(x)^2\,dx$.
+- Ici $f(x)^2 = \dfrac{1}{x^2}$, dont une primitive est $-\dfrac{1}{x}$.
 
 ### Corrigés
 

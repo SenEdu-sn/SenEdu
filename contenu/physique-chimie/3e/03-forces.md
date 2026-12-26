@@ -139,14 +139,34 @@ On prend $g = 10$ N/kg.
 
 **Exercice 1.** Classer ces forces (contact ou à distance, localisée ou répartie) : a) le vent sur la voile d'une pirogue ; b) un aimant sur un clou ; c) un fil sur une boule suspendue ; d) l'eau sur la coque d'un bateau.
 
+**Indices.**
+
+- Contact ou à distance : l'objet qui agit touche-t-il l'autre ?
+- Localisée ou répartie : la force s'exerce-t-elle en un seul point, ou sur toute une surface (ou tout un volume) ?
+
 **Exercice 2.** Une boule de $300$ g est suspendue à un fil et reste immobile.
 1. Faire le bilan des forces qui s'exercent sur la boule.
 2. Calculer leurs intensités.
 3. Les représenter à l'échelle de $1$ cm pour $1$ N.
 
+**Indices.**
+
+- 1) Qu'est-ce qui agit sur la boule ? Cherche une force à distance et une force de contact.
+- 2) $P = mg$ avec la masse en kg. La boule est immobile : que peux-tu dire des deux forces ? 3) Utilise l'échelle pour trouver la longueur des flèches.
+
 **Exercice 3.** Deux élèves tirent sur les bouts d'une corde dont le poids est négligeable. La corde reste immobile. Le premier tire avec une force de $150$ N. Quelle est la force exercée par le second ? Justifier.
 
+**Indices.**
+
+- La corde est immobile, soumise à deux forces : c'est un solide en équilibre.
+- Quelles sont les conditions d'équilibre d'un solide soumis à deux forces ?
+
 **Exercice 4.** Un nageur se propulse en poussant avec ses pieds contre le mur de la piscine. Quelle force le met en mouvement ? Donner sa direction et son sens.
+
+**Indices.**
+
+- Quand le nageur pousse le mur, que fait le mur en retour ?
+- Applique le principe des actions réciproques : même droite d'action, même intensité, sens contraires.
 
 ### Corrigés
 

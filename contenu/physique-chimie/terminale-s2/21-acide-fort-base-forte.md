@@ -140,13 +140,33 @@ On peut repérer l'équivalence avec un **indicateur coloré**, sans pH-mètre.
 
 **Exercice 1.** On dissout $0{,}24$ L de chlorure d'hydrogène gazeux dans l'eau pour obtenir $500$ mL de solution. Le volume molaire est $24\ \text{L}\cdot\text{mol}^{-1}$. Calculer la concentration et le pH.
 
+**Indices.**
+
+- Quantité de gaz dissous : $n = \dfrac{V}{V_m}$. Ensuite, $C = \dfrac{n}{V_{\text{solution}}}$.
+- Le chlorure d'hydrogène donne un acide fort : $[\text{H}_3\text{O}^+] = C$.
+
 **Exercice 2.** On dose $20$ mL d'acide chlorhydrique par de la soude à $0{,}10\ \text{mol}\cdot\text{L}^{-1}$. L'équivalence est obtenue pour $16$ mL.
 1. Calculer la concentration de l'acide.
 2. Calculer le pH initial, puis le pH après addition de $20$ mL de soude.
 
+**Indices.**
+
+- 1) À l'équivalence, $C_AV_A = C_BV_{B_E}$.
+- 2) Au départ, seul l'acide fort compte. Après $20$ mL, l'équivalence est dépassée : calcule la soude en trop, puis divise par le volume **total** pour avoir $[\text{OH}^-]$.
+
 **Exercice 3.** Quel volume d'eau faut-il ajouter à $50$ mL de soude de pH $12{,}0$ pour obtenir une solution de pH $11{,}0$ ?
 
+**Indices.**
+
+- Pour une base forte, traduis chaque pH en concentration $[\text{OH}^-]$ : de combien de fois diminue-t-elle ?
+- Le volume est multiplié par le même facteur. On demande le volume d'eau **ajouté**, pas le volume final.
+
 **Exercice 4.** On prépare une solution d'hydroxyde de calcium à $5{,}0 \cdot 10^{-3}\ \text{mol}\cdot\text{L}^{-1}$. Calculer son pH.
+
+**Indices.**
+
+- L'hydroxyde de calcium est $\text{Ca(OH)}_2$ : combien d'ions $\text{OH}^-$ libère-t-il par mole ?
+- Pour une base forte à $25$ °C, $\text{pH} = 14 + \log[\text{OH}^-]$.
 
 ### Corrigés
 

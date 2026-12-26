@@ -152,11 +152,31 @@ $$
 **Exercice 1.** Équilibrer :
 a) $\text{Fe} + \text{O}_2 \rightarrow \text{Fe}_3\text{O}_4$ ; b) $\text{Al} + \text{O}_2 \rightarrow \text{Al}_2\text{O}_3$ ; c) $\text{Al} + \text{H}^+ \rightarrow \text{Al}^{3+} + \text{H}_2$ ; d) $\text{Cu} + \text{O}_2 \rightarrow \text{CuO}$.
 
+**Indices.**
+
+- Il faut le même nombre d'atomes de chaque sorte à gauche et à droite. On ne change jamais les formules, seulement les nombres placés devant.
+- b) Pour l'oxygène, cherche un multiple commun à $2$ et $3$. c) Vérifie aussi que la charge électrique est la même des deux côtés.
+
 **Exercice 2.** On dispose de trois métaux non étiquetés : du fer, de l'aluminium et du cuivre. Proposer des tests simples pour les reconnaître.
+
+**Indices.**
+
+- Cherche une propriété facile à observer pour chaque métal : la couleur, la masse, l'attraction par un aimant.
+- Un seul des trois est coloré, et un seul est attiré par un aimant.
 
 **Exercice 3.** Une barre de fer de $11{,}2$ g rouille entièrement. En utilisant l'équation simplifiée de la rouille, calculer la masse d'oxyde ferrique formé et la masse de dioxygène utilisée.
 
+**Indices.**
+
+- L'équation simplifiée est $4\,\text{Fe} + 3\,\text{O}_2 \rightarrow 2\,\text{Fe}_2\text{O}_3$. Calcule la quantité de fer ($M = 56$ g/mol).
+- Utilise les coefficients pour trouver la quantité d'oxyde et de dioxygène, puis $m = n \times M$. Vérifie avec la conservation de la masse.
+
 **Exercice 4.** On attaque $2{,}7$ g d'aluminium par un excès d'acide chlorhydrique. Calculer le volume de dihydrogène dégagé.
+
+**Indices.**
+
+- Écris l'équation équilibrée entre l'aluminium et les ions $\text{H}^+$ (exercice 1, c).
+- Calcule la quantité d'aluminium ($M = 27$ g/mol). $2$ moles d'aluminium donnent combien de moles de $\text{H}_2$ ? Puis $V = n \times 24$.
 
 ### Corrigés
 

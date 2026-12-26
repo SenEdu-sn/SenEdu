@@ -149,13 +149,33 @@ Puis on détermine les éléments caractéristiques comme dans la partie 3.
 2. $z' = -2z + 3$
 3. $z' = iz + 1 + i$
 
+**Indices.**
+
+- Tout se lit sur le coefficient $a$ de $z' = az + b$ : regarde s'il vaut $1$, s'il est réel, ou si son module vaut $1$.
+- Si $a \neq 1$, le centre a pour affixe $\omega = \dfrac{b}{1 - a}$. L'angle est un argument de $a$.
+
 **Exercice 2.** Donner l'écriture complexe de la similitude directe de centre $\Omega(1 + i)$, de rapport $2$ et d'angle $\dfrac{\pi}{3}$.
+
+**Indices.**
+
+- Écriture d'une similitude de centre $\omega$ : $z' - \omega = k\,e^{i\theta}(z - \omega)$.
+- Mets $2e^{i\pi/3}$ sous forme algébrique, puis développe et regroupe ce qui ne contient pas $z$.
 
 **Exercice 3.** Soient $A$, $B$, $A'$, $B'$ les points d'affixes $1$, $i$, $1 + i$ et $1 + 3i$.
 1. Déterminer l'écriture complexe de la similitude directe $s$ telle que $s(A) = A'$ et $s(B) = B'$.
 2. Donner son centre, son rapport et son angle.
 
+**Indices.**
+
+- 1) Écris $z' = az + b$ et traduis les deux conditions : $z_{A'} = az_A + b$ et $z_{B'} = az_B + b$. Soustrais-les pour éliminer $b$.
+- 2) Le rapport est $|a|$, l'angle est $\arg(a)$ et le centre a pour affixe $\dfrac{b}{1 - a}$.
+
 **Exercice 4.** Soient $s_1$ : $z' = 2z + 1$ et $s_2$ : $z' = iz$. Déterminer l'écriture complexe et les éléments caractéristiques de $s_1 \circ s_2$ (d'abord $s_2$, puis $s_1$).
+
+**Indices.**
+
+- Applique d'abord $s_2$ à $z$, puis remplace le $z$ de $s_1$ par le résultat obtenu.
+- Tu obtiens une écriture $z' = az + b$ : lis le rapport $|a|$, l'angle $\arg(a)$ et le centre $\dfrac{b}{1 - a}$.
 
 ### Corrigés
 

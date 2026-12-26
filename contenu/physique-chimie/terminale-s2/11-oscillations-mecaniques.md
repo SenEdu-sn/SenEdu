@@ -148,12 +148,28 @@ On prend $g = 10\ \text{m}\cdot\text{s}^{-2}$.
 
 **Exercice 1.** Un solide de $100$ g suspendu à un ressort l'allonge de $4{,}0$ cm à l'équilibre. Calculer $k$, puis la période propre des oscillations verticales.
 
+**Indices.**
+
+- À l'équilibre, la tension du ressort compense le poids : $k\,\Delta\ell_0 = mg$. Mets l'allongement en mètres et la masse en kg.
+- La période propre est $T_0 = 2\pi\sqrt{\dfrac{m}{k}}$.
+
 **Exercice 2.** Un pendule élastique horizontal ($m = 250$ g, $k = 25\ \text{N}\cdot\text{m}^{-1}$) passe par sa position d'équilibre à $t = 0$, avec une vitesse de $0{,}40\ \text{m}\cdot\text{s}^{-1}$ dans le sens positif.
 1. Calculer $\omega_0$ et l'amplitude.
 2. Écrire la loi horaire $x(t)$.
 3. Pour quelles positions l'énergie cinétique est-elle égale à l'énergie potentielle ?
 
+**Indices.**
+
+- 1) $\omega_0 = \sqrt{\dfrac{k}{m}}$. La vitesse est maximale au passage par l'équilibre, et $V_m = \omega_0X_m$.
+- 2) Écris $x = X_m\cos(\omega_0t + \varphi)$, puis traduis $x(0) = 0$ et $v(0) > 0$.
+- 3) Si $E_C = E_P$, alors $E_P$ est la moitié de l'énergie totale $\dfrac{1}{2}kX_m^2$.
+
 **Exercice 3.** Établir l'équation différentielle d'un pendule simple de longueur $\ell$, pour de petites oscillations, par la méthode énergétique.
+
+**Indices.**
+
+- Écris l'énergie mécanique : $E_C = \dfrac{1}{2}m(\ell\dot{\theta})^2$ et $E_P = mg\ell(1 - \cos\theta)$. Sans frottement, leur somme est constante.
+- Dérive l'énergie par rapport au temps et écris que cette dérivée est nulle. Simplifie par $\dot{\theta}$, puis utilise $\sin\theta \approx \theta$.
 
 ### Corrigés
 

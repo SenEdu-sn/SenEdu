@@ -135,13 +135,33 @@ On prend $g = 10$ N/kg.
 
 **Exercice 1.** Aminata tire d'un puits de $8$ m de profondeur un seau de $10$ kg, en $20$ s et à vitesse constante. Calculer le travail de la force exercée par Aminata, puis sa puissance. Quel est le travail du poids du seau ?
 
+**Indices.**
+
+- Le seau monte à vitesse constante : la force d'Aminata a la même intensité que le poids du seau. Calcule-la avec $P = mg$.
+- $W = F \times d$ et $\mathcal{P} = \dfrac{W}{t}$. Le poids est dirigé vers le bas alors que le seau monte : son travail est-il moteur ou résistant ?
+
 **Exercice 2.** Une motopompe élève $3\ \text{m}^3$ d'eau à une hauteur de $12$ m en $5$ min. $1\ \text{m}^3$ d'eau a une masse de $1\,000$ kg. Calculer sa puissance en watts, puis en chevaux.
+
+**Indices.**
+
+- Calcule la masse des $3\ \text{m}^3$ d'eau, puis le travail pour l'élever : $W = m \times g \times h$.
+- Convertis les minutes en secondes avant de calculer la puissance. Un cheval-vapeur vaut $736$ W.
 
 **Exercice 3.** Un cheval tire une charrette à la vitesse constante de $5{,}4$ km/h, avec une force horizontale de $400$ N.
 1. Calculer la puissance du cheval.
 2. Quel travail fournit-il en $10$ minutes ?
 
+**Indices.**
+
+- 1) À vitesse constante, $\mathcal{P} = F \times V$. La vitesse doit être en m/s : divise les km/h par $3{,}6$.
+- 2) $W = \mathcal{P} \times t$ avec le temps en secondes.
+
 **Exercice 4.** Un ouvrier de $70$ kg monte un sac de $50$ kg au troisième étage, à $9$ m du sol. Quel est le travail nécessaire pour élever l'ensemble ouvrier et sac ?
+
+**Indices.**
+
+- L'ouvrier monte aussi son propre corps : quelle est la masse totale ?
+- $W = m \times g \times h$.
 
 ### Corrigés
 

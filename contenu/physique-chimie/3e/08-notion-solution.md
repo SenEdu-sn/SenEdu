@@ -139,13 +139,33 @@ $$
 
 **Exercice 1.** On dissout $36$ g de glucose $\text{C}_6\text{H}_{12}\text{O}_6$ dans l'eau pour obtenir $2$ L de solution. Calculer la concentration massique, puis la concentration molaire.
 
+**Indices.**
+
+- Concentration massique : $C_m = \dfrac{m}{V}$, en g/L.
+- Calcule la masse molaire $M$ du glucose (C : $12$, H : $1$, O : $16$), puis $C = \dfrac{C_m}{M}$.
+
 **Exercice 2.** On dissout $1{,}2$ L de chlorure d'hydrogène, gaz mesuré dans des conditions où $V_m = 24$ L/mol, dans l'eau pour obtenir $500$ mL de solution. Calculer la concentration molaire.
+
+**Indices.**
+
+- Pour un gaz, la quantité de matière est $n = \dfrac{V}{V_m}$.
+- Ensuite, $C = \dfrac{n}{V}$ avec le volume de la **solution**, en litres.
 
 **Exercice 3.** Le sérum physiologique contient $9$ g de $\text{NaCl}$ par litre.
 1. Quelle est sa concentration molaire ?
 2. Quelle masse de sel y a-t-il dans une dose de $5$ mL ?
 
+**Indices.**
+
+- 1) Tu connais la concentration massique. Calcule la masse molaire de $\text{NaCl}$ (Na : $23$, Cl : $35{,}5$).
+- 2) $m = C_m \times V$, avec le volume en litres.
+
 **Exercice 4.** On dispose de $50$ mL d'une solution de soude à $2$ mol/L. On lui ajoute $150$ mL d'eau. Quelle est la nouvelle concentration ? Combien de fois a-t-on dilué ?
+
+**Indices.**
+
+- Quand on ajoute de l'eau, la quantité de soude ne change pas : $C_1V_1 = C_2V_2$.
+- $V_2$ est le volume **total** après l'ajout d'eau.
 
 ### Corrigés
 

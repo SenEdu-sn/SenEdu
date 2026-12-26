@@ -149,11 +149,31 @@ La lecture graphique manque parfois de précision : **vérifie par le calcul**.
 **Exercice 1.** Résoudre par la méthode de ton choix :
 a) $\begin{cases} x - 3y = 5 \\ 2x + y = 3 \end{cases}$ ; b) $\begin{cases} 3x + 4y = 10 \\ 5x - 6y = 4 \end{cases}$
 
+**Indices.**
+
+- a) Dans la première équation, $x$ est facile à isoler : la substitution est pratique. b) Aucune inconnue ne s'isole facilement : essaie la combinaison.
+- b) Multiplie la première équation par $3$ et la deuxième par $2$ : que deviennent les $y$ quand tu ajoutes ?
+
 **Exercice 2.** Résoudre graphiquement, puis par le calcul : $\begin{cases} y = x + 1 \\ y = -2x + 7 \end{cases}$
+
+**Indices.**
+
+- Graphiquement : trace les deux droites (deux points suffisent pour chacune) et lis les coordonnées de leur point commun.
+- Par le calcul : les deux expressions sont égales au même $y$, donc elles sont égales entre elles.
 
 **Exercice 3.** Une tirelire contient $30$ pièces, les unes de $100$ F, les autres de $250$ F, pour un total de $4\,500$ F. Combien y a-t-il de pièces de chaque sorte ?
 
+**Indices.**
+
+- Choisis deux inconnues : le nombre de pièces de $100$ F et le nombre de pièces de $250$ F.
+- Écris une équation pour le **nombre** de pièces, et une autre pour la **valeur** totale. Tu peux simplifier la deuxième en divisant par $50$.
+
 **Exercice 4.** Le périmètre d'un champ rectangulaire est $140$ m. Si on augmente la largeur de $5$ m et qu'on diminue la longueur de $5$ m, le champ devient carré. Calculer ses dimensions, puis son aire.
+
+**Indices.**
+
+- Appelle $L$ la longueur et $\ell$ la largeur. Le périmètre te donne $L + \ell$.
+- Dans un carré, tous les côtés sont égaux : écris que la nouvelle largeur est égale à la nouvelle longueur.
 
 ### Corrigés
 

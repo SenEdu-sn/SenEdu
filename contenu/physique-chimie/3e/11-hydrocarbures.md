@@ -155,14 +155,34 @@ Le pétrole et le gaz sont en **quantité limitée**. Il faut les économiser et
 
 **Exercice 1.** Parmi ces corps, lesquels sont des hydrocarbures ? Préciser leur famille : $\text{C}_2\text{H}_6$ ; $\text{CO}_2$ ; $\text{C}_3\text{H}_4$ ; $\text{C}_5\text{H}_{10}$ ; $\text{CH}_4\text{O}$ ; $\text{C}_6\text{H}_{14}$.
 
+**Indices.**
+
+- Un hydrocarbure contient seulement du carbone et de l'hydrogène.
+- Compare le nombre d'hydrogènes avec les formules générales : alcanes $\text{C}_n\text{H}_{2n+2}$, alcènes $\text{C}_n\text{H}_{2n}$, alcynes $\text{C}_n\text{H}_{2n-2}$.
+
 **Exercice 2.** Un alcène a une masse molaire de $42$ g/mol. Trouver sa formule brute, puis écrire l'équation de sa combustion complète.
+
+**Indices.**
+
+- Un alcène a pour formule $\text{C}_n\text{H}_{2n}$ : écris sa masse molaire en fonction de $n$.
+- Une combustion complète donne du $\text{CO}_2$ et de l'eau. Équilibre d'abord le carbone, puis l'hydrogène, et l'oxygène à la fin.
 
 **Exercice 3.** Une bouteille contient $5{,}8$ kg de butane.
 1. Écrire l'équation de la combustion complète.
 2. Calculer le volume de dioxygène nécessaire pour tout brûler.
 3. Calculer la masse de dioxyde de carbone rejetée.
 
+**Indices.**
+
+- 1) Le butane est $\text{C}_4\text{H}_{10}$. Équilibre le carbone, l'hydrogène, puis l'oxygène.
+- 2) Calcule la quantité de butane en moles (attention, $5{,}8$ kg $= 5\,800$ g). Utilise les coefficients, puis $V = n \times 24$. 3) Même méthode avec $\text{CO}_2$ ($M = 44$ g/mol).
+
 **Exercice 4.** Un gaz de formule $\text{C}_n\text{H}_{2n+2}$ a une densité par rapport à l'air de $2$. Trouver sa formule et son nom. En cas de fuite, où s'accumule-t-il ?
+
+**Indices.**
+
+- La densité d'un gaz par rapport à l'air est $d = \dfrac{M}{29}$ : tu en déduis $M$.
+- Écris $M$ en fonction de $n$ et résous l'équation. Pour la fuite, compare le gaz avec l'air : est-il plus lourd ou plus léger ?
 
 ### Corrigés
 

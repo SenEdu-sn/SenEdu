@@ -129,11 +129,26 @@ Tous les atomes ont des niveaux d'énergie quantifiés, mais la formule en $\dfr
 
 **Exercice 1.** Calculer la longueur d'onde du photon émis lors de la transition de $n = 4$ à $n = 2$. Cette raie est-elle visible ?
 
+**Indices.**
+
+- Les niveaux de l'hydrogène sont $E_n = -\dfrac{13{,}6}{n^2}$ (en eV). Calcule $E_4$ et $E_2$.
+- L'énergie du photon est la différence $E_4 - E_2$. Déduis-en $\lambda$, puis compare avec les limites du visible : $400$ à $800$ nm.
+
 **Exercice 2.** Un atome d'hydrogène, dans son état fondamental, absorbe un photon de $13{,}06$ eV.
 1. Quel niveau atteint-il ?
 2. Combien de raies différentes un ensemble d'atomes portés à ce niveau peut-il émettre en se désexcitant ?
 
+**Indices.**
+
+- 1) L'énergie du photon s'ajoute à celle du niveau fondamental, $-13{,}6$ eV. Cherche quel niveau $E_n$ correspond au résultat.
+- 2) Une raie correspond à un couple de niveaux. Dessine les niveaux et trace toutes les flèches possibles vers le bas.
+
 **Exercice 3.** Quelle est la plus grande longueur d'onde capable d'ioniser un atome d'hydrogène pris dans l'état $n = 2$ ?
+
+**Indices.**
+
+- Ioniser l'atome, c'est l'amener à l'énergie $0$. Quelle énergie faut-il depuis le niveau $n = 2$ ?
+- $E = \dfrac{hc}{\lambda}$ : la plus grande longueur d'onde correspond à la plus petite énergie possible.
 
 ### Corrigés
 

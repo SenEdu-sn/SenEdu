@@ -247,11 +247,27 @@ La dérivée d'une fonction réciproque est traitée dans le chapitre « Dériva
 2. $\displaystyle \lim_{x \to 3} \frac{x^2 - 9}{x^2 - 3x}$
 3. $\displaystyle \lim_{x \to +\infty} \left(\sqrt{x + 2} - \sqrt{x}\right)$
 
+**Indices.**
+
+- Remplace d'abord $x$ par sa limite. Si tu tombes sur une forme indéterminée, c'est elle qui te dit quelle méthode choisir.
+- 1) En l'infini, garde seulement les termes de plus haut degré en haut et en bas. 2) Le numérateur et le dénominateur s'annulent en $3$ : mets $x - 3$ en facteur. 3) Multiplie et divise par $\sqrt{x + 2} + \sqrt{x}$.
+
 **Exercice 2.** Soit $f(x) = \dfrac{2x^2 - 3x}{x + 1}$.
 1. Déterminer les réels $a$, $b$ et $c$ tels que $f(x) = ax + b + \dfrac{c}{x + 1}$.
 2. En déduire que $\mathcal{C}_f$ admet une asymptote oblique et préciser la position de la courbe par rapport à elle.
 
+**Indices.**
+
+- 1) Mets $ax + b + \dfrac{c}{x + 1}$ au même dénominateur, puis compare les coefficients du numérateur avec ceux de $2x^2 - 3x$. Tu peux aussi faire la division de $2x^2 - 3x$ par $x + 1$.
+- 2) L'asymptote oblique est la droite $y = ax + b$. Pour la position, regarde le signe de $f(x) - (ax + b)$ selon que $x$ est plus grand ou plus petit que $-1$.
+
 **Exercice 3.** Montrer que l'équation $x^3 - 3x + 1 = 0$ admet une unique solution $\beta$ dans $[0\,;1]$, et en donner un encadrement d'amplitude $0{,}1$.
+
+**Indices.**
+
+- Pense au théorème des valeurs intermédiaires pour l'existence, et à la stricte monotonie pour l'unicité.
+- Pose $f(x) = x^3 - 3x + 1$. Étudie le signe de $f'(x)$ sur $[0\,;1]$, puis calcule $f(0)$ et $f(1)$.
+- Pour l'encadrement, calcule $f(0{,}1)$, $f(0{,}2)$, $f(0{,}3)$… jusqu'à ce que le signe change.
 
 ### Corrigés
 

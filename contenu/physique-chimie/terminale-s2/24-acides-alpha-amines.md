@@ -167,11 +167,27 @@ Si on mélange simplement deux acides α-aminés, par exemple Gly et Ala, on obt
 2. Sachant que sa chaîne est ramifiée, donner sa formule semi-développée, son nom officiel et son nom usuel.
 3. Est-il chiral ? Donner la représentation de Fischer de son énantiomère L.
 
+**Indices.**
+
+- 1) Quand $\text{R}$ est un groupe alkyle, la formule est $\text{C}_n\text{H}_{2n+1}\text{NO}_2$, donc $M = 14n + 47$.
+- 2) Enlève les $2$ carbones du squelette $\text{CH(NH}_2){-}\text{COOH}$ : combien en reste-t-il pour $\text{R}$ ? La chaîne est ramifiée.
+- 3) Un carbone est asymétrique s'il porte quatre groupes différents. En Fischer, $\text{COOH}$ est en haut ; pour l'énantiomère L, $\text{NH}_2$ est à gauche.
+
 **Exercice 2.** Pour la glycine, $\text{p}K_{a_1} = 2{,}3$ et $\text{p}K_{a_2} = 9{,}6$. Donner la formule de l'espèce prédominante à pH $= 1{,}5$, pH $= 6$ et pH $= 11$.
+
+**Indices.**
+
+- Place $2{,}3$ et $9{,}6$ sur un axe de pH : ils séparent trois domaines, celui du cation, de l'amphion et de l'anion.
+- Plus le milieu est acide, plus la molécule porte de protons. Dans quel domaine se trouve chaque pH ?
 
 **Exercice 3.**
 1. Écrire la formule semi-développée du dipeptide Ala-Gly et calculer sa masse molaire.
 2. Quels groupes faut-il bloquer et activer pour le préparer sélectivement ?
+
+**Indices.**
+
+- 1) Dans Ala-Gly, l'alanine vient en premier : c'est elle qui garde son groupe $\text{NH}_2$ libre. La liaison peptidique $\text{CO}{-}\text{NH}$ se forme en perdant une molécule d'eau.
+- 2) Repère les deux groupes qui doivent réagir ensemble. Tous les autres doivent être bloqués, et le carboxyle qui réagit doit être activé.
 
 ### Corrigés
 
@@ -186,5 +202,5 @@ Si on mélange simplement deux acides α-aminés, par exemple Gly et Ala, on obt
 - pH $11 > 9{,}6$ : anion $\text{H}_2\text{N}{-}\text{CH}_2{-}\text{COO}^-$.
 
 **Exercice 3.**
-1. $\text{H}_2\text{N}{-}\text{CH(CH}_3){-}\text{CO}{-}\text{NH}{-}\text{CH}_2{-}\text{COOH}$. $M = 89 + 75 - 18 = 146\ \text{g}\cdot\text{mol}^{-1}$.
+1. $\text{H}_2\text{N}{-}\text{CH(CH}_3){-}\text{CO}{-}\allowbreak\text{NH}{-}\text{CH}_2{-}\text{COOH}$. $M = 89 + 75 - 18 = 146\ \text{g}\cdot\text{mol}^{-1}$.
 2. On bloque l'amine de l'alanine et le carboxyle de la glycine. On active le carboxyle de l'alanine.

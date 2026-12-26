@@ -151,11 +151,31 @@ Les acides et les bases concentrés sont **corrosifs** : ils brûlent la peau et
 
 **Exercice 1.** Quelle est la couleur du BBT dans : a) du vinaigre ; b) de l'eau salée ; c) de l'eau de chaux ; d) du jus de citron ? Donner la nature de chaque solution.
 
+**Indices.**
+
+- Cherche d'abord la nature de chaque solution : acide, neutre ou basique.
+- Le BBT a trois couleurs : une pour les solutions acides, une pour les neutres, une pour les basiques. Retrouve-les dans le cours.
+
 **Exercice 2.** On mélange $50$ mL d'acide chlorhydrique à $0{,}2$ mol/L et $50$ mL de soude à $0{,}3$ mol/L. Quelle est la nature du mélange ? Quel volume supplémentaire du même acide faut-il ajouter pour le rendre neutre ?
+
+**Indices.**
+
+- Calcule la quantité d'acide et la quantité de base : $n = C \times V$, avec les volumes en litres. Laquelle est la plus grande ?
+- Pour neutraliser, il faut autant d'acide que de base : combien de moles d'acide manque-t-il ? Déduis-en le volume.
 
 **Exercice 3.** Pour doser $10$ mL d'une solution de soude, on verse $16$ mL d'acide chlorhydrique à $0{,}05$ mol/L. Calculer la concentration molaire de la soude, puis sa concentration massique ($M = 40$ g/mol).
 
+**Indices.**
+
+- À l'équivalence, il y a autant d'acide que de base : $C_A \times V_A = C_B \times V_B$.
+- Pour passer à la concentration massique, multiplie par la masse molaire.
+
 **Exercice 4.** On verse un excès d'acide chlorhydrique sur $5$ g de calcaire pur $\text{CaCO}_3$ ($M = 100$ g/mol). Calculer le volume de dioxyde de carbone dégagé, avec $V_m = 24$ L/mol. Comment identifier ce gaz ?
+
+**Indices.**
+
+- Calcule la quantité de calcaire : $n = \dfrac{m}{M}$. Écris ensuite l'équation de la réaction.
+- Combien de moles de $\text{CO}_2$ donne une mole de $\text{CaCO}_3$ ? Puis $V = n \times V_m$.
 
 ### Corrigés
 

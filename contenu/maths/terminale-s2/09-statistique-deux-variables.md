@@ -158,6 +158,12 @@ Une prévision reste une **estimation** : elle suppose que la tendance observée
 4. Déterminer une équation de la droite de régression de $y$ en $x$.
 5. Estimer le nombre d'erreurs d'un élève qui révise $12$ heures par semaine.
 
+**Indices.**
+
+- Fais un tableau avec les colonnes $x_i$, $y_i$, $x_i^2$, $y_i^2$ et $x_iy_i$, puis calcule les sommes : toutes les questions s'en servent.
+- 2) $V(x) = \dfrac{\sum x_i^2}{n} - \bar{x}^2$ et $\text{cov}(x, y) = \dfrac{\sum x_iy_i}{n} - \bar{x}\,\bar{y}$. 3) $r = \dfrac{\text{cov}(x, y)}{\sqrt{V(x)}\sqrt{V(y)}}$. Son signe est celui de la covariance.
+- 4) $a = \dfrac{\text{cov}(x, y)}{V(x)}$, et la droite passe par $G$ : tu en déduis $b$. 5) Remplace $x$ par $12$ dans l'équation de la droite.
+
 ### Corrigé
 
 1. $\bar{x} = \dfrac{30}{5} = 6$ et $\bar{y} = \dfrac{50}{5} = 10$, donc $G(6\,;10)$.

@@ -158,17 +158,37 @@ On prend $g = 10$ N/kg.
 
 **Exercice 1.** Un ballon de $400$ g est lancé à $54$ km/h. Calculer son énergie cinétique. Que devient-elle si la vitesse est deux fois plus grande ?
 
+**Indices.**
+
+- $E_c = \dfrac{1}{2}mV^2$, avec la masse en kg et la vitesse en m/s (divise les km/h par $3{,}6$).
+- Dans la formule, la vitesse est au carré : que devient $V^2$ quand $V$ double ?
+
 **Exercice 2.** Une famille utilise chaque jour : $5$ lampes de $20$ W pendant $6$ h, un ventilateur de $50$ W pendant $10$ h et un téléviseur de $100$ W pendant $4$ h.
 1. Calculer l'énergie consommée par jour, en kWh.
 2. Quelle est la dépense pour $30$ jours, si le kWh coûte $100$ F (prix fictif) ?
+
+**Indices.**
+
+- 1) Pour chaque appareil : énergie (Wh) = puissance (W) $\times$ durée (h). N'oublie pas qu'il y a $5$ lampes. $1\,000$ Wh $= 1$ kWh.
+- 2) Calcule d'abord l'énergie pour $30$ jours, puis multiplie par le prix d'un kWh.
 
 **Exercice 3.** Un chauffe-eau porte les indications « $220$ V – $2\,200$ W ».
 1. Calculer l'intensité du courant et la résistance du chauffe-eau.
 2. Calculer l'énergie transformée en chaleur en $5$ min.
 
+**Indices.**
+
+- 1) $P = U \times I$ te donne l'intensité. Ensuite, utilise la loi d'Ohm.
+- 2) Effet Joule : $W = R \times I^2 \times t$, avec le temps en secondes.
+
 **Exercice 4.** Une pompe électrique de $600$ W monte $1\,200$ kg d'eau à $10$ m de hauteur en $4$ min.
 1. Calculer l'énergie utile et l'énergie reçue.
 2. En déduire le rendement.
+
+**Indices.**
+
+- 1) L'énergie utile sert à monter l'eau : $W = m \times g \times h$. L'énergie reçue par la pompe est $\mathcal{P} \times t$, avec $t$ en secondes.
+- 2) Le rendement est l'énergie utile divisée par l'énergie reçue. Il est toujours plus petit que $1$.
 
 ### Corrigés
 

@@ -129,11 +129,31 @@ Si $M$ est le milieu de $[AB]$ et $N$ celui de $[AC]$, alors $\dfrac{AM}{AB} = \
 
 **Exercice 1.** $(MN) \parallel (BC)$, $M \in [AB]$, $N \in [AC]$. $AM = 3$ cm, $MB = 2$ cm, $AN = 4{,}5$ cm et $BC = 8$ cm. Calculer $AC$ et $MN$.
 
+**Indices.**
+
+- Fais une figure. Les droites $(MN)$ et $(BC)$ sont parallèles : tu peux utiliser le théorème de Thalès dans le triangle $ABC$.
+- Attention, le théorème utilise $AB$ et non $MB$. Calcule d'abord $AB$, puis écris les trois rapports égaux.
+
 **Exercice 2.** Les droites $(BM)$ et $(CN)$ se coupent en $A$, avec $A$ entre $B$ et $M$ et entre $C$ et $N$. $AB = 6$, $AM = 4$, $AC = 9$ et $AN = 6$. Les droites $(BC)$ et $(MN)$ sont-elles parallèles ?
+
+**Indices.**
+
+- On cherche si deux droites sont parallèles : pense à la **réciproque** du théorème de Thalès.
+- Calcule séparément $\dfrac{AM}{AB}$ et $\dfrac{AN}{AC}$ et compare-les. N'oublie pas de vérifier l'ordre des points.
 
 **Exercice 3.** $ABC$ est un triangle tel que $AB = 8$, $AC = 12$ et $BC = 10$. $E \in [AB]$ avec $AE = 5$, et $F \in [AC]$ avec $AF = 7$. Les droites $(EF)$ et $(BC)$ sont-elles parallèles ?
 
+**Indices.**
+
+- Calcule séparément $\dfrac{AE}{AB}$ et $\dfrac{AF}{AC}$.
+- Compare les deux résultats. S'ils sont différents, que peux-tu conclure sur les droites ?
+
 **Exercice 4.** $ABCD$ est un trapèze de bases $[AB]$ et $[CD]$, avec $AB = 6$ cm et $CD = 9$ cm. Ses diagonales se coupent en $O$, et $OA = 4$ cm. Calculer $OC$.
+
+**Indices.**
+
+- Les bases d'un trapèze sont parallèles, et les diagonales se coupent en $O$ : c'est la configuration « papillon » de Thalès.
+- Écris $\dfrac{OA}{OC} = \dfrac{AB}{CD}$, puis fais un produit en croix.
 
 ### Corrigés
 

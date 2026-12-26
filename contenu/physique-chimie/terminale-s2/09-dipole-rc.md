@@ -141,9 +141,24 @@ Cette énergie ne peut pas varier instantanément : **la tension aux bornes d'un
 2. Calculer $u$ à $t = 1{,}0$ s.
 3. Calculer l'énergie emmagasinée en fin de charge.
 
+**Indices.**
+
+- 1) $\tau = RC$, avec $R$ en ohms et $C$ en farads. Au tout début, le condensateur est déchargé : toute la tension est aux bornes de $R$.
+- 2) $u = E\left(1 - e^{-t/\tau}\right)$ : calcule d'abord $\dfrac{t}{\tau}$. 3) $E_e = \dfrac{1}{2}CU^2$.
+
 **Exercice 2.** Un condensateur chargé sous $10$ V se décharge dans $R = 100\ \text{k}\Omega$. La tension vaut $3{,}7$ V après $2{,}2$ s. En déduire $C$. À quel instant la tension vaudra-t-elle $1{,}0$ V ?
 
+**Indices.**
+
+- Pendant la décharge, $u = U_0e^{-t/\tau}$. À $t = \tau$, il reste $37\,\%$ de la tension initiale : compare avec l'énoncé.
+- Tu en déduis $\tau$, puis $C = \dfrac{\tau}{R}$. Pour la dernière question, écris $e^{-t/\tau} = 0{,}10$ et utilise $\ln$.
+
 **Exercice 3.** Vérifier que $u = E\left(1 - e^{-t/RC}\right)$ est solution de $RC\dfrac{du}{dt} + u = E$ et qu'elle respecte la condition initiale $u(0) = 0$.
+
+**Indices.**
+
+- Pour vérifier une solution, on ne résout rien : on calcule $\dfrac{du}{dt}$ et on remplace dans le membre de gauche.
+- La dérivée de $e^{-t/RC}$ est $-\dfrac{1}{RC}e^{-t/RC}$. Les exponentielles doivent s'éliminer.
 
 ### Corrigés
 

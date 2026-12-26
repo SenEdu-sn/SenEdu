@@ -181,15 +181,35 @@ Pour une suite de la forme $u_{n+1} = a\,u_n + b$ (avec $a \neq 1$), on ne conna
 
 **Exercice 1.** $(u_n)$ est une suite arithmétique telle que $u_3 = 7$ et $u_{10} = 28$. Calculer sa raison, $u_0$, puis la somme $S = u_0 + u_1 + \dots + u_{10}$.
 
+**Indices.**
+
+- Dans une suite arithmétique, $u_n - u_p = (n - p)\,r$. Utilise-la avec les deux termes que tu connais.
+- Pour la somme : (nombre de termes) $\times$ (premier + dernier) $\div\ 2$. Attention, de $u_0$ à $u_{10}$ il n'y a pas $10$ termes.
+
 **Exercice 2.** Soit $u_0 = 1$ et $u_{n+1} = \dfrac{1}{3}u_n + 2$. On pose $v_n = u_n - 3$.
 1. Montrer que $(v_n)$ est géométrique.
 2. En déduire $u_n$ en fonction de $n$, puis la limite de $(u_n)$.
 
+**Indices.**
+
+- 1) Calcule $v_{n+1} = u_{n+1} - 3$, remplace $u_{n+1}$ par son expression, puis cherche à faire apparaître $u_n - 3$.
+- 2) Écris $v_n = v_0 \times q^n$, puis reviens à $u_n = v_n + 3$. Que devient $q^n$ quand $-1 < q < 1$ ?
+
 **Exercice 3.** Démontrer par récurrence que pour tout entier $n \geq 0$, $2^n \geq n + 1$.
+
+**Indices.**
+
+- Trois étapes : initialisation (vérifie pour $n = 0$), hérédité, conclusion.
+- Pour l'hérédité, écris $2^{n+1} = 2 \times 2^n$, utilise l'hypothèse, puis compare ce que tu obtiens avec $n + 2$.
 
 **Exercice 4.** Soit $u_0 = 1$ et $u_{n+1} = \dfrac{u_n}{1 + u_n}$.
 1. Démontrer par récurrence que $u_n = \dfrac{1}{n + 1}$ pour tout entier $n$.
 2. En déduire le sens de variation et la limite de $(u_n)$.
+
+**Indices.**
+
+- 1) Dans l'hérédité, remplace $u_n$ par $\dfrac{1}{n + 1}$ dans $\dfrac{u_n}{1 + u_n}$, puis mets $1 + \dfrac{1}{n + 1}$ au même dénominateur.
+- 2) Travaille directement avec la formule $u_n = \dfrac{1}{n + 1}$ : que fait cette fraction quand $n$ augmente ?
 
 ### Corrigés
 

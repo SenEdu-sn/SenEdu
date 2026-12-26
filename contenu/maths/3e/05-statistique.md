@@ -168,6 +168,12 @@ $$
 2. Calculer la moyenne et déterminer la médiane.
 3. Quel est le pourcentage des familles qui ont au moins $4$ enfants ?
 
+**Indices.**
+
+- 1) Pour les effectifs cumulés croissants, additionne les effectifs au fur et à mesure. Le dernier doit être $20$.
+- 2) Moyenne : multiplie chaque valeur par son effectif, additionne, puis divise par $20$. Médiane : cherche la $10$e et la $11$e valeur avec les ECC.
+- 3) « Au moins $4$ » veut dire $4$, $5$ ou $6$ enfants.
+
 **Exercice 2.** Durée du trajet domicile-école de $60$ élèves, en minutes :
 
 | Durée | $[0\,; 10[$ | $[10\,; 20[$ | $[20\,; 30[$ | $[30\,; 40[$ |
@@ -178,7 +184,18 @@ $$
 2. Calculer la durée médiane et l'interpréter.
 3. Calculer les angles du diagramme circulaire.
 
+**Indices.**
+
+- 1) La classe modale a le plus grand effectif. Pour la moyenne, remplace chaque classe par son centre ($5$, $15$, $25$, $35$).
+- 2) Calcule les ECC et cherche la classe qui contient la $30$e valeur. À l'intérieur de cette classe, utilise la proportionnalité.
+- 3) $60$ élèves correspondent à $360°$ : combien de degrés pour un élève ?
+
 **Exercice 3.** Dans un diagramme circulaire qui représente $90$ personnes, le secteur « wolof » a un angle de $160°$ et le secteur « pulaar » un angle de $100°$. Combien de personnes sont concernées par chacun ?
+
+**Indices.**
+
+- Le disque entier, $360°$, représente les $90$ personnes.
+- Calcule l'angle qui correspond à une seule personne, puis divise.
 
 ### Corrigés
 

@@ -164,15 +164,40 @@ Elle libère $17{,}6$ MeV, soit environ $3{,}5$ MeV par nucléon, donc plus que 
 
 **Exercice 1.** Le noyau de fer $^{56}_{26}\text{Fe}$ a une masse de $55{,}9207$ u. Calculer son énergie de liaison par nucléon. Est-il plus stable que l'hélium 4 ?
 
+**Indices.**
+
+- Compte les protons ($Z = 26$) et les neutrons ($A - Z$). Le défaut de masse est la masse des nucléons séparés moins la masse du noyau.
+- Convertis avec $1$ u $= 931{,}5\ \text{MeV}/c^2$, divise par $A$, puis compare avec $7{,}1$ MeV par nucléon pour l'hélium 4.
+
 **Exercice 2.** L'uranium $^{238}_{\ 92}\text{U}$ se transforme en plomb $^{206}_{\ 82}\text{Pb}$ par une suite de désintégrations α et β⁻. Déterminer leur nombre.
+
+**Indices.**
+
+- Une désintégration α enlève $4$ nucléons et $2$ charges. Une désintégration β⁻ ne change pas le nombre de nucléons et ajoute $1$ charge.
+- Note $x$ le nombre de α et $y$ le nombre de β⁻. Commence par la conservation du nombre de nucléons : elle ne contient que $x$.
 
 **Exercice 3.** Le polonium 210 est émetteur α, de période $138$ jours. Un échantillon en contient $1{,}0$ mg.
 1. Calculer sa constante radioactive et son activité initiale.
 2. Quelle masse reste-t-il après $414$ jours ?
 
+**Indices.**
+
+- 1) $\lambda = \dfrac{\ln 2}{T}$ avec $T$ en secondes, et $A_0 = \lambda N_0$. Pour trouver $N_0$, passe par la quantité de matière : $n = \dfrac{m}{M}$, avec $M = 210$ g/mol.
+- 2) Combien de périodes y a-t-il dans $414$ jours ? À chaque période, la masse restante est divisée par $2$.
+
 **Exercice 4.** Un morceau de bois ancien a une activité en carbone 14 quatre fois plus faible que celle d'un bois récent de même masse. Estimer son âge.
 
+**Indices.**
+
+- À chaque période, l'activité est divisée par $2$. Combien de fois faut-il la diviser par $2$ pour qu'elle soit quatre fois plus faible ?
+- La période du carbone 14 est d'environ $5\,730$ ans.
+
 **Exercice 5.** Calculer l'énergie libérée par la fusion d'un noyau de deutérium ($2{,}01355$ u) et d'un noyau de tritium ($3{,}01550$ u).
+
+**Indices.**
+
+- Écris l'équation : ${}^2_1\text{H} + {}^3_1\text{H} \rightarrow {}^4_2\text{He} + {}^1_0n$.
+- Calcule la perte de masse (masses avant moins masses après) avec $4{,}00150$ u pour l'hélium et $1{,}00866$ u pour le neutron, puis multiplie par $931{,}5$ MeV.
 
 ### Corrigés
 

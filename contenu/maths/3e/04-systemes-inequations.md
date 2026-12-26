@@ -115,14 +115,34 @@ Le sommet $(2\,; 3)$ se calcule en résolvant le système d'équations $x + y = 
 
 **Exercice 1.** Les couples $(2\,; -1)$, $(0\,; 3)$ et $(1\,; 1)$ sont-ils solutions de $3x - 2y + 1 > 0$ ?
 
+**Indices.**
+
+- Dans un couple, le premier nombre est $x$ et le deuxième est $y$.
+- Remplace $x$ et $y$ dans $3x - 2y + 1$, calcule, puis regarde si le résultat est strictement positif.
+
 **Exercice 2.** Résoudre graphiquement $x - 2y + 4 > 0$.
 
+**Indices.**
+
+- Trace d'abord la droite $x - 2y + 4 = 0$ : cherche ses points pour $x = 0$ et pour $y = 0$. L'inégalité est stricte : trait plein ou pointillés ?
+- Teste un point facile, par exemple l'origine $O(0\,;0)$, pour savoir quel côté de la droite garder.
+
 **Exercice 3.** Résoudre graphiquement le système $\begin{cases} x \geq 1 \\ y \geq 0 \\ x + y \leq 4 \end{cases}$ Quelle est la nature de la région obtenue ? Calculer son aire (unité : le carreau du repère orthonormé).
+
+**Indices.**
+
+- Trace les trois droites $x = 1$, $y = 0$ et $x + y = 4$. Pour chacune, hachure le côté qui ne convient pas.
+- Cherche les sommets de la région qui reste, puis regarde si elle a un angle droit pour calculer son aire.
 
 **Exercice 4.** Un menuisier fabrique $x$ tables et $y$ chaises par semaine. Une table demande $4$ heures, une chaise $2$ heures. Il travaille au plus $40$ heures et veut fabriquer au moins $5$ tables.
 1. Écrire le système des contraintes.
 2. Peut-il fabriquer $6$ tables et $9$ chaises ? $7$ tables et $6$ chaises ?
 3. Combien de chaises peut-il fabriquer au maximum ?
+
+**Indices.**
+
+- 1) Traduis chaque phrase par une inégalité : le temps total ne dépasse pas $40$ heures, il y a au moins $5$ tables, et le nombre de chaises n'est pas négatif.
+- 2) Remplace $x$ et $y$ dans tes inégalités. 3) Pour faire le plus de chaises, combien de tables faut-il fabriquer ?
 
 ### Corrigés
 

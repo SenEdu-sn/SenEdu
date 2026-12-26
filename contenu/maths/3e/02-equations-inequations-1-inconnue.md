@@ -200,11 +200,32 @@ On utilise les mêmes règles que pour les équations, avec une différence esse
 2. Factoriser $f(x)$.
 3. Résoudre $f(x) = 0$, puis $f(x) \leq 0$.
 
+**Indices.**
+
+- 1) Développe chaque carré avec une identité remarquable. Attention au signe $-$ devant la deuxième parenthèse.
+- 2) Reconnais $a^2 - b^2 = (a - b)(a + b)$, avec $a = 2x - 3$ et $b = x + 1$.
+- 3) Utilise la forme factorisée : un produit est nul si l'un des facteurs est nul. Pour l'inéquation, fais un tableau de signes.
+
 **Exercice 2.** Résoudre dans $\mathbb{R}$ : a) $4x^2 - 9 = 0$ ; b) $|5 - x| = 2$ ; c) $x^2 + 10x + 25 = 0$ ; d) $|x + 1| = -3$.
+
+**Indices.**
+
+- a) Factorise avec une identité remarquable pour obtenir un produit nul. c) Même idée, avec une autre identité remarquable.
+- b) $|X| = 2$ donne deux possibilités : $X = 2$ ou $X = -2$. d) Une valeur absolue peut-elle être négative ?
 
 **Exercice 3.** Résoudre le système $4x - 1 \geq 7$ et $5 - x > 1$. Donner l'ensemble des solutions sous forme d'intervalle.
 
+**Indices.**
+
+- Résous chaque inéquation séparément. Si tu multiplies ou divises par un nombre négatif, l'inégalité change de sens.
+- Représente les deux résultats sur une même droite graduée : les solutions du système sont les nombres qui conviennent aux deux.
+
 **Exercice 4.** Un taxi demande $500$ F de prise en charge, puis $250$ F par kilomètre. Moussa a $3\,000$ F. Quelle distance maximale peut-il parcourir ?
+
+**Indices.**
+
+- Appelle $x$ la distance en km, puis écris le prix de la course en fonction de $x$.
+- Le prix ne doit pas dépasser $3\,000$ F : tu obtiens une inéquation à résoudre.
 
 ### Corrigés
 

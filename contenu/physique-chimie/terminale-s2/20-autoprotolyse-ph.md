@@ -130,9 +130,24 @@ On peut fabriquer un indicateur naturel avec du chou rouge ou des fleurs de biss
 
 **Exercice 1.** Compléter, à $25$ °C, en calculant pour chaque solution les grandeurs manquantes parmi le pH, $[\text{H}_3\text{O}^+]$ et $[\text{OH}^-]$ : a) pH $= 8{,}3$ ; b) $[\text{H}_3\text{O}^+] = 5{,}0 \cdot 10^{-3}\ \text{mol}\cdot\text{L}^{-1}$ ; c) $[\text{OH}^-] = 2{,}0 \cdot 10^{-4}\ \text{mol}\cdot\text{L}^{-1}$. Classer les solutions.
 
+**Indices.**
+
+- Trois relations suffisent : $[\text{H}_3\text{O}^+] = 10^{-\text{pH}}$, $\text{pH} = -\log[\text{H}_3\text{O}^+]$ et $[\text{H}_3\text{O}^+] \times [\text{OH}^-] = 10^{-14}$.
+- Pour chaque solution, trouve d'abord $[\text{H}_3\text{O}^+]$. Compare ensuite le pH avec $7$ pour classer.
+
 **Exercice 2.** On dissout $11{,}1$ g de chlorure de calcium ($M = 111\ \text{g}\cdot\text{mol}^{-1}$) dans l'eau pour obtenir $500$ mL de solution. Calculer $C$ et les concentrations des ions. Vérifier l'électroneutralité.
 
+**Indices.**
+
+- Calcule la quantité de matière, puis $C = \dfrac{n}{V}$ avec le volume en litres.
+- La dissolution s'écrit $\text{CaCl}_2 \rightarrow \text{Ca}^{2+} + 2\,\text{Cl}^-$. Pour l'électroneutralité, l'ion calcium compte pour deux charges.
+
 **Exercice 3.** À $0$ °C, $K_e = 1{,}1 \cdot 10^{-15}$. Une solution de pH $7{,}2$ à cette température est-elle acide, neutre ou basique ?
+
+**Indices.**
+
+- Le pH neutre ne vaut $7$ qu'à $25$ °C. À une autre température, il vaut $\dfrac{1}{2}\text{p}K_e$.
+- Calcule $\text{p}K_e = -\log K_e$, puis compare $7{,}2$ avec le pH de neutralité.
 
 ### Corrigés
 

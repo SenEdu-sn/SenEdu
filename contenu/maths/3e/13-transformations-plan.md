@@ -147,13 +147,33 @@ Une figure est **invariante** par une transformation si elle est sa propre image
 
 Vérifier dans chaque cas que la distance $AB$ est conservée.
 
+**Indices.**
+
+- 1) Pour une translation, ajoute les coordonnées du vecteur à celles du point.
+- 2) La symétrie de centre $O$ change le signe des **deux** coordonnées. 3) La symétrie par rapport à l'axe des abscisses ne change que l'ordonnée.
+
 **Exercice 2.** $ABC$ est un triangle équilatéral direct (on lit $A$, $B$, $C$ dans le sens contraire des aiguilles d'une montre).
 1. Quelle est l'image de $B$ par la rotation de centre $A$ et d'angle $60°$, dans le sens direct ?
 2. Quelle est l'image de $A$ par la rotation de centre $O$, centre du triangle, et d'angle $120°$, dans le sens direct ?
 
+**Indices.**
+
+- Fais une figure en respectant le sens. Une rotation garde la distance au centre : quel sommet est à la même distance de $A$ que $B$ ?
+- 1) Combien mesure l'angle $\widehat{BAC}$ ? 2) Les trois sommets sont à la même distance de $O$ : combien mesure l'angle $\widehat{AOB}$ ?
+
 **Exercice 3.** $(D_1)$ et $(D_2)$ sont deux droites parallèles distantes de $3$ cm. On applique à un point $M$ la symétrie d'axe $(D_1)$, puis celle d'axe $(D_2)$. On obtient $M''$. Quelle est la distance $MM''$ ? Par quelle transformation passe-t-on de $M$ à $M''$ ?
 
+**Indices.**
+
+- Fais une figure avec un point $M$, puis construis $M'$ et $M''$.
+- La composée de deux symétries d'axes parallèles est une transformation du cours. Quel est le lien entre $MM''$ et la distance des deux axes ?
+
 **Exercice 4.** $ABCD$ est un carré de centre $O$. $M$ est un point de $[AB]$ et $N$ le point de $[BC]$ tel que $BN = AM$. Démontrer que le triangle $OMN$ est rectangle isocèle.
+
+**Indices.**
+
+- Pense à la rotation de centre $O$ et d'angle $90°$ qui transforme $A$ en $B$. Quelle est l'image de $B$ ? Celle du segment $[AB]$ ?
+- Cherche l'image de $M$, en utilisant $BN = AM$. Une rotation garde les distances au centre, et son angle est l'angle $\widehat{MON}$.
 
 ### Corrigés
 

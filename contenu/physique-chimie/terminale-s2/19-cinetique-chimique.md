@@ -137,9 +137,24 @@ La solution violette met longtemps à se décolorer au début. Puis, quand assez
 2. Déterminer le temps de demi-réaction.
 3. Quelle quantité d'alcool s'est formée à $t = 60$ min ?
 
+**Indices.**
+
+- 1) Vitesse moyenne de disparition : quantité disparue divisée par la durée. Attention, le deuxième intervalle dure $30$ min.
+- 2) Le temps de demi-réaction est l'instant où il ne reste que la moitié de l'ester de départ : cherche-le dans le tableau. 3) Chaque mole d'ester consommée donne une mole d'alcool.
+
 **Exercice 2.** Dans la réaction $\text{S}_2\text{O}_8^{2-} + 2\,\text{I}^- \rightarrow 2\,\text{SO}_4^{2-} + \text{I}_2$, la vitesse de formation du diiode est, à un instant donné, $2{,}0 \cdot 10^{-5}\ \text{mol}\cdot\text{s}^{-1}$. Donner les vitesses de disparition des deux réactifs et la vitesse de formation des ions sulfate.
 
+**Indices.**
+
+- Les vitesses sont proportionnelles aux coefficients de l'équation-bilan.
+- Pour une mole de $\text{I}_2$ formée, combien de moles de $\text{S}_2\text{O}_8^{2-}$ et de $\text{I}^-$ disparaissent ? Combien de $\text{SO}_4^{2-}$ apparaissent ?
+
 **Exercice 3.** Expliquer pourquoi : a) les aliments cuisent plus vite dans un autocuiseur ; b) le poisson se conserve sur de la glace ; c) on ajoute quelques gouttes d'acide sulfurique lors d'une estérification.
+
+**Indices.**
+
+- Le cours donne trois facteurs cinétiques : la concentration, la température et le catalyseur. Associe chaque situation à l'un d'eux.
+- a) Que permet la pression pour la température de l'eau ? c) L'acide sulfurique change-t-il la limite, ou seulement la vitesse ?
 
 ### Corrigés
 

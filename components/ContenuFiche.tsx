@@ -1,34 +1,24 @@
-import ReactMarkdown from "react-markdown";
-import remarkGfm from "remark-gfm";
-import remarkMath from "remark-math";
-import rehypeKatex from "rehype-katex";
+import { ExerciceFiche } from "@/components/ExerciceFiche";
+import { TexteFiche } from "@/components/TexteFiche";
+import { decouperFiche } from "@/lib/decouper-fiche";
 import "katex/dist/katex.min.css";
 
 /**
  * Affiche le contenu d'une fiche écrite en Markdown.
- * Les formules entre $...$ (dans le texte) et $$...$$ (en bloc) sont
- * rendues par KaTeX ; les tableaux Markdown sont pris en charge.
+ * Dans les exercices, les indices et la correction sont repliés : l'élève
+ * cherche d'abord, puis ouvre ce dont il a besoin.
  * La mise en forme est dans app/globals.css, sous la classe .fiche.
  */
 export function ContenuFiche({ markdown }: { markdown: string }) {
   return (
     <div className="fiche">
-      <ReactMarkdown
-        remarkPlugins={[remarkGfm, remarkMath]}
-        rehypePlugins={[[rehypeKatex, { strict: false }]]}
-        components={{
-          // Le titre de la fiche est déjà affiché par la page.
-          h1: () => null,
-          // Les tableaux larges défilent horizontalement sur téléphone.
-          table: ({ children }) => (
-            <div className="fiche-tableau">
-              <table>{children}</table>
-            </div>
-          ),
-        }}
-      >
-        {markdown}
-      </ReactMarkdown>
+      {decouperFiche(markdown).map((bloc, i) =>
+        bloc.type === "texte" ? (
+          <TexteFiche key={i} markdown={bloc.markdown} />
+        ) : (
+          <ExerciceFiche key={i} exercice={bloc} />
+        ),
+      )}
     </div>
   );
 }

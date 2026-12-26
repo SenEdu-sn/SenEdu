@@ -261,9 +261,19 @@ Prends l'habitude de **vérifier une primitive en la dérivant** : c'est rapide 
 2. $g(x) = \sqrt{4 - x^2}$ sur $]-2\,;2[$
 3. $h(x) = \dfrac{x}{x^2 + 1}$ sur $\mathbb{R}$
 
+**Indices.**
+
+- Repère d'abord la forme de chaque fonction : une puissance $u^n$, une racine $\sqrt{u}$, un quotient $\dfrac{u}{v}$.
+- $(u^n)' = n\,u'\,u^{n-1}$, $\left(\sqrt{u}\right)' = \dfrac{u'}{2\sqrt{u}}$ et $\left(\dfrac{u}{v}\right)' = \dfrac{u'v - uv'}{v^2}$. Écris $u$ et $u'$ avant de remplacer.
+
 **Exercice 2.** Soit $f(x) = x^3 + 3x - 1$ sur $\mathbb{R}$.
 1. Montrer que $f$ réalise une bijection de $\mathbb{R}$ sur $\mathbb{R}$.
 2. Calculer $f(1)$, puis $\left(f^{-1}\right)'(3)$.
+
+**Indices.**
+
+- 1) Une fonction continue et strictement monotone sur un intervalle réalise une bijection de cet intervalle sur son image. Étudie le signe de $f'(x)$ et les limites en $\pm\infty$.
+- 2) $f(1)$ te donne un nombre dont tu connais l'image par $f^{-1}$. Utilise ensuite $\left(f^{-1}\right)'(b) = \dfrac{1}{f'(a)}$ avec $f(a) = b$.
 
 **Exercice 3.** Déterminer une primitive de chaque fonction.
 1. $f(x) = x^2 - 4x + 3$ sur $\mathbb{R}$
@@ -271,7 +281,17 @@ Prends l'habitude de **vérifier une primitive en la dérivant** : c'est rapide 
 3. $h(x) = \cos(2x)$ sur $\mathbb{R}$
 4. La primitive de $k(x) = 6x^2 - 2$ qui prend la valeur $1$ en $1$.
 
+**Indices.**
+
+- Une primitive se vérifie toujours : dérive ta réponse, tu dois retrouver la fonction de départ.
+- 2) Pose $u = x^2 + 1$ : que vaut $u'$ ? 3) Dérive $\sin(2x)$ et regarde le coefficient qui apparaît en trop. 4) Écris toutes les primitives avec une constante $c$, puis utilise $K(1) = 1$.
+
 **Exercice 4.** À l'aide de l'inégalité des accroissements finis, montrer que pour tout $x \geq 0$, $\sin x \leq x$.
+
+**Indices.**
+
+- Applique l'inégalité à la fonction $\sin$ entre $0$ et $x$.
+- La dérivée de $\sin$ est $\cos$. Par quel nombre $\cos t$ est-il toujours majoré ?
 
 ### Corrigés
 

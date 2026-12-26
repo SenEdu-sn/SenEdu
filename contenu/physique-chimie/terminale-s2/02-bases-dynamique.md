@@ -171,11 +171,31 @@ On prend $g = 10\ \text{m}\cdot\text{s}^{-2}$.
 
 **Exercice 1.** Un ascenseur de masse totale $600$ kg démarre vers le haut avec une accélération de $1{,}5\ \text{m}\cdot\text{s}^{-2}$. Calculer la tension du câble. Que vaut-elle quand l'ascenseur monte à vitesse constante ?
 
+**Indices.**
+
+- Fais le bilan des forces sur l'ascenseur : il y en a deux, verticales et de sens contraires.
+- Projette $\sum\vec{F} = m\vec{a}$ sur un axe vertical orienté vers le haut. À vitesse constante, que vaut $a$ ?
+
 **Exercice 2.** Une voiture de $1\,000$ kg roule à $20\ \text{m}\cdot\text{s}^{-1}$ et freine jusqu'à l'arrêt sur $40$ m. Calculer la force de freinage, supposée constante, avec le théorème de l'énergie cinétique.
+
+**Indices.**
+
+- Théorème de l'énergie cinétique : $\Delta E_C = \sum W(\vec{F})$. Quelles forces travaillent quand la route est horizontale ?
+- La vitesse finale est nulle, et le travail d'une force constante opposée au mouvement est $-f\,d$.
 
 **Exercice 3.** Un cylindre plein homogène roule sans glisser sur un plan incliné. Il part sans vitesse et descend d'une hauteur $h = 1{,}5$ m. Établir l'expression de sa vitesse en bas, puis la calculer. On rappelle que $v_G = R\omega$ et que la réaction du plan ne travaille pas.
 
+**Indices.**
+
+- Le cylindre avance et tourne à la fois : $E_C = \dfrac{1}{2}mv^2 + \dfrac{1}{2}J\omega^2$, avec $J = \dfrac{1}{2}mR^2$ pour un cylindre plein.
+- Remplace $\omega$ par $\dfrac{v}{R}$, puis applique le théorème de l'énergie cinétique. Seul le poids travaille : $W = mgh$.
+
 **Exercice 4.** Une balle de $10$ g se plante à $300\ \text{m}\cdot\text{s}^{-1}$ dans un bloc de bois de $1{,}99$ kg immobile, posé sur un sol lisse. Calculer la vitesse de l'ensemble, puis l'énergie cinétique perdue.
+
+**Indices.**
+
+- Pendant le choc, la quantité de mouvement de l'ensemble {balle + bloc} se conserve.
+- Attention aux unités : la masse de la balle en kg. Pour l'énergie perdue, compare $E_C$ juste avant et juste après le choc.
 
 ### Corrigés
 

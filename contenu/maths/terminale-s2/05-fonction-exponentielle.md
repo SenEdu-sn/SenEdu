@@ -165,17 +165,42 @@ On rencontre aussi souvent la forme $\dfrac{u'}{u}$ avec une exponentielle : par
 
 **Exercice 1.** Simplifier $A = \dfrac{e^2 \times e^{-3}}{e^{-1}}$, $B = \ln(e^5) + e^{\ln 3}$ et $C = \left(e^x\right)^2 \times e^{-x}$.
 
+**Indices.**
+
+- Les règles des puissances s'appliquent : $e^a \times e^b = e^{a + b}$, $\dfrac{e^a}{e^b} = e^{a - b}$ et $\left(e^a\right)^b = e^{ab}$.
+- $\ln$ et $\exp$ se défont l'une l'autre : $\ln(e^a) = a$ et $e^{\ln a} = a$ pour $a > 0$.
+
 **Exercice 2.** Résoudre dans $\mathbb{R}$ l'équation $e^{2x} - e^x - 6 = 0$.
 
+**Indices.**
+
+- Remarque que $e^{2x} = \left(e^x\right)^2$ et pose $X = e^x$.
+- Résous l'équation du second degré en $X$, puis souviens-toi qu'une exponentielle est toujours strictement positive avant de revenir à $x$.
+
 **Exercice 3.** Résoudre dans $\mathbb{R}$ l'inéquation $e^{x + 1} \leq e^{2x - 3}$.
+
+**Indices.**
+
+- La fonction exponentielle est strictement croissante : $e^a \leq e^b$ équivaut à $a \leq b$.
+- Il te reste une inéquation du premier degré à résoudre.
 
 **Exercice 4.** Soit $f(x) = (x + 1)e^{-x}$ sur $\mathbb{R}$.
 1. Calculer les limites de $f$ en $-\infty$ et en $+\infty$.
 2. Calculer $f'(x)$ et dresser le tableau de variations de $f$.
 
+**Indices.**
+
+- 1) En $+\infty$, tu as une forme indéterminée : écris $f(x) = \dfrac{x}{e^x} + \dfrac{1}{e^x}$ et pense à la croissance comparée. En $-\infty$, il n'y a pas de piège.
+- 2) Dérive le produit $(x + 1) \times e^{-x}$, avec $\left(e^{-x}\right)' = -e^{-x}$, puis mets $e^{-x}$ en facteur : il est toujours positif.
+
 **Exercice 5.** Déterminer une primitive de chaque fonction sur $\mathbb{R}$.
 1. $f(x) = (2x + 1)\,e^{x^2 + x}$
 2. $g(x) = \dfrac{e^x}{e^x + 2}$
+
+**Indices.**
+
+- Deux formes à reconnaître : une primitive de $u'e^u$ est $e^u$, une primitive de $\dfrac{u'}{u}$ est $\ln|u|$.
+- 1) Dérive $x^2 + x$. 2) Dérive $e^x + 2$.
 
 ### Corrigés
 

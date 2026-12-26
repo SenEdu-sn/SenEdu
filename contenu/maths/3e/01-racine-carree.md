@@ -173,7 +173,17 @@ $$
 **Exercice 1.** Écrire sous la forme $a\sqrt{b}$, avec $a$ et $b$ entiers et $b$ le plus petit possible :
 $A = \sqrt{45}$ ; $B = \sqrt{12} + 5\sqrt{27} - \sqrt{75}$ ; $C = \sqrt{6} \times \sqrt{24} \times \sqrt{2}$.
 
+**Indices.**
+
+- Cherche dans chaque nombre un carré parfait ($4$, $9$, $16$, $25$…) que tu peux sortir de la racine.
+- $A$ : $45 = 9 \times 5$. $B$ : écris chaque terme avec $\sqrt{3}$, puis additionne-les. $C$ : regroupe d'abord $\sqrt{6} \times \sqrt{24}$ sous une seule racine.
+
 **Exercice 2.** Écrire sans radical au dénominateur : $D = \dfrac{10}{\sqrt{5}}$ et $E = \dfrac{\sqrt{3}}{2 + \sqrt{3}}$.
+
+**Indices.**
+
+- Il faut multiplier le haut **et** le bas par un même nombre bien choisi.
+- $D$ : multiplie par $\sqrt{5}$. $E$ : multiplie par l'expression conjuguée $2 - \sqrt{3}$ et utilise $(a + b)(a - b) = a^2 - b^2$.
 
 **Exercice 3.** On donne $x = 2 - \sqrt{5}$.
 1. Quel est le signe de $x$ ?
@@ -181,7 +191,18 @@ $A = \sqrt{45}$ ; $B = \sqrt{12} + 5\sqrt{27} - \sqrt{75}$ ; $C = \sqrt{6} \time
 3. En déduire une écriture simple de $F = \sqrt{9 - 4\sqrt{5}}$.
 4. Sachant que $2{,}23 < \sqrt{5} < 2{,}24$, encadrer $F$.
 
+**Indices.**
+
+- 1) Pour comparer $2$ et $\sqrt{5}$, compare leurs carrés. 2) Utilise $(a - b)^2 = a^2 - 2ab + b^2$.
+- 3) Regarde bien le résultat de la question 2. Souviens-toi que $\sqrt{x^2} = |x|$, et que tu connais le signe de $x$.
+- 4) Pars de l'encadrement de $\sqrt{5}$ et enlève $2$ partout.
+
 **Exercice 4.** Un rectangle a pour longueur $L = 4 + \sqrt{3}$ et pour largeur $\ell = 4 - \sqrt{3}$, en cm. Calculer son périmètre, son aire et la longueur de sa diagonale.
+
+**Indices.**
+
+- Périmètre : quand tu additionnes $L$ et $\ell$, que deviennent les $\sqrt{3}$ ? Aire : reconnais $(a + b)(a - b)$.
+- La diagonale partage le rectangle en deux triangles rectangles : utilise le théorème de Pythagore.
 
 ### Corrigés
 
