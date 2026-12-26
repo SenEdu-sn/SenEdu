@@ -1182,3 +1182,28 @@ update public.notions n
 set ordre = v.ordre
 from v join pc_3e c on c.slug = v.chapitre
 where n.chapter_id = c.id and n.titre = v.titre and n.ordre <> v.ordre;
+
+-- ---------------------------------------------------------------------
+-- Physique ou chimie : la partie de chaque chapitre de physique-chimie.
+-- ---------------------------------------------------------------------
+
+-- Les chapitres de chimie de Terminale S2 et de 3e. Tous les autres
+-- chapitres de physique-chimie sont de la physique.
+update public.chapters c
+set partie = case
+  when l.slug = 'terminale' and c.slug in (
+    'alcools', 'amines', 'acides-carboxyliques', 'cinetique-chimique',
+    'autoprotolyse-ph', 'acide-fort-base-forte', 'acides-bases-faibles',
+    'acide-faible-base-forte', 'acides-alpha-amines'
+  ) then 'Chimie'
+  when l.slug = '3e' and c.slug in (
+    'notion-solution', 'acides-bases', 'proprietes-metaux', 'hydrocarbures'
+  ) then 'Chimie'
+  else 'Physique'
+end
+from public.subjects s, public.levels l
+where s.id = c.subject_id
+  and l.id = c.level_id
+  and s.slug = 'physique-chimie'
+  and l.slug in ('terminale', '3e')
+  and c.partie is null;

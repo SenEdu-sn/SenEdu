@@ -45,7 +45,7 @@ export default async function PageSerie({
 
   const { data: chapitresData } = await supabase
     .from("chapters")
-    .select("id, titre, ordre, subjects(nom)")
+    .select("id, titre, ordre, partie, subjects(nom, slug, ordre), notions(titre, ordre)")
     .eq("level_id", niveau.id)
     .eq("serie_id", serie.id)
     .eq("archive", false)

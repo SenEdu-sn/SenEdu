@@ -2,6 +2,7 @@ import Link from "next/link";
 import { FilAriane } from "@/components/FilAriane";
 import { notFound } from "next/navigation";
 import { createClient } from "@/lib/supabase/server";
+import { rubrique } from "../../rubrique";
 
 export const instant = false;
 
@@ -9,7 +10,8 @@ type Chapitre = {
   id: number;
   titre: string;
   ordre: number;
-  subjects: { nom: string } | null;
+  partie: string | null;
+  subjects: { nom: string; slug: string } | null;
   levels: { nom: string; slug: string } | null;
   series: { nom: string; slug: string } | null;
 };
@@ -24,6 +26,9 @@ type Ressource = {
   acces: string;
   duree_minutes: number | null;
 };
+
+// Le cours passe en premier, puis les exercices, puis le reste.
+const ORDRE_GENRES = ["fiche_cours", "fiche_methode", "exercices", "quiz", "annale", "article"];
 
 const NOMS_GENRES: Record<string, string> = {
   fiche_cours: "Fiche de cours",
@@ -47,7 +52,7 @@ export default async function PageChapitre({
     supabase
       .from("chapters")
       .select(
-        "id, titre, ordre, subjects(nom), levels(nom, slug), series(nom, slug)",
+        "id, titre, ordre, partie, subjects(nom, slug), levels(nom, slug), series(nom, slug)",
       )
       .eq("id", id)
       .eq("archive", false)
@@ -82,13 +87,18 @@ export default async function PageChapitre({
 
   const chapitre = chapitreRes.data as unknown as Chapitre;
   const notions = (notionsRes.data ?? []) as unknown as Notion[];
-  const ressources = (ressourcesRes.data ?? []) as unknown as Ressource[];
+  const ressources = ((ressourcesRes.data ?? []) as unknown as Ressource[]).sort(
+    (a, b) => ORDRE_GENRES.indexOf(a.genre) - ORDRE_GENRES.indexOf(b.genre),
+  );
 
   // Remonte vers la classe du chapitre : avec série au lycée, sans au collège.
+  // « ?matiere= » rouvre la liste sur la bonne matière.
+  const matiere = rubrique(chapitre);
+  const choixMatiere = `?matiere=${matiere.slug}`;
   const lienClasse = chapitre.levels
     ? chapitre.series
-      ? `/ressources/${chapitre.levels.slug}/${chapitre.series.slug}`
-      : `/ressources/${chapitre.levels.slug}`
+      ? `/ressources/${chapitre.levels.slug}/${chapitre.series.slug}${choixMatiere}`
+      : `/ressources/${chapitre.levels.slug}${choixMatiere}`
     : "/ressources";
 
   const nomClasse = [chapitre.levels?.nom, chapitre.series?.nom]
@@ -110,38 +120,12 @@ export default async function PageChapitre({
         {chapitre.titre}
       </h1>
       <p className="mt-3 text-encre-douce">
-        {chapitre.subjects?.nom ?? "Matière"}
+        {matiere.nom}
       </p>
 
-      <section className="mt-14">
-        <h2 className="border-t-2 border-vert pt-4 font-serif text-xl font-medium">
-          Ce que couvre le chapitre
-        </h2>
-
-        {notions.length === 0 ? (
-          <p className="border-t border-trait py-6 text-gris">
-            Les notions de ce chapitre ne sont pas encore découpées dans le
-            référentiel.
-          </p>
-        ) : (
-          <ul>
-            {notions.map((notion) => (
-              <li
-                key={notion.id}
-                className="flex items-baseline gap-4 border-t border-trait py-4"
-              >
-                <span className="w-6 shrink-0 text-sm text-gris">
-                  {notion.ordre}
-                </span>
-                <span className="font-serif text-lg">{notion.titre}</span>
-              </li>
-            ))}
-          </ul>
-        )}
-      </section>
-
-      <section className="mt-14">
-        <h2 className="border-t-2 border-violet pt-4 font-serif text-xl font-medium">
+      {/* Les ressources d'abord : c'est ce que l'élève vient chercher. */}
+      <section className="mt-10">
+        <h2 className="border-t-2 border-violet pt-4 pb-3 font-serif text-xl font-medium">
           Les ressources
         </h2>
 
@@ -171,6 +155,33 @@ export default async function PageChapitre({
                     <span className="text-sm text-violet">Premium</span>
                   )}
                 </Link>
+              </li>
+            ))}
+          </ul>
+        )}
+      </section>
+
+      <section className="mt-14">
+        <h2 className="border-t-2 border-vert pt-4 font-serif text-xl font-medium">
+          Ce que couvre le chapitre
+        </h2>
+
+        {notions.length === 0 ? (
+          <p className="py-6 text-gris">
+            Les notions de ce chapitre ne sont pas encore découpées dans le
+            référentiel.
+          </p>
+        ) : (
+          <ul className="mt-2 md:columns-2 md:gap-x-12">
+            {notions.map((notion) => (
+              <li
+                key={notion.id}
+                className="flex break-inside-avoid items-baseline gap-4 border-b border-trait py-3"
+              >
+                <span className="w-6 shrink-0 text-sm text-gris">
+                  {notion.ordre}
+                </span>
+                <span className="text-encre-douce">{notion.titre}</span>
               </li>
             ))}
           </ul>
