@@ -3,7 +3,7 @@ titre: Limites et continuité
 slug: ts1-maths-limites-continuite-cours
 genre: fiche_cours
 acces: gratuit
-statut: brouillon
+statut: publiee
 mode: generee_ia_relue
 niveau: terminale
 serie: s1
@@ -11,7 +11,7 @@ matiere: maths
 chapitre: limites-continuite
 duree_minutes: 60
 validateur: Omar Nguer
-valide_le:
+valide_le: 2026-12-26
 sources: Programme officiel de mathématiques, Terminales S1 et S3 (2006), publié par l'Office du Bac
 ---
 
