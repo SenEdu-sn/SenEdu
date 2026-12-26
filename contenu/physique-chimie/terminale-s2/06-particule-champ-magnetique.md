@@ -3,7 +3,7 @@ titre: Particule chargée dans un champ magnétique uniforme
 slug: ts2-pc-particule-champ-magnetique-cours
 genre: fiche_cours
 acces: gratuit
-statut: brouillon
+statut: publiee
 mode: generee_ia_relue
 niveau: terminale
 serie: s2
@@ -11,7 +11,7 @@ matiere: physique-chimie
 chapitre: particule-champ-magnetique
 duree_minutes: 45
 validateur: Omar Nguer
-valide_le:
+valide_le: 2026-12-26
 sources: Programme officiel de sciences physiques, Terminales S1 et S2 (2008)
 ---
 
