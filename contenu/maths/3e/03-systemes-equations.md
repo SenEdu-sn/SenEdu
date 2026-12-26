@@ -3,7 +3,7 @@ titre: Équations et systèmes d'équations à deux inconnues
 slug: 3e-maths-systemes-equations-cours
 genre: fiche_cours
 acces: gratuit
-statut: brouillon
+statut: publiee
 mode: generee_ia_relue
 niveau: 3e
 serie:
@@ -11,7 +11,7 @@ matiere: maths
 chapitre: systemes-equations
 duree_minutes: 40
 validateur: Omar Nguer
-valide_le:
+valide_le: 2026-12-26
 sources: Programme de mathématiques de 3e (ministère de l'Éducation nationale), fascicule ADEM Dakar
 ---
 

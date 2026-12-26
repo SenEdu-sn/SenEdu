@@ -3,7 +3,7 @@ titre: Géométrie dans l'espace
 slug: 3e-maths-geometrie-espace-cours
 genre: fiche_cours
 acces: gratuit
-statut: brouillon
+statut: publiee
 mode: generee_ia_relue
 niveau: 3e
 serie:
@@ -11,7 +11,7 @@ matiere: maths
 chapitre: geometrie-espace
 duree_minutes: 45
 validateur: Omar Nguer
-valide_le:
+valide_le: 2026-12-26
 sources: Programme de mathématiques de 3e (ministère de l'Éducation nationale), fascicule ADEM Dakar
 ---
 

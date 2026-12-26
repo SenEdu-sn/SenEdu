@@ -3,7 +3,7 @@ titre: Équations et inéquations à une inconnue
 slug: 3e-maths-equations-inequations-1-inconnue-cours
 genre: fiche_cours
 acces: gratuit
-statut: brouillon
+statut: publiee
 mode: generee_ia_relue
 niveau: 3e
 serie:
@@ -11,7 +11,7 @@ matiere: maths
 chapitre: equations-inequations-1-inconnue
 duree_minutes: 50
 validateur: Omar Nguer
-valide_le:
+valide_le: 2026-12-26
 sources: Programme de mathématiques de 3e (ministère de l'Éducation nationale), fascicule ADEM Dakar
 ---
 

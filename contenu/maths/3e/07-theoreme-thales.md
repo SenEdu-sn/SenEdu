@@ -3,7 +3,7 @@ titre: Théorème de Thalès
 slug: 3e-maths-theoreme-thales-cours
 genre: fiche_cours
 acces: gratuit
-statut: brouillon
+statut: publiee
 mode: generee_ia_relue
 niveau: 3e
 serie:
@@ -11,7 +11,7 @@ matiere: maths
 chapitre: theoreme-thales
 duree_minutes: 35
 validateur: Omar Nguer
-valide_le:
+valide_le: 2026-12-26
 sources: Programme de mathématiques de 3e (ministère de l'Éducation nationale), fascicule ADEM Dakar
 ---
 
