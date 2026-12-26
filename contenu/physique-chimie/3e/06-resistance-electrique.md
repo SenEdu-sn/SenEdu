@@ -154,15 +154,35 @@ Le corps humain est conducteur, et sa résistance **diminue beaucoup quand la pe
 
 **Exercice 1.** Une lampe de poche est traversée par un courant de $300$ mA sous une tension de $4{,}5$ V. Calculer sa résistance dans ces conditions.
 
+**Indices.**
+
+- Utilise la loi d'Ohm : $U = R \times I$.
+- L'intensité doit être en ampères : $1\,000$ mA $= 1$ A.
+
 **Exercice 2.** Un fil de nichrome a une longueur de $2$ m et une section de $0{,}5\ \text{mm}^2$.
 1. Calculer sa résistance.
 2. Que devient-elle si on double la longueur ? Si on double la section ? Si on double les deux ?
+
+**Indices.**
+
+- 1) $R = \rho\dfrac{L}{s}$. Prends la résistivité $\rho$ du nichrome dans le tableau du cours et convertis la section : $1\ \text{mm}^2 = 10^{-6}\ \text{m}^2$.
+- 2) Regarde la formule : la résistance est proportionnelle à la longueur, et inversement proportionnelle à la section.
 
 **Exercice 3.** On dispose de deux conducteurs ohmiques, $R_1 = 60\ \Omega$ et $R_2 = 40\ \Omega$, et d'un générateur de $24$ V.
 1. Ils sont montés en série. Calculer l'intensité et la tension aux bornes de chacun.
 2. Ils sont montés en dérivation. Calculer l'intensité dans chacun, l'intensité totale et la résistance équivalente.
 
+**Indices.**
+
+- 1) En série, les résistances s'ajoutent et l'intensité est la même partout. Calcule $I$, puis la tension de chaque conducteur avec la loi d'Ohm.
+- 2) En dérivation, chaque conducteur a la même tension, celle du générateur. Les intensités s'ajoutent.
+
 **Exercice 4.** Une lampe porte les indications $6$ V ; $0{,}3$ A. On ne dispose que d'une batterie de $12$ V. Quelle résistance faut-il brancher en série avec la lampe pour qu'elle fonctionne normalement ?
+
+**Indices.**
+
+- La lampe a besoin de $6$ V, la batterie en donne $12$. Quelle tension la résistance doit-elle prendre ?
+- En série, la résistance est traversée par la même intensité que la lampe. Applique la loi d'Ohm.
 
 ### Corrigés
 

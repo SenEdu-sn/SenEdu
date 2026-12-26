@@ -149,15 +149,35 @@ $$
 
 **Exercice 1.** À quelle altitude le champ de gravitation terrestre est-il quatre fois plus petit qu'au sol ?
 
+**Indices.**
+
+- Écris le champ au sol et le champ à l'altitude $h$ : $\mathcal{G} = \dfrac{GM_T}{r^2}$, avec $r = R_T + h$.
+- Fais le rapport des deux champs, puis prends la racine carrée des deux membres.
+
 **Exercice 2.** Un satellite d'observation est en orbite circulaire à $h = 820$ km.
 1. Calculer sa vitesse et sa période.
 2. Combien de tours fait-il en un jour ($86\,400$ s) ?
 
+**Indices.**
+
+- 1) Le rayon de l'orbite se compte depuis le centre de la Terre : $r = R_T + h$, en mètres. Puis $v = \sqrt{\dfrac{GM_T}{r}}$.
+- La période est la durée d'un tour : distance $2\pi r$ divisée par la vitesse. 2) Divise la durée d'un jour par la période.
+
 **Exercice 3.** La Lune tourne autour de la Terre en $27{,}3$ jours, sur une orbite supposée circulaire. En déduire la distance Terre-Lune.
+
+**Indices.**
+
+- Utilise la troisième loi de Kepler : $\dfrac{T^2}{r^3} = \dfrac{4\pi^2}{GM_T}$.
+- Convertis la période en secondes, puis isole $r^3$. Il reste une racine cubique à calculer.
 
 **Exercice 4.** Un satellite de $1\,000$ kg est en orbite à $r_1 = 7\,000$ km. On veut l'amener à $r_2 = 8\,000$ km.
 1. Quelle énergie faut-il lui fournir ?
 2. Sa vitesse finale est-elle plus grande ou plus petite ? Commenter.
+
+**Indices.**
+
+- 1) L'énergie mécanique d'un satellite en orbite circulaire est $E = -\dfrac{GM_Tm}{2r}$. L'énergie à fournir est la différence $E_2 - E_1$.
+- 2) Dans $v = \sqrt{\dfrac{GM_T}{r}}$, que devient $v$ quand $r$ augmente ?
 
 ### Corrigés
 

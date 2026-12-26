@@ -113,11 +113,31 @@ On le voit quand on a le **Soleil dans le dos** et la pluie devant soi. Dans l'a
 **Exercice 1.** Compléter avec les mots : *monochromatique, dispersion, spectre, violet, rouge, polychromatique*.
 « La lumière blanche est ……… . Un prisme produit sa ……… . On observe un ……… qui va du ……… , le moins dévié, au ……… , le plus dévié. Une lumière qui ne peut pas être décomposée est ……… . »
 
+**Indices.**
+
+- Repère d'abord les deux mots contraires : une lumière faite de plusieurs couleurs, et une lumière d'une seule couleur.
+- Dans le spectre, une des deux couleurs extrêmes est la moins déviée : pense à l'ordre des couleurs de l'arc-en-ciel.
+
 **Exercice 2.** Le drapeau du Sénégal est vert, jaune et rouge, avec une étoile verte. Comment apparaissent la bande verte, la bande rouge et l'étoile si on éclaire le drapeau avec une lumière verte ? Et avec une lumière rouge ?
+
+**Indices.**
+
+- Un objet coloré renvoie la lumière de sa couleur et absorbe les autres.
+- Si l'objet ne reçoit aucune lumière de sa couleur, il ne renvoie rien. De quelle couleur paraît-il alors ?
 
 **Exercice 3.** Un élève dit : « Le prisme colorie la lumière. » Quelle expérience montre qu'il se trompe ?
 
+**Indices.**
+
+- Si le prisme coloriait la lumière, que se passerait-il avec une lumière d'une seule couleur envoyée sur un deuxième prisme ?
+- Rappelle-toi l'expérience où l'on isole une couleur du spectre avec une fente.
+
 **Exercice 4.** Pourquoi voit-on parfois un arc-en-ciel près d'une cascade ou d'un jet d'eau, même sans pluie ?
+
+**Indices.**
+
+- Qu'est-ce qui joue le rôle du prisme dans un arc-en-ciel ?
+- Que trouve-t-on dans l'air autour d'une cascade ? Où doit être le Soleil par rapport à toi ?
 
 ### Corrigés
 

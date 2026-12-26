@@ -196,15 +196,35 @@ Plus généralement, $\sin(ax + b)$ et $\cos(ax + b)$ (avec $a \neq 0$) sont pé
 
 **Exercice 1.** Soit $f(x) = \dfrac{x - 1}{x - 2}$. Montrer que le point $\Omega(2\,;1)$ est centre de symétrie de sa courbe.
 
+**Indices.**
+
+- $\Omega(a\,;b)$ est centre de symétrie si, pour tout $x$ du domaine, $2a - x$ est aussi dans le domaine et $f(2a - x) + f(x) = 2b$.
+- Ici $2a - x = 4 - x$. Le calcul est plus simple si tu écris d'abord $f(x) = 1 + \dfrac{1}{x - 2}$.
+
 **Exercice 2.** Soit $f(x) = \dfrac{2x^2 - 3x + 3}{x - 1}$.
 1. Déterminer les réels $a$, $b$ et $c$ tels que $f(x) = ax + b + \dfrac{c}{x - 1}$, et en déduire les asymptotes de la courbe.
 2. Calculer $f'(x)$ et dresser le tableau de variations de $f$.
+
+**Indices.**
+
+- 1) Divise $2x^2 - 3x + 3$ par $x - 1$, ou mets la forme proposée au même dénominateur et compare les coefficients. Pour les asymptotes, regarde les limites en $1$ et en $\pm\infty$.
+- 2) Dérive la forme $ax + b + \dfrac{c}{x - 1}$, c'est plus rapide que le quotient. Mets ensuite au même dénominateur et factorise le numérateur avant d'étudier son signe.
 
 **Exercice 3.** Soit $f(x) = x\sqrt{x + 3}$, définie sur $[-3\,;+\infty[$.
 1. Calculer $f'(x)$ pour $x > -3$ et étudier les variations de $f$.
 2. Étudier la dérivabilité de $f$ en $-3$ et interpréter graphiquement.
 
+**Indices.**
+
+- 1) C'est un produit $u \times v$ avec $u = x$ et $v = \sqrt{x + 3}$. Mets $f'(x)$ sur le dénominateur $2\sqrt{x + 3}$ : seul le numérateur décide du signe.
+- 2) Reviens à la définition : cherche la limite de $\dfrac{f(x) - f(-3)}{x + 3}$ quand $x \to -3^+$, en écrivant $x + 3 = \left(\sqrt{x + 3}\right)^2$.
+
 **Exercice 4.** Calculer sans calculatrice $8^{\frac{2}{3}}$, $16^{\frac{3}{4}}$ et $27^{-\frac{1}{3}}$.
+
+**Indices.**
+
+- $a^{\frac{p}{q}}$ se lit : la racine $q$-ième de $a$, élevée à la puissance $p$. Un exposant négatif donne un inverse.
+- Commence par la racine, les nombres restent petits : quel nombre au cube donne $8$ ? À la puissance $4$ donne $16$ ? Au cube donne $27$ ?
 
 ### Corrigés
 

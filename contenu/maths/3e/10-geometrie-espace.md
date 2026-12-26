@@ -159,14 +159,35 @@ Un seau, un abat-jour ou un gobelet ont la forme d'un tronc de cône.
 
 **Exercice 1.** Un cône de révolution a pour rayon $5$ cm et pour génératrice $13$ cm. Calculer sa hauteur, son volume, son aire latérale et l'angle de développement de son patron (au degré près).
 
+**Indices.**
+
+- La hauteur, le rayon et la génératrice forment un triangle rectangle dont la génératrice est l'hypoténuse.
+- Formules : $V = \dfrac{1}{3}\pi r^2h$, aire latérale $= \pi rg$ et angle du patron $= 360 \times \dfrac{r}{g}$.
+
 **Exercice 2.** Une pyramide régulière $SABCD$ à base carrée a pour hauteur $SO = 12$ m et pour côté $AB = 10$ m.
 1. Calculer son volume.
 2. Calculer son apothème, puis son aire latérale.
 3. On la coupe par un plan parallèle à la base, à $3$ m du sommet. Calculer le coefficient de réduction, puis le volume du tronc.
 
+**Indices.**
+
+- 1) $V = \dfrac{1}{3} \times \text{aire de la base} \times \text{hauteur}$. 2) L'apothème est l'hypoténuse d'un triangle rectangle formé avec la hauteur et la moitié d'un côté de la base.
+- 2) Aire latérale : $\dfrac{\text{périmètre de la base} \times \text{apothème}}{2}$.
+- 3) $k = \dfrac{\text{petite hauteur}}{\text{grande hauteur}}$. Les volumes sont multipliés par $k^3$. Le tronc est ce qui reste quand on enlève la petite pyramide.
+
 **Exercice 3.** Le toit d'une case est un cône de rayon $3$ m et de hauteur $2$ m. On le couvre de paille. Quelle surface faut-il couvrir, au $\text{m}^2$ près ?
 
+**Indices.**
+
+- La surface à couvrir est l'aire **latérale** du cône, sans le disque de base.
+- L'aire latérale utilise la génératrice, pas la hauteur : calcule-la d'abord avec le théorème de Pythagore.
+
 **Exercice 4.** Un verre a la forme d'un cône de hauteur $10$ cm, pointe en bas. On le remplit jusqu'à la moitié de sa hauteur. Quelle fraction de son volume est occupée ?
+
+**Indices.**
+
+- Le liquide forme un petit cône, réduction du grand. Quel est le coefficient de réduction ?
+- Quand les longueurs sont multipliées par $k$, les volumes sont multipliés par $k^3$.
 
 ### Corrigés
 

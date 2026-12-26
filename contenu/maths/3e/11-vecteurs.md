@@ -152,13 +152,33 @@ De plus, pour tout point $M$ : $\overrightarrow{MA} + \overrightarrow{MB} = 2\ov
 **Exercice 1.** Simplifier :
 a) $\overrightarrow{AB} + \overrightarrow{CA} + \overrightarrow{BD}$ ; b) $\overrightarrow{MA} - \overrightarrow{MB} - \overrightarrow{CA}$ ; c) $2(\vec{u} + 3\vec{v}) - 3(\vec{u} - \vec{v})$.
 
+**Indices.**
+
+- a) Change l'ordre des vecteurs pour pouvoir utiliser la relation de Chasles : $\overrightarrow{CA} + \overrightarrow{AB} = \overrightarrow{CB}$.
+- b) Remplace les soustractions par des additions : $-\overrightarrow{MB} = \overrightarrow{BM}$. c) Développe, puis regroupe les $\vec{u}$ et les $\vec{v}$.
+
 **Exercice 2.** $ABC$ est un triangle. $M$ et $N$ sont tels que $\overrightarrow{AM} = \dfrac{2}{3}\overrightarrow{AB}$ et $\overrightarrow{AN} = \dfrac{2}{3}\overrightarrow{AC}$.
 1. Exprimer $\overrightarrow{MN}$ en fonction de $\overrightarrow{BC}$.
 2. Que peut-on dire des droites $(MN)$ et $(BC)$ ?
 
+**Indices.**
+
+- 1) Utilise la relation de Chasles pour passer par $A$ : $\overrightarrow{MN} = \overrightarrow{MA} + \overrightarrow{AN}$.
+- Remplace chaque vecteur, puis mets $\dfrac{2}{3}$ en facteur. 2) Que veut dire « vecteurs colinéaires » pour les droites ?
+
 **Exercice 3.** $ABCD$ est un parallélogramme. $E$ et $F$ sont tels que $\overrightarrow{BE} = \overrightarrow{AB}$ et $\overrightarrow{DF} = \overrightarrow{AD}$. Démontrer que $C$ est le milieu de $[EF]$.
 
+**Indices.**
+
+- $C$ est le milieu de $[EF]$ si $\overrightarrow{EC} = \overrightarrow{CF}$.
+- Exprime ces deux vecteurs avec $\overrightarrow{AB}$ et $\overrightarrow{AD}$ seulement. Dans le parallélogramme, $\overrightarrow{BC} = \overrightarrow{AD}$ et $\overrightarrow{CD} = -\overrightarrow{AB}$.
+
 **Exercice 4.** $ABC$ est un triangle. $\overrightarrow{AD} = 3\overrightarrow{AB}$ et $\overrightarrow{AE} = 3\overrightarrow{AC}$. $I$ est le milieu de $[BC]$ et $J$ celui de $[DE]$. Démontrer que $A$, $I$, $J$ sont alignés.
+
+**Indices.**
+
+- Pour montrer que $A$, $I$, $J$ sont alignés, montre que $\overrightarrow{AI}$ et $\overrightarrow{AJ}$ sont colinéaires.
+- $I$ est le milieu de $[BC]$, donc $\overrightarrow{AB} + \overrightarrow{AC} = 2\overrightarrow{AI}$. Écris la même relation avec $J$, puis utilise les égalités de l'énoncé.
 
 ### Corrigés
 

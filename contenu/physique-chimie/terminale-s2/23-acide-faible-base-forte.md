@@ -135,11 +135,31 @@ La réaction est pratiquement totale. La courbe $\text{pH} = f(V_A)$ est **décr
 2. Calculer la masse d'acide éthanoïque ($M = 60\ \text{g}\cdot\text{mol}^{-1}$) dans $100$ mL de vinaigre.
 3. Quel indicateur coloré choisir ?
 
+**Indices.**
+
+- 1) L'acide éthanoïque réagit avec les ions $\text{OH}^-$. À l'équivalence, $C_AV_A = C_BV_{B_E}$ : tu obtiens la concentration de la solution **diluée**.
+- 2) Cherche la quantité d'acide dans $0{,}100$ L de vinaigre non dilué, puis $m = nM$. 3) Le pH à l'équivalence est-il plus petit ou plus grand que $7$ ?
+
 **Exercice 2.** Au cours du dosage d'un acide faible par la soude, l'équivalence a lieu pour $V_B = 24$ mL, avec un pH de $8{,}4$. Pour $V_B = 12$ mL, le pH est $4{,}2$. Identifier l'acide parmi : acide méthanoïque ($3{,}8$), acide benzoïque ($4{,}2$), acide éthanoïque ($4{,}8$).
+
+**Indices.**
+
+- Compare $12$ mL avec le volume à l'équivalence. Comment s'appelle ce point du dosage ?
+- À la demi-équivalence, il y a une relation très simple entre le pH et le $\text{p}K_a$.
 
 **Exercice 3.** On dispose de solutions d'acide éthanoïque et d'éthanoate de sodium, toutes deux à $0{,}10\ \text{mol}\cdot\text{L}^{-1}$. Quels volumes mélanger pour obtenir $300$ mL de solution tampon de pH $5{,}1$ ?
 
+**Indices.**
+
+- Utilise $\text{pH} = \text{p}K_a + \log\dfrac{[\text{A}^-]}{[\text{AH}]}$ avec $\text{p}K_a = 4{,}8$ pour trouver le rapport des concentrations.
+- Les deux solutions ont la même concentration : le rapport des volumes est égal au rapport des concentrations. Leur somme fait $300$ mL.
+
 **Exercice 4.** On ajoute $50$ mL de soude à $0{,}10\ \text{mol}\cdot\text{L}^{-1}$ à $100$ mL d'acide éthanoïque à $0{,}10\ \text{mol}\cdot\text{L}^{-1}$. Quel est le pH du mélange ? Comment s'appelle cette solution ?
+
+**Indices.**
+
+- Calcule les quantités d'acide et de soude mises en présence. Quelle part de l'acide a réagi ?
+- Dans quel cas a-t-on $[\text{AH}] = [\text{A}^-]$ ? Que vaut alors le pH ?
 
 ### Corrigés
 

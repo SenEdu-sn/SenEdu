@@ -142,12 +142,28 @@ $$
 
 **Exercice 1.** Un solénoïde de $50$ cm comporte $1\,000$ spires de $20\ \text{cm}^2$. Calculer son inductance, puis la f.é.m. d'auto-induction quand le courant augmente régulièrement de $0$ à $2{,}0$ A en $10$ ms.
 
+**Indices.**
+
+- Inductance d'un solénoïde : $L = \dfrac{\mu_0N^2S}{\ell}$. Attention, $20\ \text{cm}^2 = 20 \cdot 10^{-4}\ \text{m}^2$.
+- F.é.m. d'auto-induction : $e = -L\dfrac{di}{dt}$. Comme le courant augmente régulièrement, $\dfrac{di}{dt}$ est simplement sa variation divisée par la durée.
+
 **Exercice 2.** Une bobine ($L = 0{,}10$ H, $r = 10\ \Omega$) est en série avec un conducteur ohmique $R_0 = 40\ \Omega$ et un générateur de f.é.m. $6{,}0$ V.
 1. Calculer l'intensité en régime permanent et la constante de temps.
 2. À quel instant l'intensité atteint-elle la moitié de sa valeur finale ?
 3. Calculer la tension aux bornes de la bobine à $t = 0^+$, puis en régime permanent.
 
+**Indices.**
+
+- 1) La résistance totale est $R = R_0 + r$. En régime permanent, l'intensité ne varie plus : la bobine se comporte comme une simple résistance.
+- 2) Écris $i(t) = I_0\left(1 - e^{-t/\tau}\right)$ avec $i = \dfrac{I_0}{2}$, puis utilise $\ln$.
+- 3) À $t = 0^+$, le courant est encore nul. Que vaut alors la tension aux bornes de $R_0$ ? Utilise la loi des mailles.
+
 **Exercice 3.** On approche le pôle sud d'un aimant d'une bobine fermée. Quelle est la nature de la face de la bobine en regard de l'aimant ? Justifier.
+
+**Indices.**
+
+- Loi de Lenz : le courant induit s'oppose, par ses effets, à la cause qui lui donne naissance. Quelle est ici la cause ?
+- Pour s'opposer à l'approche de l'aimant, la bobine doit-elle l'attirer ou le repousser ? Quels pôles se repoussent ?
 
 ### Corrigés
 

@@ -175,13 +175,39 @@ On prend $g = 10\ \text{m}\cdot\text{s}^{-2}$, $e = 1{,}6 \cdot 10^{-19}$ C et $
 1. Établir l'équation de sa trajectoire.
 2. À quelle distance du pied de l'immeuble touche-t-elle le sol ? Avec quelle vitesse ?
 
+**Indices.**
+
+- Étudie séparément les deux axes : horizontalement, aucune force, donc la vitesse est constante ; verticalement, c'est une chute libre sans vitesse initiale.
+- 1) Écris $x(t)$ et $y(t)$ avec l'axe $(Oy)$ vers le bas, puis élimine $t$.
+- 2) Au sol, $y = 20$ m. La vitesse se calcule avec ses deux composantes : $v = \sqrt{v_x^2 + v_y^2}$.
+
 **Exercice 2.** Un solide de $2{,}0$ kg, lâché sans vitesse, glisse sur un plan incliné de $30°$. Il parcourt $4{,}0$ m en $2{,}0$ s. Calculer son accélération, puis la force de frottement.
+
+**Indices.**
+
+- L'accélération se trouve sans parler des forces : le solide part du repos, donc $d = \dfrac{1}{2}at^2$.
+- Projette ensuite la deuxième loi de Newton sur la ligne de plus grande pente : $mg\sin\alpha - f = ma$.
 
 **Exercice 3.** Quel doit être l'angle de relèvement d'un virage de rayon $100$ m pour qu'une voiture le prenne à $72\ \text{km}\cdot\text{h}^{-1}$ sans frottement latéral ?
 
+**Indices.**
+
+- La voiture ne subit que son poids et la réaction, perpendiculaire à la route. L'accélération est horizontale, dirigée vers le centre du virage, et vaut $\dfrac{v^2}{R}$.
+- Projette sur l'horizontale et sur la verticale, puis fais le quotient : tu obtiens $\tan\alpha$. Pense à convertir la vitesse en m/s.
+
 **Exercice 4.** Un pendule simple ($\ell = 1{,}0$ m, $m = 100$ g) est lâché sans vitesse à $60°$ de la verticale. Calculer sa vitesse et la tension du fil au passage par la verticale.
 
+**Indices.**
+
+- Pour la vitesse, utilise le théorème de l'énergie cinétique. La hauteur de chute est $\ell(1 - \cos 60°)$.
+- Pour la tension, projette la deuxième loi de Newton sur la direction du fil, au point le plus bas : l'accélération normale vaut $\dfrac{v^2}{\ell}$.
+
 **Exercice 5.** Calculer la vitesse d'un électron accéléré, à partir du repos, par une tension de $1\,000$ V.
+
+**Indices.**
+
+- L'énergie cinétique gagnée par l'électron est égale au travail de la force électrique : $eU$.
+- Écris $\dfrac{1}{2}m_ev^2 = eU$ et isole $v$.
 
 ### Corrigés
 

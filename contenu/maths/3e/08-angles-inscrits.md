@@ -117,13 +117,33 @@ L'angle au centre associé est alors un angle plat, $180°$, et sa moitié est $
 
 **Exercice 1.** Dans un cercle de centre $O$, $A$, $B$, $M$ sont trois points tels que $\widehat{AMB} = 48°$. Calculer $\widehat{AOB}$, puis les angles du triangle $OAB$.
 
+**Indices.**
+
+- Repère l'arc intercepté par l'angle inscrit $\widehat{AMB}$ et par l'angle au centre $\widehat{AOB}$.
+- L'angle au centre est le double de l'angle inscrit. Pour le triangle $OAB$, remarque que $OA$ et $OB$ sont deux rayons.
+
 **Exercice 2.** $A$, $B$, $C$, $D$ sont quatre points d'un cercle, dans cet ordre, avec $\widehat{ACB} = 35°$ et $\widehat{CAD} = 40°$. Calculer $\widehat{ADB}$ et $\widehat{CBD}$.
+
+**Indices.**
+
+- Fais une figure, puis repasse en couleur l'arc intercepté par chaque angle.
+- Deux angles inscrits qui interceptent le même arc sont égaux. Quel angle connu intercepte le même arc que $\widehat{ADB}$ ? Et que $\widehat{CBD}$ ?
 
 **Exercice 3.** $[AB]$ est un diamètre d'un cercle de centre $O$, et $C$ est un point du cercle tel que $\widehat{BOC} = 64°$.
 1. Calculer $\widehat{BAC}$.
 2. Quelle est la nature du triangle $ABC$ ? En déduire $\widehat{ABC}$.
 
+**Indices.**
+
+- 1) $\widehat{BAC}$ est un angle inscrit. Quel angle au centre intercepte le même arc ?
+- 2) Que sais-tu d'un triangle inscrit dans un cercle quand un de ses côtés est un diamètre ? Ensuite, la somme des angles fait $180°$.
+
 **Exercice 4.** $ABC$ est un triangle équilatéral inscrit dans un cercle de centre $O$. Calculer $\widehat{BOC}$. $M$ est un point du petit arc $\overset{\frown}{AB}$ : calculer $\widehat{BMC}$.
+
+**Indices.**
+
+- Combien mesure chaque angle d'un triangle équilatéral ? L'angle $\widehat{BAC}$ est inscrit dans le cercle.
+- Compare l'arc intercepté par $\widehat{BMC}$ avec celui intercepté par $\widehat{BAC}$.
 
 ### Corrigés
 

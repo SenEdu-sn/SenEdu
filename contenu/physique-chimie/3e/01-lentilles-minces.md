@@ -146,15 +146,35 @@ Dans l'œil, le **cristallin** joue le rôle d'une lentille convergente et la **
 
 **Exercice 1.** Calculer la vergence d'une lentille convergente de distance focale $50$ cm, puis la distance focale d'une lentille de vergence $8\ \delta$. Laquelle est la plus convergente ?
 
+**Indices.**
+
+- La vergence et la distance focale sont liées par $C = \dfrac{1}{f}$, avec $f$ en **mètres**.
+- La lentille la plus convergente est celle qui a la plus grande vergence.
+
 **Exercice 2.** Un objet $AB$ de $1$ cm est placé à $4{,}5$ cm d'une lentille convergente de distance focale $3$ cm.
 1. Construire l'image à l'échelle $1$.
 2. Donner ses caractéristiques et calculer le grandissement.
+
+**Indices.**
+
+- 1) Trace deux rayons particuliers à partir de $B$ : celui qui passe par le centre optique n'est pas dévié ; celui qui est parallèle à l'axe passe ensuite par le foyer image.
+- 2) L'image $B'$ est à l'intersection des deux rayons. Mesure $A'B'$, puis calcule $G = \dfrac{A'B'}{AB}$.
 
 **Exercice 3.** L'ordonnance de Fatou indique $C = -2{,}5\ \delta$ pour les deux yeux.
 1. Quel type de lentille va-t-elle porter ? De quel défaut souffre-t-elle ?
 2. Calculer la distance focale de ses verres, sans tenir compte du signe.
 
+**Indices.**
+
+- 1) Regarde le signe de la vergence : que veut-il dire ? Quel défaut de l'œil corrige-t-on avec ce type de lentille ?
+- 2) Utilise $f = \dfrac{1}{C}$, puis convertis en centimètres.
+
 **Exercice 4.** On veut lire de très petits caractères avec une lentille convergente de $10\ \delta$. À quelle distance maximale du texte faut-il la placer pour qu'elle serve de loupe ?
+
+**Indices.**
+
+- Une lentille convergente sert de loupe quand l'objet est placé entre la lentille et un point particulier. Lequel ?
+- Calcule la distance focale à partir de la vergence.
 
 ### Corrigés
 

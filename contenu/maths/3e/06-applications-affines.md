@@ -163,17 +163,38 @@ Sur un graphique, le tarif le plus avantageux est celui dont la droite est **en 
 2. Déterminer l'antécédent de $-7$.
 3. Quel est le sens de variation de $f$ ?
 
+**Indices.**
+
+- 1) Pour calculer une image, remplace $x$ par le nombre. Attention aux signes avec $-3$.
+- 2) L'antécédent est le nombre $x$ tel que $f(x) = -7$ : résous une équation. 3) Regarde le signe du coefficient de $x$.
+
 **Exercice 2.** Déterminer l'application affine $g$ telle que $g(-2) = 1$ et $g(4) = 13$. Est-elle linéaire ?
+
+**Indices.**
+
+- Une application affine s'écrit $g(x) = ax + b$, et $a = \dfrac{g(x_2) - g(x_1)}{x_2 - x_1}$.
+- Une fois $a$ trouvé, remplace dans $g(4) = 13$ pour trouver $b$. Elle est linéaire seulement si $b = 0$.
 
 **Exercice 3.** Soit $h(x) = |2x - 6|$.
 1. Écrire $h$ sans valeur absolue, sur deux intervalles.
 2. Donner son sens de variation.
 3. Résoudre $h(x) = 4$.
 
+**Indices.**
+
+- 1) $|X| = X$ si $X \geq 0$, et $|X| = -X$ si $X \leq 0$. Cherche pour quels $x$ l'expression $2x - 6$ est positive.
+- 2) Regarde le signe du coefficient de $x$ sur chaque intervalle. 3) $|2x - 6| = 4$ donne deux équations.
+
 **Exercice 4.** Une compagnie facture l'eau $200$ F le mètre cube jusqu'à $20\ \text{m}^3$, puis $800$ F par mètre cube au-delà (tarifs inventés pour l'exercice).
 1. Calculer le prix pour $15\ \text{m}^3$ et pour $25\ \text{m}^3$.
 2. Exprimer le prix $p(x)$ en fonction de $x$, sur $[0\,; 20]$ puis pour $x \geq 20$.
 3. Une famille a payé $10\,400$ F. Quelle est sa consommation ?
+
+**Indices.**
+
+- 1) Pour $25\ \text{m}^3$, sépare la consommation en deux : les $20$ premiers mètres cubes, puis le reste.
+- 2) Au-delà de $20\ \text{m}^3$, le nombre de mètres cubes au tarif fort est $x - 20$. N'oublie pas d'ajouter le prix des $20$ premiers.
+- 3) Compare d'abord $10\,400$ F avec le prix de $20\ \text{m}^3$ pour savoir quelle formule utiliser.
 
 ### Corrigés
 

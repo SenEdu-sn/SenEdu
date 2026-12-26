@@ -125,9 +125,24 @@ La relation $E = h\nu$ relie les deux : l'énergie du corpuscule est donnée par
 1. Calculer le travail d'extraction en eV.
 2. On l'éclaire successivement avec $\lambda_1 = 0{,}60$ µm et $\lambda_2 = 0{,}42$ µm. Y a-t-il émission ? Si oui, calculer l'énergie cinétique et la vitesse maximales.
 
+**Indices.**
+
+- 1) $W_0 = \dfrac{hc}{\lambda_0}$. En pratique, $E\,(\text{eV}) = \dfrac{1\,241}{\lambda\,(\text{nm})}$.
+- 2) Il y a émission seulement si $\lambda < \lambda_0$. Dans ce cas, $E_{C\,max} = \dfrac{hc}{\lambda} - W_0$ ; convertis en joules avant de calculer la vitesse.
+
 **Exercice 2.** Un laser de $1{,}0$ mW émet une lumière de longueur d'onde $633$ nm. Combien de photons émet-il par seconde ?
 
+**Indices.**
+
+- Calcule l'énergie d'un seul photon : $E = \dfrac{hc}{\lambda}$.
+- Un laser de $1{,}0$ mW émet $1{,}0 \cdot 10^{-3}$ J chaque seconde. Combien de photons faut-il pour faire cette énergie ?
+
 **Exercice 3.** Une plaque de césium ($W_0 = 1{,}9$ eV) émet des électrons d'énergie cinétique maximale $0{,}60$ eV. Calculer la longueur d'onde de la lumière utilisée.
+
+**Indices.**
+
+- L'énergie du photon se partage en deux : $h\nu = W_0 + E_{C\,max}$.
+- Additionne les deux énergies en eV, puis utilise $\lambda\,(\text{nm}) = \dfrac{1\,241}{E\,(\text{eV})}$.
 
 ### Corrigés
 

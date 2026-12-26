@@ -160,12 +160,27 @@ Une molécule qui porte **deux** groupes réactifs peut réagir à ses deux extr
 
 **Exercice 1.** Un monoacide carboxylique saturé a une masse molaire de $74\ \text{g}\cdot\text{mol}^{-1}$. Donner sa formule, son nom, puis l'équation de son estérification avec le méthanol et le nom de l'ester.
 
+**Indices.**
+
+- La formule générale est $\text{C}_n\text{H}_{2n}\text{O}_2$, donc $M = 14n + 32$.
+- L'estérification donne un ester et de l'eau. Le nom de l'ester vient de l'acide (…oate) puis de l'alcool (de …yle).
+
 **Exercice 2.** Compléter et nommer les composés organiques :
 1. $\text{CH}_3{-}\text{CH}_2{-}\text{COCl} + \text{H}_2\text{O} \rightarrow \dots$
 2. $(\text{CH}_3\text{CO})_2\text{O} + \text{C}_2\text{H}_5\text{OH} \rightarrow \dots$
 3. $\text{CH}_3{-}\text{COO}{-}\text{C}_2\text{H}_5 + \text{OH}^- \rightarrow \dots$
 
+**Indices.**
+
+- Repère la famille du réactif de départ : chlorure d'acyle, anhydride d'acide ou ester. Quelle réaction du cours lui correspond ?
+- 1) L'eau redonne l'acide. 2) L'anhydride et l'alcool donnent un ester et un autre produit. 3) C'est une saponification.
+
 **Exercice 3.** Un artisan traite $2{,}21$ kg d'une huile assimilée à de l'oléine pure ($M = 884$) avec un excès de soude. Le rendement est de $80\,\%$. Calculer la masse de savon obtenue ($M = 304$) et la masse minimale de soude nécessaire ($M = 40$).
+
+**Indices.**
+
+- Écris l'équation : $1$ mole d'oléine réagit avec $3$ moles de soude et donne $3$ moles de savon.
+- Calcule la quantité d'oléine en moles (convertis les kg en g), puis les masses. Le rendement ne s'applique qu'au savon obtenu.
 
 ### Corrigés
 

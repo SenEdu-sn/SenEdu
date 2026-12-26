@@ -174,11 +174,27 @@ $\cos\varphi$ est le **facteur de puissance**, et $S = UI$ la **puissance appare
 2. Calculer l'énergie du circuit et l'intensité maximale.
 3. Écrire $q(t)$, sachant que la charge est maximale à $t = 0$.
 
+**Indices.**
+
+- 1) $T_0 = 2\pi\sqrt{LC}$, avec $L$ en henrys et $C$ en farads.
+- 2) Au départ, toute l'énergie est dans le condensateur : $\dfrac{1}{2}CU_0^2$. Quand l'intensité est maximale, elle est toute dans la bobine : $\dfrac{1}{2}LI_m^2$.
+- 3) La charge est maximale à $t = 0$, donc $q = Q_m\cos(\omega_0t)$, avec $Q_m = CU_0$ et $\omega_0 = \dfrac{2\pi}{T_0}$.
+
 **Exercice 2.** Une bobine est traversée par $0{,}50$ A en courant continu sous $6{,}0$ V, et par $0{,}40$ A (efficace) sous $12$ V efficaces à $50$ Hz. Calculer sa résistance et son inductance.
+
+**Indices.**
+
+- En courant continu, l'inductance ne joue aucun rôle : la bobine se comporte comme une résistance $r$.
+- En alternatif, calcule l'impédance $Z = \dfrac{U}{I}$, puis utilise $Z^2 = r^2 + (L\omega)^2$ avec $\omega = 2\pi f$.
 
 **Exercice 3.** Un circuit $RLC$ série comprend $R = 20\ \Omega$, $L = 0{,}10$ H et $C = 1{,}0$ µF. $U = 5{,}0$ V.
 1. Calculer la fréquence de résonance et l'intensité à la résonance.
 2. Calculer $Q$, la largeur de la bande passante et la tension aux bornes du condensateur à la résonance.
+
+**Indices.**
+
+- 1) À la résonance, $LC\omega_0^2 = 1$ et l'impédance du circuit se réduit à $R$.
+- 2) $Q = \dfrac{L\omega_0}{R}$ et $\Delta f = \dfrac{R}{2\pi L}$. À la résonance, la tension aux bornes du condensateur vaut $Q$ fois $U$.
 
 ### Corrigés
 

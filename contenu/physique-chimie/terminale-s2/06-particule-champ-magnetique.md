@@ -151,11 +151,26 @@ $$
 1. Calculer la force magnétique, et la comparer au poids.
 2. Calculer le rayon de la trajectoire.
 
+**Indices.**
+
+- 1) La vitesse est perpendiculaire au champ, donc $F = |q|vB$. Calcule aussi $P = mg$ pour comparer les puissances de $10$.
+- 2) Le mouvement est circulaire uniforme : écris $|q|vB = m\dfrac{v^2}{R}$ et isole $R$.
+
 **Exercice 2.** Dans un spectrographe, des ions $^{6}\text{Li}^+$ et $^{7}\text{Li}^+$ partent du repos et sont accélérés par la même tension. Le rayon de la trajectoire des ions $^{6}\text{Li}^+$ est $20{,}0$ cm. Calculer celui des ions $^{7}\text{Li}^+$, puis la distance entre les points d'impact.
+
+**Indices.**
+
+- Avec la même tension d'accélération, $\dfrac{1}{2}mv^2 = eU$. Remplace $v$ dans $R = \dfrac{mv}{eB}$ : comment $R$ dépend-il de la masse ?
+- Fais le rapport $\dfrac{R_7}{R_6}$, sans calculer $U$ ni $B$. Les ions décrivent un demi-cercle : les impacts sont séparés par la différence des **diamètres**.
 
 **Exercice 3.** Un cyclotron accélère des protons. $B = 1{,}5$ T et $R_m = 40$ cm.
 1. Calculer la fréquence de la tension.
 2. Calculer l'énergie cinétique maximale, en MeV.
+
+**Indices.**
+
+- 1) La fréquence de la tension est égale à la fréquence de rotation du proton : $T = \dfrac{2\pi m}{qB}$ et $f = \dfrac{1}{T}$.
+- 2) La vitesse est maximale quand le rayon vaut $R_m$ : $v = \dfrac{qBR_m}{m}$. Calcule $E_C$ en joules, puis convertis ($1$ MeV $= 1{,}6 \cdot 10^{-13}$ J).
 
 ### Corrigés
 

@@ -162,11 +162,32 @@ La réaction la plus avancée est celle de l'acide le plus fort avec la base la 
 
 **Exercice 1.** Une solution d'acide méthanoïque à $1{,}0 \cdot 10^{-2}\ \text{mol}\cdot\text{L}^{-1}$ a un pH de $2{,}9$. Montrer que cet acide est faible, calculer les concentrations des espèces, puis le $\text{p}K_a$. Est-il plus fort que l'acide éthanoïque ?
 
+**Indices.**
+
+- Pour un acide fort, on aurait $\text{pH} = -\log C$. Compare cette valeur avec le pH mesuré.
+- Calcule $[\text{H}_3\text{O}^+]$ avec le pH, puis utilise l'électroneutralité pour $[\text{HCOO}^-]$ et la conservation de la matière pour $[\text{HCOOH}]$.
+- $K_a = \dfrac{[\text{HCOO}^-][\text{H}_3\text{O}^+]}{[\text{HCOOH}]}$. Plus le $\text{p}K_a$ est petit, plus l'acide est fort.
+
 **Exercice 2.** Une solution d'ammoniac à $1{,}0 \cdot 10^{-2}\ \text{mol}\cdot\text{L}^{-1}$ a un pH de $10{,}6$. Déterminer le $\text{p}K_a$ du couple $\text{NH}_4^+/\text{NH}_3$.
+
+**Indices.**
+
+- À partir du pH, calcule $[\text{H}_3\text{O}^+]$ puis $[\text{OH}^-]$. L'électroneutralité te donne $[\text{NH}_4^+]$.
+- La conservation de la matière donne $[\text{NH}_3]$. Termine avec $\text{pH} = \text{p}K_a + \log\dfrac{[\text{NH}_3]}{[\text{NH}_4^+]}$.
 
 **Exercice 3.** L'aspirine est un acide faible, $\text{p}K_a = 3{,}5$. Quelle forme prédomine dans l'estomac (pH voisin de $1{,}5$) ? Dans l'intestin (pH voisin de $8$) ?
 
+**Indices.**
+
+- Place le $\text{p}K_a$ sur un axe de pH : la forme acide prédomine d'un côté, la forme basique de l'autre.
+- Compare chaque pH avec $3{,}5$ : s'il est plus petit, c'est la forme acide.
+
 **Exercice 4.** Écrire la réaction entre l'acide méthanoïque et l'ion éthanoate, et calculer sa constante. Est-elle totale ?
+
+**Indices.**
+
+- L'acide méthanoïque cède un proton à l'ion éthanoate. Écris les deux couples en jeu et leurs $\text{p}K_a$ : $3{,}8$ et $4{,}8$.
+- $K = 10^{\text{p}K_a(\text{base}) - \text{p}K_a(\text{acide})}$. On considère la réaction totale si $K > 10^3$.
 
 ### Corrigés
 

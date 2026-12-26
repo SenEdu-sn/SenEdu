@@ -117,9 +117,24 @@ Les amines réagissent aussi avec les dérivés des acides carboxyliques pour fo
 1. Déterminer sa formule brute.
 2. Donner les formules semi-développées, les noms et les classes de tous ses isomères.
 
+**Indices.**
+
+- 1) La formule générale est $\text{C}_n\text{H}_{2n+3}\text{N}$, donc $M = 14n + 17$. Il n'y a qu'un seul azote : $\dfrac{14}{M} = 0{,}237$.
+- 2) Répartis les carbones autour de l'azote de toutes les façons possibles : un seul groupe, deux groupes, puis trois groupes.
+
 **Exercice 2.** Nommer et classer : a) $\text{CH}_3{-}\text{CH}_2{-}\text{NH}{-}\text{CH}_2{-}\text{CH}_3$ ; b) $\text{CH}_3{-}\text{CH}_2{-}\text{CH(NH}_2){-}\text{CH}_3$.
 
+**Indices.**
+
+- La classe d'une amine est le nombre de carbones directement liés à l'**azote**, et non la position sur la chaîne.
+- Pour le nom, prends la chaîne la plus longue liée à l'azote. Les autres groupes liés à l'azote se notent avec le préfixe N-.
+
 **Exercice 3.** On verse une solution de méthanamine dans une solution de chlorure de fer (III). Décrire et interpréter ce qu'on observe, en écrivant deux équations.
+
+**Indices.**
+
+- La méthanamine est une base : quels ions apparaissent quand elle réagit avec l'eau ?
+- Ces ions rencontrent les ions $\text{Fe}^{3+}$. Quel solide se forme, et de quelle couleur est-il ?
 
 ### Corrigés
 

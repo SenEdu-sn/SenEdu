@@ -140,15 +140,35 @@ Dans un nuage d'orage, les frottements entre gouttes d'eau et cristaux de glace 
 
 **Exercice 1.** Quatre boules électrisées $A$, $B$, $C$ et $D$ sont telles que $A$ repousse $B$, $B$ attire $C$ et $C$ repousse $D$. $D$ est chargée positivement. Quels sont les signes des charges de $A$, $B$ et $C$ ?
 
+**Indices.**
+
+- Deux charges de même signe se repoussent, deux charges de signes contraires s'attirent.
+- Commence par la boule dont tu connais le signe, $D$, puis remonte : $C$, ensuite $B$, ensuite $A$.
+
 **Exercice 2.** On frotte une tige de verre avec de la laine. La tige perd $5 \cdot 10^{11}$ électrons.
 1. Quel est le signe de sa charge ? Calculer sa valeur.
 2. Quelle est la charge prise par la laine ?
+
+**Indices.**
+
+- 1) Un électron porte une charge négative. Si un corps en perd, quel signe prend sa charge ? Sa valeur est $q = n \times e$, avec $e = 1{,}6 \cdot 10^{-19}$ C.
+- 2) Les électrons ne disparaissent pas : où sont-ils passés ?
 
 **Exercice 3.** Une batterie de téléphone porte l'indication $4$ Ah.
 1. Exprimer cette charge en coulombs.
 2. Pendant combien de temps peut-elle fournir un courant de $0{,}5$ A ?
 
+**Indices.**
+
+- 1) $1$ Ah est la charge transportée par un courant de $1$ A pendant $1$ heure. Combien y a-t-il de secondes dans une heure ?
+- 2) Utilise $q = I \times t$ et isole $t$.
+
 **Exercice 4.** Une charge de $90$ C traverse un fil en $3$ min. Calculer l'intensité du courant. Dans quel sens se déplacent les électrons par rapport au sens du courant ?
+
+**Indices.**
+
+- $I = \dfrac{q}{t}$, avec le temps en secondes.
+- Le sens conventionnel du courant va de la borne $+$ à la borne $-$. Vers quelle borne les électrons, négatifs, sont-ils attirés ?
 
 ### Corrigés
 

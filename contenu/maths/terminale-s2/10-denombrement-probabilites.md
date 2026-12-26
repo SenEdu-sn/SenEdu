@@ -210,19 +210,39 @@ $$
 1. Combien de codes à $4$ chiffres (de $0$ à $9$) peut-on former ? Et avec $4$ chiffres tous différents ?
 2. Combien de comités de $3$ personnes peut-on former dans une classe de $10$ élèves ?
 
+**Indices.**
+
+- Pose-toi deux questions à chaque fois : l'ordre compte-t-il ? Peut-on répéter ?
+- Un code : l'ordre compte (avec répétition, puis sans). Un comité : l'ordre ne compte pas, c'est une combinaison.
+
 **Exercice 2.** Une urne contient $4$ boules blanches et $6$ noires. On tire successivement et sans remise deux boules. On note $B_1$ : « la première est blanche » et $B_2$ : « la seconde est blanche ».
 1. Calculer $p(B_1 \cap B_2)$.
 2. Calculer $p(B_2)$.
 3. La seconde boule est blanche. Quelle est la probabilité que la première l'ait été aussi ?
+
+**Indices.**
+
+- Fais un arbre : au deuxième tirage, il ne reste que $9$ boules, et leur composition dépend du premier tirage.
+- 2) La seconde boule peut être blanche de deux façons : additionne les deux chemins. 3) C'est une probabilité conditionnelle : $p_{B_2}(B_1) = \dfrac{p(B_1 \cap B_2)}{p(B_2)}$.
 
 **Exercice 3.** Un joueur lance un dé équilibré. Il gagne $10$ F s'il obtient $6$, gagne $2$ F s'il obtient $5$, et perd $3$ F sinon. On note $X$ son gain algébrique.
 1. Donner la loi de $X$.
 2. Calculer $E(X)$. Le jeu est-il équitable ?
 3. Calculer $V(X)$ et $\sigma(X)$.
 
+**Indices.**
+
+- 1) Liste les valeurs possibles de $X$, puis compte combien de faces du dé donnent chacune. Attention au signe quand il perd.
+- 2) $E(X) = \sum x_i\,p_i$, et le jeu est équitable si $E(X) = 0$. 3) $V(X) = E(X^2) - E(X)^2$ et $\sigma(X) = \sqrt{V(X)}$.
+
 **Exercice 4.** On lance $4$ fois une pièce truquée pour laquelle la probabilité d'obtenir « face » est $0{,}6$. On note $X$ le nombre de « face ».
 1. Justifier que $X$ suit une loi binomiale dont on précisera les paramètres.
 2. Calculer $p(X = 2)$, $p(X \geq 1)$ et $E(X)$.
+
+**Indices.**
+
+- 1) Cherche : combien de répétitions ? Sont-elles indépendantes ? Quel est le succès, et sa probabilité ?
+- 2) $p(X = k) = C_n^k\,p^k(1 - p)^{n - k}$. Pour $p(X \geq 1)$, passe par l'événement contraire : « aucune face ».
 
 ### Corrigés
 

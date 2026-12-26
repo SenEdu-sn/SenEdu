@@ -234,17 +234,42 @@ Soient $A$, $B$, $C$, $D$ des points d'affixes $z_A$, $z_B$, $z_C$, $z_D$, avec 
 
 **Exercice 1.** Écrire sous forme algébrique $(1 + 2i)^2$ et $\dfrac{2 - i}{1 + i}$.
 
+**Indices.**
+
+- Pour le carré, utilise l'identité remarquable et remplace $i^2$ par $-1$.
+- Pour le quotient, multiplie le haut et le bas par le conjugué du dénominateur, $1 - i$.
+
 **Exercice 2.** Soit $z = -1 + i$.
 1. Écrire $z$ sous forme trigonométrique et sous forme exponentielle.
 2. En déduire $z^4$ sous forme algébrique.
+
+**Indices.**
+
+- 1) Calcule $|z| = \sqrt{a^2 + b^2}$, puis cherche l'angle $\theta$ tel que $\cos\theta = \dfrac{a}{|z|}$ et $\sin\theta = \dfrac{b}{|z|}$. Place le point pour choisir le bon quadrant.
+- 2) Avec la forme exponentielle, $z^4 = |z|^4\,e^{4i\theta}$. Simplifie ensuite l'angle à $2\pi$ près.
 
 **Exercice 3.** Résoudre dans $\mathbb{C}$ :
 1. $z^2 + 2z + 2 = 0$ ;
 2. $z^2 - 2iz - 2 = 0$.
 
+**Indices.**
+
+- Calcule $\Delta = b^2 - 4ac$. S'il est négatif, une racine carrée de $\Delta$ dans $\mathbb{C}$ est $i\sqrt{|\Delta|}$.
+- 2) Ici $b = -2i$, donc $b^2 = -4$. Attention aux signes dans $-4ac$, puis utilise la formule habituelle.
+
 **Exercice 4.** Linéariser $\sin^2 x \cos x$.
 
+**Indices.**
+
+- Linéariser, c'est faire disparaître les puissances et les produits. Commence par $\sin^2 x = \dfrac{1 - \cos 2x}{2}$.
+- Il reste le produit $\cos 2x\cos x$ : écris chaque cosinus avec la formule d'Euler $\cos a = \dfrac{e^{ia} + e^{-ia}}{2}$ et développe.
+
 **Exercice 5.** Soient $A$ et $B$ les points d'affixes $2$ et $1 + i\sqrt{3}$. Montrer que le triangle $OAB$ est équilatéral.
+
+**Indices.**
+
+- Un triangle $OAB$ est équilatéral si $OA = OB$ et si l'angle en $O$ mesure $\dfrac{\pi}{3}$. Un seul quotient d'affixes donne les deux informations.
+- Calcule $\dfrac{z_B}{z_A}$, puis son module et son argument. Tu peux aussi calculer les trois longueurs $OA$, $OB$ et $AB$.
 
 ### Corrigés
 

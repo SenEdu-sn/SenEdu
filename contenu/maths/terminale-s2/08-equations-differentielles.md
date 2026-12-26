@@ -151,16 +151,41 @@ L'énoncé **donne toujours une indication** pour trouver $y_p$ : vérifier qu'u
 
 **Exercice 1.** Résoudre $y' = 3y$, puis trouver la solution $f$ telle que $f(1) = 2$.
 
+**Indices.**
+
+- Les solutions de $y' = ay$ sont les fonctions $x \mapsto C\,e^{ax}$.
+- Remplace $x$ par $1$ dans la solution générale, écris que le résultat vaut $2$ et isole $C$.
+
 **Exercice 2.** Résoudre $y' + y = 2$, puis trouver la solution telle que $y(0) = 5$.
 
+**Indices.**
+
+- Écris l'équation sous la forme $y' = ay + b$, puis cherche d'abord la solution constante.
+- Solution générale : $C\,e^{ax}$ plus la solution constante. La condition $y(0) = 5$ donne $C$.
+
 **Exercice 3.** Trouver la solution de $y'' - y' - 6y = 0$ telle que $y(0) = 0$ et $y'(0) = 5$.
+
+**Indices.**
+
+- Écris l'équation caractéristique : remplace $y''$ par $r^2$, $y'$ par $r$ et $y$ par $1$.
+- Avec deux racines réelles $r_1$ et $r_2$, $y = C_1e^{r_1x} + C_2e^{r_2x}$. Dérive $y$, puis utilise les deux conditions pour obtenir un système en $C_1$ et $C_2$.
 
 **Exercice 4.** Soit $(E)$ : $y'' + 4y = 8x$.
 1. Vérifier que $g(x) = 2x$ est une solution particulière de $(E)$.
 2. Résoudre $(E)$.
 3. Trouver la solution de $(E)$ telle que $y(0) = 1$ et $y'(0) = 0$.
 
+**Indices.**
+
+- 1) Calcule $g''(x)$ et remplace dans le membre de gauche. 2) Résous d'abord l'équation sans second membre $y'' + 4y = 0$ : ses solutions s'écrivent avec $\cos 2x$ et $\sin 2x$.
+- 2) Solutions de $(E)$ = solutions de l'équation homogène + solution particulière. 3) Attention, applique les conditions à la solution complète, avec le terme $2x$.
+
 **Exercice 5.** Résoudre $y'' - 4y' + 4y = 0$.
+
+**Indices.**
+
+- Écris l'équation caractéristique et calcule son discriminant.
+- Quand la racine $r$ est double, les solutions ont la forme $(C_1x + C_2)\,e^{rx}$.
 
 ### Corrigés
 

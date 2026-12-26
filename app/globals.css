@@ -148,3 +148,73 @@ html {
 .fiche .katex {
   font-size: 1.08em;
 }
+
+/* Un exercice : l'énoncé, puis les indices et la correction repliés. */
+.fiche .exercice {
+  margin-top: 2.5rem;
+}
+
+.fiche .exercice > * + *,
+.fiche .aide-contenu > * + * {
+  margin-top: 1rem;
+}
+
+.fiche .aides {
+  border: 1px solid var(--color-trait);
+  border-radius: 0.375rem;
+}
+
+.fiche .aide + .aide {
+  border-top: 1px solid var(--color-trait);
+}
+
+.fiche .aide summary {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  min-height: 3rem;
+  padding: 0.5rem 1rem;
+  cursor: pointer;
+  font-weight: 500;
+  color: var(--color-encre-douce);
+  list-style: none;
+}
+
+/* Cache le triangle par défaut de Safari. */
+.fiche .aide summary::-webkit-details-marker {
+  display: none;
+}
+
+.fiche .aide summary:hover {
+  background: var(--color-papier);
+  color: var(--color-vert);
+}
+
+.fiche .aide summary:focus-visible {
+  outline: 2px solid var(--color-vert);
+  outline-offset: -2px;
+}
+
+/* La flèche : vers la droite quand c'est fermé, vers le bas une fois ouvert. */
+.fiche .aide summary::before {
+  content: "";
+  flex: none;
+  width: 0.5rem;
+  height: 0.5rem;
+  border-right: 2px solid currentColor;
+  border-bottom: 2px solid currentColor;
+  transform: rotate(-45deg);
+}
+
+.fiche .aide[open] summary::before {
+  transform: translateY(-0.125rem) rotate(45deg);
+}
+
+.fiche .aide-correction summary {
+  color: var(--color-vert);
+  font-weight: 600;
+}
+
+.fiche .aide-contenu {
+  padding: 0.25rem 1rem 1.25rem;
+}

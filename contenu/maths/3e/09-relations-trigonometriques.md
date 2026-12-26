@@ -148,11 +148,31 @@ Ces valeurs se retrouvent avec un demi-carré (pour $45°$) et un demi-triangle 
 2. Calculer $\cos\widehat{F}$ et en déduire $\widehat{F}$ au degré près.
 3. Calculer la distance du point $E$ à la droite $(FG)$.
 
+**Indices.**
+
+- 1) Le triangle est rectangle en $E$ : quelle est l'hypoténuse ? Utilise le théorème de Pythagore. 2) $\cos = \dfrac{\text{côté adjacent}}{\text{hypoténuse}}$.
+- 3) La distance de $E$ à $(FG)$ est la hauteur issue de $E$. Calcule l'aire du triangle de deux façons.
+
 **Exercice 2.** Une échelle de $5$ m est appuyée contre un mur vertical. Elle fait un angle de $65°$ avec le sol. À quelle hauteur touche-t-elle le mur ? À quelle distance du mur se trouve son pied ?
+
+**Indices.**
+
+- Fais un schéma : le mur, le sol et l'échelle forment un triangle rectangle. Quel côté est l'échelle ?
+- La hauteur est le côté opposé à l'angle de $65°$, et la distance au mur est le côté adjacent : choisis entre $\sin$ et $\cos$.
 
 **Exercice 3.** $x$ est un angle aigu tel que $\sin x = \dfrac{\sqrt{5}}{3}$. Calculer la valeur exacte de $\cos x$ et de $\tan x$.
 
+**Indices.**
+
+- Pour tout angle aigu, $\cos^2x + \sin^2x = 1$.
+- Calcule $\cos^2x$, prends la racine carrée (le cosinus d'un angle aigu est positif), puis utilise $\tan x = \dfrac{\sin x}{\cos x}$.
+
 **Exercice 4.** D'un point situé à $40$ m du pied d'un minaret, sur un sol horizontal, on voit son sommet sous un angle de $30°$ avec l'horizontale. Calculer la valeur exacte de sa hauteur, puis une valeur arrondie au mètre.
+
+**Indices.**
+
+- Fais un schéma : le minaret, le sol et la ligne de visée forment un triangle rectangle.
+- Tu connais le côté adjacent à l'angle et tu cherches le côté opposé : quelle relation les relie ? Rappel : $\tan 30° = \dfrac{\sqrt{3}}{3}$.
 
 ### Corrigés
 

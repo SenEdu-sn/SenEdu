@@ -125,11 +125,26 @@ $$
 
 **Exercice 1.** On veut créer un champ de $5{,}0 \cdot 10^{-3}$ T dans un solénoïde de $50$ cm parcouru par $4{,}0$ A. Combien de spires faut-il ?
 
+**Indices.**
+
+- Le champ dans un solénoïde long est $B = \mu_0nI$, où $n$ est le nombre de spires par mètre.
+- Calcule d'abord $n$, puis multiplie par la longueur du solénoïde, en mètres.
+
 **Exercice 2.** L'axe d'un solénoïde est horizontal et perpendiculaire à $\vec{B}_H$ ($B_H = 2{,}0 \cdot 10^{-5}$ T). Une petite boussole placée à l'intérieur dévie de $45°$ quand on établit le courant. Le solénoïde compte $200$ spires par mètre. Calculer l'intensité.
+
+**Indices.**
+
+- La boussole s'oriente selon la somme des deux champs, $\vec{B}_H$ et $\vec{B}$, qui sont perpendiculaires. Fais un schéma.
+- Sur le schéma, $\tan\alpha = \dfrac{B}{B_H}$. Tu en déduis $B$, puis $I$ avec $B = \mu_0nI$.
 
 **Exercice 3.** Deux fils parallèles distants de $10$ cm sont parcourus par des courants de $5{,}0$ A. Calculer le champ au milieu des deux fils :
 1. si les courants sont de même sens ;
 2. s'ils sont de sens contraires.
+
+**Indices.**
+
+- Un fil rectiligne crée à la distance $d$ un champ $B = \dfrac{\mu_0I}{2\pi d}$. Au milieu, $d$ n'est pas $10$ cm.
+- Dessine les deux champs au milieu avec la règle de la main droite : selon le sens des courants, ils s'ajoutent ou se compensent.
 
 ### Corrigés
 
