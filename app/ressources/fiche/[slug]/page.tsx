@@ -104,7 +104,14 @@ export default async function PageFiche({
                     ]
                   : []),
               ]),
-          { texte: fiche.titre },
+          // Un cours porte souvent le titre de son chapitre : on affiche
+          // alors son type (« Fiche de cours ») pour ne pas répéter le titre.
+          {
+            texte:
+              !estAnnale && chapitre && chapitre.titre === fiche.titre
+                ? (NOMS_GENRES[fiche.genre] ?? fiche.genre)
+                : fiche.titre,
+          },
         ]}
       />
 

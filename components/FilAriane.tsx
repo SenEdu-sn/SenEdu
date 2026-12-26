@@ -12,7 +12,8 @@ export function FilAriane({ etapes }: { etapes: Etape[] }) {
         {etapes.map((etape, i) => {
           const derniere = i === etapes.length - 1;
           return (
-            <li key={etape.texte} className="flex items-center gap-x-2">
+            // Clé par position : deux étapes peuvent porter le même texte.
+            <li key={`${i}-${etape.texte}`} className="flex items-center gap-x-2">
               {etape.href && !derniere ? (
                 <Link
                   href={etape.href}
