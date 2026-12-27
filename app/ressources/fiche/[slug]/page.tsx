@@ -109,7 +109,15 @@ export default async function PageFiche({
             ? [
                 { texte: "Annales", href: "/ressources/annales" },
                 ...(examen
-                  ? [{ texte: examen.nom, href: `/ressources/annales/${examen.slug}` }]
+                  ? [
+                      {
+                        texte: examen.nom,
+                        // La page de l'examen se rouvre sur la matière de l'épreuve.
+                        href: `/ressources/annales/${examen.slug}${
+                          chapitre?.subjects ? `?matiere=${chapitre.subjects.slug}` : ""
+                        }`,
+                      },
+                    ]
                   : []),
               ]
             : [
